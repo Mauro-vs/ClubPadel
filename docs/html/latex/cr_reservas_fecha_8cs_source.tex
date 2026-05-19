@@ -1,0 +1,175 @@
+\doxysection{cr\+Reservas\+Fecha.\+cs}
+\hypertarget{cr_reservas_fecha_8cs_source}{}\label{cr_reservas_fecha_8cs_source}\index{ClubPadel.View/Informes/crReservasFecha.cs@{ClubPadel.View/Informes/crReservasFecha.cs}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00001}00001\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00002}00002\ \textcolor{comment}{//\ <auto-\/generated>}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00003}00003\ \textcolor{comment}{//\ \ \ \ \ Este\ código\ fue\ generado\ por\ una\ herramienta.}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00004}00004\ \textcolor{comment}{//\ \ \ \ \ Versión\ de\ runtime:4.0.30319.42000}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00005}00005\ \textcolor{comment}{//}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00006}00006\ \textcolor{comment}{//\ \ \ \ \ Los\ cambios\ en\ este\ archivo\ podrían\ causar\ un\ comportamiento\ incorrecto\ y\ se\ perderán\ si}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00007}00007\ \textcolor{comment}{//\ \ \ \ \ se\ vuelve\ a\ generar\ el\ código.}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00008}00008\ \textcolor{comment}{//\ </auto-\/generated>}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00009}00009\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00010}00010\ }
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00011}00011\ \textcolor{keyword}{namespace\ }\doxymbox{\hyperlink{namespace_club_padel_1_1_view_1_1_informes}{ClubPadel.View.Informes}}\ \{}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00012}00012\ \ \ \ \ \textcolor{keyword}{using\ }System;}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00013}00013\ \ \ \ \ \textcolor{keyword}{using\ }System.ComponentModel;}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00014}00014\ \ \ \ \ \textcolor{keyword}{using\ }CrystalDecisions.Shared;}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00015}00015\ \ \ \ \ \textcolor{keyword}{using\ }CrystalDecisions.ReportSource;}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00016}00016\ \ \ \ \ \textcolor{keyword}{using\ }CrystalDecisions.CrystalReports.Engine;}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00017}00017\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00018}00018\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00019}\doxymbox{\hyperlink{class_club_padel_1_1_view_1_1_informes_1_1cr_reservas_fecha}{00019}}\ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keyword}{class\ }crReservasFecha\ :\ ReportClass\ \{}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00020}00020\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00021}00021\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ crReservasFecha()\ \{}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00022}00022\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00023}00023\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00024}00024\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keyword}{override}\ \textcolor{keywordtype}{string}\ ResourceName\ \{}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00025}00025\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{get}\ \{}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00026}00026\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{stringliteral}{"{}crReservasFecha.rpt"{}};}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00027}00027\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00028}00028\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{set}\ \{}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00029}00029\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Do\ nothing}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00030}00030\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00031}00031\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00032}00032\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00033}00033\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keyword}{override}\ \textcolor{keywordtype}{bool}\ NewGenerator\ \{}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00034}00034\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{get}\ \{}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00035}00035\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{true};}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00036}00036\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00037}00037\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{set}\ \{}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00038}00038\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Do\ nothing}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00039}00039\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00040}00040\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00041}00041\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00042}00042\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keyword}{override}\ \textcolor{keywordtype}{string}\ FullResourceName\ \{}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00043}00043\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{get}\ \{}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00044}00044\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{stringliteral}{"{}ClubPadel.View.Informes.crReservasFecha.rpt"{}};}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00045}00045\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00046}00046\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{set}\ \{}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00047}00047\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Do\ nothing}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00048}00048\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00049}00049\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00050}00050\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00051}00051\ \ \ \ \ \ \ \ \ [Browsable(\textcolor{keyword}{false})]}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00052}00052\ \ \ \ \ \ \ \ \ [DesignerSerializationVisibilityAttribute(System.ComponentModel.DesignerSerializationVisibility.Hidden)]}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00053}00053\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ CrystalDecisions.CrystalReports.Engine.Section\ Section1\ \{}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00054}00054\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{get}\ \{}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00055}00055\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ this.ReportDefinition.Sections[0];}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00056}00056\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00057}00057\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00058}00058\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00059}00059\ \ \ \ \ \ \ \ \ [Browsable(\textcolor{keyword}{false})]}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00060}00060\ \ \ \ \ \ \ \ \ [DesignerSerializationVisibilityAttribute(System.ComponentModel.DesignerSerializationVisibility.Hidden)]}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00061}00061\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ CrystalDecisions.CrystalReports.Engine.Section\ Section2\ \{}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00062}00062\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{get}\ \{}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00063}00063\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ this.ReportDefinition.Sections[1];}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00064}00064\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00065}00065\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00066}00066\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00067}00067\ \ \ \ \ \ \ \ \ [Browsable(\textcolor{keyword}{false})]}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00068}00068\ \ \ \ \ \ \ \ \ [DesignerSerializationVisibilityAttribute(System.ComponentModel.DesignerSerializationVisibility.Hidden)]}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00069}00069\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ CrystalDecisions.CrystalReports.Engine.Section\ GroupHeaderSection1\ \{}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00070}00070\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{get}\ \{}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00071}00071\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ this.ReportDefinition.Sections[2];}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00072}00072\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00073}00073\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00074}00074\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00075}00075\ \ \ \ \ \ \ \ \ [Browsable(\textcolor{keyword}{false})]}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00076}00076\ \ \ \ \ \ \ \ \ [DesignerSerializationVisibilityAttribute(System.ComponentModel.DesignerSerializationVisibility.Hidden)]}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00077}00077\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ CrystalDecisions.CrystalReports.Engine.Section\ Section3\ \{}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00078}00078\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{get}\ \{}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00079}00079\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ this.ReportDefinition.Sections[3];}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00080}00080\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00081}00081\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00082}00082\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00083}00083\ \ \ \ \ \ \ \ \ [Browsable(\textcolor{keyword}{false})]}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00084}00084\ \ \ \ \ \ \ \ \ [DesignerSerializationVisibilityAttribute(System.ComponentModel.DesignerSerializationVisibility.Hidden)]}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00085}00085\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ CrystalDecisions.CrystalReports.Engine.Section\ GroupFooterSection1\ \{}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00086}00086\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{get}\ \{}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00087}00087\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ this.ReportDefinition.Sections[4];}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00088}00088\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00089}00089\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00090}00090\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00091}00091\ \ \ \ \ \ \ \ \ [Browsable(\textcolor{keyword}{false})]}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00092}00092\ \ \ \ \ \ \ \ \ [DesignerSerializationVisibilityAttribute(System.ComponentModel.DesignerSerializationVisibility.Hidden)]}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00093}00093\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ CrystalDecisions.CrystalReports.Engine.Section\ Section4\ \{}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00094}00094\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{get}\ \{}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00095}00095\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ this.ReportDefinition.Sections[5];}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00096}00096\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00097}00097\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00098}00098\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00099}00099\ \ \ \ \ \ \ \ \ [Browsable(\textcolor{keyword}{false})]}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00100}00100\ \ \ \ \ \ \ \ \ [DesignerSerializationVisibilityAttribute(System.ComponentModel.DesignerSerializationVisibility.Hidden)]}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00101}00101\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ CrystalDecisions.CrystalReports.Engine.Section\ Section5\ \{}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00102}00102\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{get}\ \{}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00103}00103\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ this.ReportDefinition.Sections[6];}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00104}00104\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00105}00105\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00106}00106\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00107}00107\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00108}00108\ \ \ \ \ [System.Drawing.ToolboxBitmapAttribute(typeof(CrystalDecisions.Shared.ExportOptions),\ \textcolor{stringliteral}{"{}report.bmp"{}})]}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00109}\doxymbox{\hyperlink{class_club_padel_1_1_view_1_1_informes_1_1_cachedcr_reservas_fecha}{00109}}\ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keyword}{class\ }CachedcrReservasFecha\ :\ Component,\ ICachedReport\ \{}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00110}00110\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00111}00111\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ CachedcrReservasFecha()\ \{}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00112}00112\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00113}00113\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00114}00114\ \ \ \ \ \ \ \ \ [Browsable(\textcolor{keyword}{false})]}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00115}00115\ \ \ \ \ \ \ \ \ [DesignerSerializationVisibilityAttribute(System.ComponentModel.DesignerSerializationVisibility.Hidden)]}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00116}00116\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{bool}\ IsCacheable\ \{}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00117}00117\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{get}\ \{}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00118}00118\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{true};}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00119}00119\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00120}00120\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{set}\ \{}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00121}00121\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ }}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00122}00122\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00123}00123\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00124}00124\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00125}00125\ \ \ \ \ \ \ \ \ [Browsable(\textcolor{keyword}{false})]}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00126}00126\ \ \ \ \ \ \ \ \ [DesignerSerializationVisibilityAttribute(System.ComponentModel.DesignerSerializationVisibility.Hidden)]}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00127}00127\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{bool}\ ShareDBLogonInfo\ \{}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00128}00128\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{get}\ \{}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00129}00129\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00130}00130\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00131}00131\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{set}\ \{}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00132}00132\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ }}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00133}00133\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00134}00134\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00135}00135\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00136}00136\ \ \ \ \ \ \ \ \ [Browsable(\textcolor{keyword}{false})]}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00137}00137\ \ \ \ \ \ \ \ \ [DesignerSerializationVisibilityAttribute(System.ComponentModel.DesignerSerializationVisibility.Hidden)]}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00138}00138\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keyword}{virtual}\ System.TimeSpan\ CacheTimeOut\ \{}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00139}00139\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{get}\ \{}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00140}00140\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ CachedReportConstants.DEFAULT\_TIMEOUT;}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00141}00141\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00142}00142\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{set}\ \{}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00143}00143\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ }}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00144}00144\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00145}00145\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00146}00146\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00147}00147\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keyword}{virtual}\ CrystalDecisions.CrystalReports.Engine.ReportDocument\ CreateReport()\ \{}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00148}00148\ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{class_club_padel_1_1_view_1_1_informes_1_1cr_reservas_fecha}{crReservasFecha}}\ rpt\ =\ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_1_1_informes_1_1cr_reservas_fecha}{crReservasFecha}}();}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00149}00149\ \ \ \ \ \ \ \ \ \ \ \ \ rpt.Site\ =\ this.Site;}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00150}00150\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ rpt;}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00151}00151\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00152}00152\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00153}00153\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{string}\ GetCustomizedCacheKey(RequestContext\ request)\ \{}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00154}00154\ \ \ \ \ \ \ \ \ \ \ \ \ String\ key\ =\ \textcolor{keyword}{null};}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00155}00155\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ //\ The\ following\ is\ the\ code\ used\ to\ generate\ the\ default}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00156}00156\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ //\ cache\ key\ for\ caching\ report\ jobs\ in\ the\ ASP.NET\ Cache.}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00157}00157\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ //\ Feel\ free\ to\ modify\ this\ code\ to\ suit\ your\ needs.}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00158}00158\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ //\ Returning\ key\ ==\ null\ causes\ the\ default\ cache\ key\ to}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00159}00159\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ //\ be\ generated.}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00160}00160\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ }}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00161}00161\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ key\ =\ RequestContext.BuildCompleteCacheKey(}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00162}00162\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ \ \ \ \ request,}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00163}00163\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ \ \ \ \ null,\ \ \ \ \ \ \ //\ sReportFilename}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00164}00164\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ \ \ \ \ this.GetType(),}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00165}00165\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ \ \ \ \ this.ShareDBLogonInfo\ );}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00166}00166\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ key;}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00167}00167\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00168}00168\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{cr_reservas_fecha_8cs_source_l00169}00169\ \}}
+
+\end{DoxyCode}

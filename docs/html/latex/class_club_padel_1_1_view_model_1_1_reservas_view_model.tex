@@ -1,0 +1,306 @@
+\doxysection{Club\+Padel.\+View\+Model.\+Reservas\+View\+Model Class Reference}
+\hypertarget{class_club_padel_1_1_view_model_1_1_reservas_view_model}{}\label{class_club_padel_1_1_view_model_1_1_reservas_view_model}\index{ClubPadel.ViewModel.ReservasViewModel@{ClubPadel.ViewModel.ReservasViewModel}}
+
+
+\doxylink{namespace_club_padel_1_1_view_model}{View\+Model} para la gestión completa de \doxylink{class_club_padel_1_1_model_1_1_reservas}{Reservas}. Incluye CRUD, búsqueda, validación de cuotas al día y validación de solapamiento de horarios.  
+
+
+Inheritance diagram for Club\+Padel.\+View\+Model.\+Reservas\+View\+Model:\+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=3.000000cm]{class_club_padel_1_1_view_model_1_1_reservas_view_model}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Properties}
+\begin{DoxyCompactItemize}
+\item 
+Observable\+Collection$<$ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_reservas}{Reservas}} $>$ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_reservas_view_model_a2256d03ef42ec14a442f134a1cb54b71}{Lista\+Reservas}}\hspace{0.3cm}{\ttfamily  \+[get, set]\+}
+\item 
+Observable\+Collection$<$ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_socios}{Socios}} $>$ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_reservas_view_model_ae01496a1aeb032b9943fa2759c883db4}{Lista\+Socios}}\hspace{0.3cm}{\ttfamily  \+[get, set]\+}
+\item 
+Observable\+Collection$<$ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_instalaciones}{Instalaciones}} $>$ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_reservas_view_model_ac582ebeb9919b45c6e3a7c0efb6a7f9e}{Lista\+Instalaciones}}\hspace{0.3cm}{\ttfamily  \+[get, set]\+}
+\item 
+Observable\+Collection$<$ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_empleados}{Empleados}} $>$ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_reservas_view_model_ad2973310938315ee3985664285f1e0eb}{Lista\+Empleados}}\hspace{0.3cm}{\ttfamily  \+[get, set]\+}
+\item 
+Observable\+Collection$<$ string $>$ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_reservas_view_model_aef992f4d5f31d86faeb7a5e9d424208b}{Lista\+Estados}}\hspace{0.3cm}{\ttfamily  \+[get]\+}
+\item 
+Observable\+Collection$<$ string $>$ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_reservas_view_model_a2b560d19236eff604a33c51ea1558788}{Franjas\+Horarias}}\hspace{0.3cm}{\ttfamily  \+[get]\+}
+\item 
+\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_reservas}{Reservas}} \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_reservas_view_model_a0e74ffe2df14e3ae6f1e827a7d6603f4}{Reserva\+Seleccionada}}\hspace{0.3cm}{\ttfamily  \+[get, set]\+}
+\item 
+string \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_reservas_view_model_afc5e91863ef079c0bd853bf8dab2c2a1}{Texto\+Busqueda}}\hspace{0.3cm}{\ttfamily  \+[get, set]\+}
+\item 
+\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_socios}{Socios}} \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_reservas_view_model_a3c081a2441e229fe34e45ec0a7409ccc}{Socio\+Seleccionado}}\hspace{0.3cm}{\ttfamily  \+[get, set]\+}
+\item 
+\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_instalaciones}{Instalaciones}} \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_reservas_view_model_ac6e0f15a12360a88c0c27da82aa8e30a}{Instalacion\+Seleccionada}}\hspace{0.3cm}{\ttfamily  \+[get, set]\+}
+\item 
+\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_empleados}{Empleados}} \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_reservas_view_model_aecaff7dec1c343e0898c2a99d19ac721}{Empleado\+Seleccionado}}\hspace{0.3cm}{\ttfamily  \+[get, set]\+}
+\item 
+Date\+Time \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_reservas_view_model_aad20d46db54a231d31b55ff7b3d8c1f5}{Fecha}}\hspace{0.3cm}{\ttfamily  \+[get, set]\+}
+\item 
+string \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_reservas_view_model_ad149991d9ceb900ae635e3391b5f168b}{Hora\+Inicio}}\hspace{0.3cm}{\ttfamily  \+[get, set]\+}
+\item 
+string \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_reservas_view_model_ae219de67af9ef78a03f4954dd0812e30}{Hora\+Fin}}\hspace{0.3cm}{\ttfamily  \+[get, set]\+}
+\item 
+string \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_reservas_view_model_ae9e35c11028275a8f688dd525b82c198}{Estado}}\hspace{0.3cm}{\ttfamily  \+[get, set]\+}
+\item 
+\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{Relay\+Command}} \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_reservas_view_model_ab27cfaa8d431c7f8781b1eb03c79cac8}{Nuevo\+Command}}\hspace{0.3cm}{\ttfamily  \+[get]\+}
+\item 
+\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{Relay\+Command}} \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_reservas_view_model_a17a7d9f7d0795ca301ecaa78206a3329}{Guardar\+Command}}\hspace{0.3cm}{\ttfamily  \+[get]\+}
+\item 
+\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{Relay\+Command}} \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_reservas_view_model_a0cce5e64d47374f7f0012d9f1f6005e9}{Cancelar\+Command}}\hspace{0.3cm}{\ttfamily  \+[get]\+}
+\item 
+\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{Relay\+Command}} \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_reservas_view_model_ab67a6af297ededb77e59b336c14c83a7}{Anular\+Command}}\hspace{0.3cm}{\ttfamily  \+[get]\+}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Additional Inherited Members}
+\doxysubsection*{Protected Member Functions inherited from \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_base_view_model}{Club\+Padel.\+View\+Model.\+Base\+View\+Model}}}
+\begin{DoxyCompactItemize}
+\item 
+void \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_base_view_model_a82b69c58c0c5105402c5ba984f763175}{On\+Property\+Changed}} (string property\+Name)
+\begin{DoxyCompactList}\small\item\em Notifica a la vista que una propiedad ha cambiado su valor. Se llama desde el setter de cada propiedad enlazada. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Events inherited from \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_base_view_model}{Club\+Padel.\+View\+Model.\+Base\+View\+Model}}}
+\begin{DoxyCompactItemize}
+\item 
+Property\+Changed\+Event\+Handler \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_base_view_model_ad195ee1a6332cac53d6fb9b0740e71c8}{Property\+Changed}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+\doxylink{namespace_club_padel_1_1_view_model}{View\+Model} para la gestión completa de \doxylink{class_club_padel_1_1_model_1_1_reservas}{Reservas}. Incluye CRUD, búsqueda, validación de cuotas al día y validación de solapamiento de horarios. 
+
+Definition at line \doxymbox{\hyperlink{_reservas_view_model_8cs_source_l00017}{17}} of file \doxymbox{\hyperlink{_reservas_view_model_8cs_source}{Reservas\+View\+Model.\+cs}}.
+
+
+
+\label{class_club_padel_1_1_view_model_1_1_reservas_view_model_doc-constructors}
+\Hypertarget{class_club_padel_1_1_view_model_1_1_reservas_view_model_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_club_padel_1_1_view_model_1_1_reservas_view_model_a6eb1665468e3ff12a74a77ba35dc37f8}\index{ClubPadel.ViewModel.ReservasViewModel@{ClubPadel.ViewModel.ReservasViewModel}!ReservasViewModel@{ReservasViewModel}}
+\index{ReservasViewModel@{ReservasViewModel}!ClubPadel.ViewModel.ReservasViewModel@{ClubPadel.ViewModel.ReservasViewModel}}
+\doxysubsubsection{\texorpdfstring{ReservasViewModel()}{ReservasViewModel()}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_reservas_view_model_a6eb1665468e3ff12a74a77ba35dc37f8} 
+Club\+Padel.\+View\+Model.\+Reservas\+View\+Model.\+Reservas\+View\+Model (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_reservas_view_model_8cs_source_l00138}{138}} of file \doxymbox{\hyperlink{_reservas_view_model_8cs_source}{Reservas\+View\+Model.\+cs}}.
+
+
+
+\label{class_club_padel_1_1_view_model_1_1_reservas_view_model_doc-property-members}
+\Hypertarget{class_club_padel_1_1_view_model_1_1_reservas_view_model_doc-property-members}
+\doxysubsection{Property Documentation}
+\Hypertarget{class_club_padel_1_1_view_model_1_1_reservas_view_model_ab67a6af297ededb77e59b336c14c83a7}\index{ClubPadel.ViewModel.ReservasViewModel@{ClubPadel.ViewModel.ReservasViewModel}!AnularCommand@{AnularCommand}}
+\index{AnularCommand@{AnularCommand}!ClubPadel.ViewModel.ReservasViewModel@{ClubPadel.ViewModel.ReservasViewModel}}
+\doxysubsubsection{\texorpdfstring{AnularCommand}{AnularCommand}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_reservas_view_model_ab67a6af297ededb77e59b336c14c83a7} 
+\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{Relay\+Command}} Club\+Padel.\+View\+Model.\+Reservas\+View\+Model.\+Anular\+Command\hspace{0.3cm}{\ttfamily [get]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_reservas_view_model_8cs_source_l00136}{136}} of file \doxymbox{\hyperlink{_reservas_view_model_8cs_source}{Reservas\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_reservas_view_model_a0cce5e64d47374f7f0012d9f1f6005e9}\index{ClubPadel.ViewModel.ReservasViewModel@{ClubPadel.ViewModel.ReservasViewModel}!CancelarCommand@{CancelarCommand}}
+\index{CancelarCommand@{CancelarCommand}!ClubPadel.ViewModel.ReservasViewModel@{ClubPadel.ViewModel.ReservasViewModel}}
+\doxysubsubsection{\texorpdfstring{CancelarCommand}{CancelarCommand}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_reservas_view_model_a0cce5e64d47374f7f0012d9f1f6005e9} 
+\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{Relay\+Command}} Club\+Padel.\+View\+Model.\+Reservas\+View\+Model.\+Cancelar\+Command\hspace{0.3cm}{\ttfamily [get]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_reservas_view_model_8cs_source_l00135}{135}} of file \doxymbox{\hyperlink{_reservas_view_model_8cs_source}{Reservas\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_reservas_view_model_aecaff7dec1c343e0898c2a99d19ac721}\index{ClubPadel.ViewModel.ReservasViewModel@{ClubPadel.ViewModel.ReservasViewModel}!EmpleadoSeleccionado@{EmpleadoSeleccionado}}
+\index{EmpleadoSeleccionado@{EmpleadoSeleccionado}!ClubPadel.ViewModel.ReservasViewModel@{ClubPadel.ViewModel.ReservasViewModel}}
+\doxysubsubsection{\texorpdfstring{EmpleadoSeleccionado}{EmpleadoSeleccionado}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_reservas_view_model_aecaff7dec1c343e0898c2a99d19ac721} 
+\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_empleados}{Empleados}} Club\+Padel.\+View\+Model.\+Reservas\+View\+Model.\+Empleado\+Seleccionado\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_reservas_view_model_8cs_source_l00095}{95}} of file \doxymbox{\hyperlink{_reservas_view_model_8cs_source}{Reservas\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_reservas_view_model_ae9e35c11028275a8f688dd525b82c198}\index{ClubPadel.ViewModel.ReservasViewModel@{ClubPadel.ViewModel.ReservasViewModel}!Estado@{Estado}}
+\index{Estado@{Estado}!ClubPadel.ViewModel.ReservasViewModel@{ClubPadel.ViewModel.ReservasViewModel}}
+\doxysubsubsection{\texorpdfstring{Estado}{Estado}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_reservas_view_model_ae9e35c11028275a8f688dd525b82c198} 
+string Club\+Padel.\+View\+Model.\+Reservas\+View\+Model.\+Estado\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_reservas_view_model_8cs_source_l00123}{123}} of file \doxymbox{\hyperlink{_reservas_view_model_8cs_source}{Reservas\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_reservas_view_model_aad20d46db54a231d31b55ff7b3d8c1f5}\index{ClubPadel.ViewModel.ReservasViewModel@{ClubPadel.ViewModel.ReservasViewModel}!Fecha@{Fecha}}
+\index{Fecha@{Fecha}!ClubPadel.ViewModel.ReservasViewModel@{ClubPadel.ViewModel.ReservasViewModel}}
+\doxysubsubsection{\texorpdfstring{Fecha}{Fecha}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_reservas_view_model_aad20d46db54a231d31b55ff7b3d8c1f5} 
+Date\+Time Club\+Padel.\+View\+Model.\+Reservas\+View\+Model.\+Fecha\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_reservas_view_model_8cs_source_l00102}{102}} of file \doxymbox{\hyperlink{_reservas_view_model_8cs_source}{Reservas\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_reservas_view_model_a2b560d19236eff604a33c51ea1558788}\index{ClubPadel.ViewModel.ReservasViewModel@{ClubPadel.ViewModel.ReservasViewModel}!FranjasHorarias@{FranjasHorarias}}
+\index{FranjasHorarias@{FranjasHorarias}!ClubPadel.ViewModel.ReservasViewModel@{ClubPadel.ViewModel.ReservasViewModel}}
+\doxysubsubsection{\texorpdfstring{FranjasHorarias}{FranjasHorarias}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_reservas_view_model_a2b560d19236eff604a33c51ea1558788} 
+Observable\+Collection$<$string$>$ Club\+Padel.\+View\+Model.\+Reservas\+View\+Model.\+Franjas\+Horarias\hspace{0.3cm}{\ttfamily [get]}}
+
+{\bfseries Initial value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{=}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{new}\ ObservableCollection<string>}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}08:00"{}},\ \textcolor{stringliteral}{"{}08:30"{}},\ \textcolor{stringliteral}{"{}09:00"{}},\ \textcolor{stringliteral}{"{}09:30"{}},\ \textcolor{stringliteral}{"{}10:00"{}},\ \textcolor{stringliteral}{"{}10:30"{}},}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}11:00"{}},\ \textcolor{stringliteral}{"{}11:30"{}},\ \textcolor{stringliteral}{"{}12:00"{}},\ \textcolor{stringliteral}{"{}12:30"{}},\ \textcolor{stringliteral}{"{}13:00"{}},\ \textcolor{stringliteral}{"{}13:30"{}},}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}14:00"{}},\ \textcolor{stringliteral}{"{}14:30"{}},\ \textcolor{stringliteral}{"{}15:00"{}},\ \textcolor{stringliteral}{"{}15:30"{}},\ \textcolor{stringliteral}{"{}16:00"{}},\ \textcolor{stringliteral}{"{}16:30"{}},}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}17:00"{}},\ \textcolor{stringliteral}{"{}17:30"{}},\ \textcolor{stringliteral}{"{}18:00"{}},\ \textcolor{stringliteral}{"{}18:30"{}},\ \textcolor{stringliteral}{"{}19:00"{}},\ \textcolor{stringliteral}{"{}19:30"{}},}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}20:00"{}},\ \textcolor{stringliteral}{"{}20:30"{}},\ \textcolor{stringliteral}{"{}21:00"{}},\ \textcolor{stringliteral}{"{}21:30"{}},\ \textcolor{stringliteral}{"{}22:00"{}}}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+Definition at line \doxymbox{\hyperlink{_reservas_view_model_8cs_source_l00043}{43}} of file \doxymbox{\hyperlink{_reservas_view_model_8cs_source}{Reservas\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_reservas_view_model_a17a7d9f7d0795ca301ecaa78206a3329}\index{ClubPadel.ViewModel.ReservasViewModel@{ClubPadel.ViewModel.ReservasViewModel}!GuardarCommand@{GuardarCommand}}
+\index{GuardarCommand@{GuardarCommand}!ClubPadel.ViewModel.ReservasViewModel@{ClubPadel.ViewModel.ReservasViewModel}}
+\doxysubsubsection{\texorpdfstring{GuardarCommand}{GuardarCommand}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_reservas_view_model_a17a7d9f7d0795ca301ecaa78206a3329} 
+\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{Relay\+Command}} Club\+Padel.\+View\+Model.\+Reservas\+View\+Model.\+Guardar\+Command\hspace{0.3cm}{\ttfamily [get]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_reservas_view_model_8cs_source_l00134}{134}} of file \doxymbox{\hyperlink{_reservas_view_model_8cs_source}{Reservas\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_reservas_view_model_ae219de67af9ef78a03f4954dd0812e30}\index{ClubPadel.ViewModel.ReservasViewModel@{ClubPadel.ViewModel.ReservasViewModel}!HoraFin@{HoraFin}}
+\index{HoraFin@{HoraFin}!ClubPadel.ViewModel.ReservasViewModel@{ClubPadel.ViewModel.ReservasViewModel}}
+\doxysubsubsection{\texorpdfstring{HoraFin}{HoraFin}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_reservas_view_model_ae219de67af9ef78a03f4954dd0812e30} 
+string Club\+Padel.\+View\+Model.\+Reservas\+View\+Model.\+Hora\+Fin\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_reservas_view_model_8cs_source_l00116}{116}} of file \doxymbox{\hyperlink{_reservas_view_model_8cs_source}{Reservas\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_reservas_view_model_ad149991d9ceb900ae635e3391b5f168b}\index{ClubPadel.ViewModel.ReservasViewModel@{ClubPadel.ViewModel.ReservasViewModel}!HoraInicio@{HoraInicio}}
+\index{HoraInicio@{HoraInicio}!ClubPadel.ViewModel.ReservasViewModel@{ClubPadel.ViewModel.ReservasViewModel}}
+\doxysubsubsection{\texorpdfstring{HoraInicio}{HoraInicio}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_reservas_view_model_ad149991d9ceb900ae635e3391b5f168b} 
+string Club\+Padel.\+View\+Model.\+Reservas\+View\+Model.\+Hora\+Inicio\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_reservas_view_model_8cs_source_l00109}{109}} of file \doxymbox{\hyperlink{_reservas_view_model_8cs_source}{Reservas\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_reservas_view_model_ac6e0f15a12360a88c0c27da82aa8e30a}\index{ClubPadel.ViewModel.ReservasViewModel@{ClubPadel.ViewModel.ReservasViewModel}!InstalacionSeleccionada@{InstalacionSeleccionada}}
+\index{InstalacionSeleccionada@{InstalacionSeleccionada}!ClubPadel.ViewModel.ReservasViewModel@{ClubPadel.ViewModel.ReservasViewModel}}
+\doxysubsubsection{\texorpdfstring{InstalacionSeleccionada}{InstalacionSeleccionada}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_reservas_view_model_ac6e0f15a12360a88c0c27da82aa8e30a} 
+\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_instalaciones}{Instalaciones}} Club\+Padel.\+View\+Model.\+Reservas\+View\+Model.\+Instalacion\+Seleccionada\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_reservas_view_model_8cs_source_l00088}{88}} of file \doxymbox{\hyperlink{_reservas_view_model_8cs_source}{Reservas\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_reservas_view_model_ad2973310938315ee3985664285f1e0eb}\index{ClubPadel.ViewModel.ReservasViewModel@{ClubPadel.ViewModel.ReservasViewModel}!ListaEmpleados@{ListaEmpleados}}
+\index{ListaEmpleados@{ListaEmpleados}!ClubPadel.ViewModel.ReservasViewModel@{ClubPadel.ViewModel.ReservasViewModel}}
+\doxysubsubsection{\texorpdfstring{ListaEmpleados}{ListaEmpleados}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_reservas_view_model_ad2973310938315ee3985664285f1e0eb} 
+Observable\+Collection$<$\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_empleados}{Empleados}}$>$ Club\+Padel.\+View\+Model.\+Reservas\+View\+Model.\+Lista\+Empleados\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_reservas_view_model_8cs_source_l00038}{38}} of file \doxymbox{\hyperlink{_reservas_view_model_8cs_source}{Reservas\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_reservas_view_model_aef992f4d5f31d86faeb7a5e9d424208b}\index{ClubPadel.ViewModel.ReservasViewModel@{ClubPadel.ViewModel.ReservasViewModel}!ListaEstados@{ListaEstados}}
+\index{ListaEstados@{ListaEstados}!ClubPadel.ViewModel.ReservasViewModel@{ClubPadel.ViewModel.ReservasViewModel}}
+\doxysubsubsection{\texorpdfstring{ListaEstados}{ListaEstados}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_reservas_view_model_aef992f4d5f31d86faeb7a5e9d424208b} 
+Observable\+Collection$<$string$>$ Club\+Padel.\+View\+Model.\+Reservas\+View\+Model.\+Lista\+Estados\hspace{0.3cm}{\ttfamily [get]}}
+
+{\bfseries Initial value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{=}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{new}\ ObservableCollection<string>\ \{\ \textcolor{stringliteral}{"{}Confirmada"{}},\ \textcolor{stringliteral}{"{}Cancelada"{}},\ \textcolor{stringliteral}{"{}Pendiente"{}}\ \}}
+
+\end{DoxyCode}
+
+
+Definition at line \doxymbox{\hyperlink{_reservas_view_model_8cs_source_l00039}{39}} of file \doxymbox{\hyperlink{_reservas_view_model_8cs_source}{Reservas\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_reservas_view_model_ac582ebeb9919b45c6e3a7c0efb6a7f9e}\index{ClubPadel.ViewModel.ReservasViewModel@{ClubPadel.ViewModel.ReservasViewModel}!ListaInstalaciones@{ListaInstalaciones}}
+\index{ListaInstalaciones@{ListaInstalaciones}!ClubPadel.ViewModel.ReservasViewModel@{ClubPadel.ViewModel.ReservasViewModel}}
+\doxysubsubsection{\texorpdfstring{ListaInstalaciones}{ListaInstalaciones}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_reservas_view_model_ac582ebeb9919b45c6e3a7c0efb6a7f9e} 
+Observable\+Collection$<$\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_instalaciones}{Instalaciones}}$>$ Club\+Padel.\+View\+Model.\+Reservas\+View\+Model.\+Lista\+Instalaciones\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_reservas_view_model_8cs_source_l00037}{37}} of file \doxymbox{\hyperlink{_reservas_view_model_8cs_source}{Reservas\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_reservas_view_model_a2256d03ef42ec14a442f134a1cb54b71}\index{ClubPadel.ViewModel.ReservasViewModel@{ClubPadel.ViewModel.ReservasViewModel}!ListaReservas@{ListaReservas}}
+\index{ListaReservas@{ListaReservas}!ClubPadel.ViewModel.ReservasViewModel@{ClubPadel.ViewModel.ReservasViewModel}}
+\doxysubsubsection{\texorpdfstring{ListaReservas}{ListaReservas}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_reservas_view_model_a2256d03ef42ec14a442f134a1cb54b71} 
+Observable\+Collection$<$\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_reservas}{Reservas}}$>$ Club\+Padel.\+View\+Model.\+Reservas\+View\+Model.\+Lista\+Reservas\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_reservas_view_model_8cs_source_l00026}{26}} of file \doxymbox{\hyperlink{_reservas_view_model_8cs_source}{Reservas\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_reservas_view_model_ae01496a1aeb032b9943fa2759c883db4}\index{ClubPadel.ViewModel.ReservasViewModel@{ClubPadel.ViewModel.ReservasViewModel}!ListaSocios@{ListaSocios}}
+\index{ListaSocios@{ListaSocios}!ClubPadel.ViewModel.ReservasViewModel@{ClubPadel.ViewModel.ReservasViewModel}}
+\doxysubsubsection{\texorpdfstring{ListaSocios}{ListaSocios}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_reservas_view_model_ae01496a1aeb032b9943fa2759c883db4} 
+Observable\+Collection$<$\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_socios}{Socios}}$>$ Club\+Padel.\+View\+Model.\+Reservas\+View\+Model.\+Lista\+Socios\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_reservas_view_model_8cs_source_l00036}{36}} of file \doxymbox{\hyperlink{_reservas_view_model_8cs_source}{Reservas\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_reservas_view_model_ab27cfaa8d431c7f8781b1eb03c79cac8}\index{ClubPadel.ViewModel.ReservasViewModel@{ClubPadel.ViewModel.ReservasViewModel}!NuevoCommand@{NuevoCommand}}
+\index{NuevoCommand@{NuevoCommand}!ClubPadel.ViewModel.ReservasViewModel@{ClubPadel.ViewModel.ReservasViewModel}}
+\doxysubsubsection{\texorpdfstring{NuevoCommand}{NuevoCommand}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_reservas_view_model_ab27cfaa8d431c7f8781b1eb03c79cac8} 
+\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{Relay\+Command}} Club\+Padel.\+View\+Model.\+Reservas\+View\+Model.\+Nuevo\+Command\hspace{0.3cm}{\ttfamily [get]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_reservas_view_model_8cs_source_l00133}{133}} of file \doxymbox{\hyperlink{_reservas_view_model_8cs_source}{Reservas\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_reservas_view_model_a0e74ffe2df14e3ae6f1e827a7d6603f4}\index{ClubPadel.ViewModel.ReservasViewModel@{ClubPadel.ViewModel.ReservasViewModel}!ReservaSeleccionada@{ReservaSeleccionada}}
+\index{ReservaSeleccionada@{ReservaSeleccionada}!ClubPadel.ViewModel.ReservasViewModel@{ClubPadel.ViewModel.ReservasViewModel}}
+\doxysubsubsection{\texorpdfstring{ReservaSeleccionada}{ReservaSeleccionada}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_reservas_view_model_a0e74ffe2df14e3ae6f1e827a7d6603f4} 
+\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_reservas}{Reservas}} Club\+Padel.\+View\+Model.\+Reservas\+View\+Model.\+Reserva\+Seleccionada\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_reservas_view_model_8cs_source_l00055}{55}} of file \doxymbox{\hyperlink{_reservas_view_model_8cs_source}{Reservas\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_reservas_view_model_a3c081a2441e229fe34e45ec0a7409ccc}\index{ClubPadel.ViewModel.ReservasViewModel@{ClubPadel.ViewModel.ReservasViewModel}!SocioSeleccionado@{SocioSeleccionado}}
+\index{SocioSeleccionado@{SocioSeleccionado}!ClubPadel.ViewModel.ReservasViewModel@{ClubPadel.ViewModel.ReservasViewModel}}
+\doxysubsubsection{\texorpdfstring{SocioSeleccionado}{SocioSeleccionado}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_reservas_view_model_a3c081a2441e229fe34e45ec0a7409ccc} 
+\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_socios}{Socios}} Club\+Padel.\+View\+Model.\+Reservas\+View\+Model.\+Socio\+Seleccionado\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_reservas_view_model_8cs_source_l00081}{81}} of file \doxymbox{\hyperlink{_reservas_view_model_8cs_source}{Reservas\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_reservas_view_model_afc5e91863ef079c0bd853bf8dab2c2a1}\index{ClubPadel.ViewModel.ReservasViewModel@{ClubPadel.ViewModel.ReservasViewModel}!TextoBusqueda@{TextoBusqueda}}
+\index{TextoBusqueda@{TextoBusqueda}!ClubPadel.ViewModel.ReservasViewModel@{ClubPadel.ViewModel.ReservasViewModel}}
+\doxysubsubsection{\texorpdfstring{TextoBusqueda}{TextoBusqueda}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_reservas_view_model_afc5e91863ef079c0bd853bf8dab2c2a1} 
+string Club\+Padel.\+View\+Model.\+Reservas\+View\+Model.\+Texto\+Busqueda\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_reservas_view_model_8cs_source_l00068}{68}} of file \doxymbox{\hyperlink{_reservas_view_model_8cs_source}{Reservas\+View\+Model.\+cs}}.
+
+
+
+The documentation for this class was generated from the following file:\+\begin{DoxyCompactItemize}
+\item 
+Club\+Padel.\+View\+Model/\+Reservas\+View\+Model.\+cs\end{DoxyCompactItemize}

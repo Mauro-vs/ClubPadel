@@ -1,0 +1,66 @@
+\doxysection{Repositorio\+Socios\+Tests.\+cs}
+\hypertarget{_repositorio_socios_tests_8cs_source}{}\label{_repositorio_socios_tests_8cs_source}\index{ClubPadel.Test/RepositorioSociosTests.cs@{ClubPadel.Test/RepositorioSociosTests.cs}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00001}00001\ \textcolor{keyword}{using\ }\doxymbox{\hyperlink{namespace_club_padel_1_1_model_1_1_repositorios}{ClubPadel.Model.Repositorios}};}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00002}00002\ }
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00003}00003\ \textcolor{keyword}{namespace\ }\doxymbox{\hyperlink{namespace_club_padel_1_1_tests}{ClubPadel.Tests}}}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00004}00004\ \{}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00009}00009\ \ \ \ \ [TestClass]}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00010}\doxymbox{\hyperlink{class_club_padel_1_1_tests_1_1_repositorio_socios_tests}{00010}}\ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{class_club_padel_1_1_tests_1_1_repositorio_socios_tests}{RepositorioSociosTests}}}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00011}00011\ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00012}00012\ \ \ \ \ \ \ \ \ \textcolor{keyword}{private}\ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_socios}{RepositorioSocios}}?\ \_repo;}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00013}00013\ }
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00017}00017\ \ \ \ \ \ \ \ \ [TestInitialize]}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00018}\doxymbox{\hyperlink{class_club_padel_1_1_tests_1_1_repositorio_socios_tests_a9f356149f4fa94f49a935769c156fdeb}{00018}}\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_club_padel_1_1_tests_1_1_repositorio_socios_tests_a9f356149f4fa94f49a935769c156fdeb}{Inicializar}}()}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00019}00019\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00020}00020\ \ \ \ \ \ \ \ \ \ \ \ \ \_repo\ =\ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_socios}{RepositorioSocios}}();}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00021}00021\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00022}00022\ }
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00026}00026\ \ \ \ \ \ \ \ \ [TestMethod]}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00027}\doxymbox{\hyperlink{class_club_padel_1_1_tests_1_1_repositorio_socios_tests_af85f36d653f2fcf09c480ae6a8bfa10c}{00027}}\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_club_padel_1_1_tests_1_1_repositorio_socios_tests_af85f36d653f2fcf09c480ae6a8bfa10c}{ObtenerTodos\_DevuelveSoloActivos}}()}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00028}00028\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00029}00029\ \ \ \ \ \ \ \ \ \ \ \ \ Assert.IsNotNull(\_repo,\ \textcolor{stringliteral}{"{}\_repo\ no\ debe\ ser\ null"{}});}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00030}00030\ \ \ \ \ \ \ \ \ \ \ \ \ var\ socios\ =\ \_repo!.ObtenerTodos();}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00031}00031\ }
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00032}00032\ \ \ \ \ \ \ \ \ \ \ \ \ Assert.IsNotNull(socios,\ \textcolor{stringliteral}{"{}La\ lista\ no\ debe\ ser\ null"{}});}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00033}00033\ \ \ \ \ \ \ \ \ \ \ \ \ Assert.IsTrue(socios.All(s\ =>\ s.Activo\ ==\ \textcolor{keyword}{true}),}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00034}00034\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Todos\ los\ socios\ deben\ estar\ activos"{}});}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00035}00035\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00036}00036\ }
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00040}00040\ \ \ \ \ \ \ \ \ [TestMethod]}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00041}\doxymbox{\hyperlink{class_club_padel_1_1_tests_1_1_repositorio_socios_tests_a60e4749a2f3710f6fefc7cfac25edbfd}{00041}}\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_club_padel_1_1_tests_1_1_repositorio_socios_tests_a60e4749a2f3710f6fefc7cfac25edbfd}{ObtenerTodosConInactivos\_DevuelveMasQueActivos}}()}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00042}00042\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00043}00043\ \ \ \ \ \ \ \ \ \ \ \ \ Assert.IsNotNull(\_repo,\ \textcolor{stringliteral}{"{}\_repo\ no\ debe\ ser\ null"{}});}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00044}00044\ \ \ \ \ \ \ \ \ \ \ \ \ var\ activos\ =\ \_repo!.ObtenerTodos();}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00045}00045\ \ \ \ \ \ \ \ \ \ \ \ \ var\ todos\ =\ \_repo.ObtenerTodosConInactivos();}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00046}00046\ }
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00047}00047\ \ \ \ \ \ \ \ \ \ \ \ \ Assert.IsTrue(todos.Count\ >=\ activos.Count,}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00048}00048\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}El\ total\ con\ inactivos\ debe\ ser\ mayor\ o\ igual\ que\ solo\ activos"{}});}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00049}00049\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00050}00050\ }
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00054}00054\ \ \ \ \ \ \ \ \ [TestMethod]}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00055}\doxymbox{\hyperlink{class_club_padel_1_1_tests_1_1_repositorio_socios_tests_a8884fc299e0a62d4c6a19f419481ff8b}{00055}}\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_club_padel_1_1_tests_1_1_repositorio_socios_tests_a8884fc299e0a62d4c6a19f419481ff8b}{ObtenerPorId\_DevuelveSocioCorrecto}}()}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00056}00056\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00057}00057\ \ \ \ \ \ \ \ \ \ \ \ \ Assert.IsNotNull(\_repo,\ \textcolor{stringliteral}{"{}\_repo\ no\ debe\ ser\ null"{}});}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00058}00058\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Obtenemos\ el\ primer\ socio\ existente}}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00059}00059\ \ \ \ \ \ \ \ \ \ \ \ \ var\ primero\ =\ \_repo!.ObtenerTodos().FirstOrDefault();}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00060}00060\ }
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00061}00061\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (primero\ ==\ \textcolor{keyword}{null})}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00062}00062\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00063}00063\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ Assert.Inconclusive(\textcolor{stringliteral}{"{}No\ hay\ socios\ en\ la\ base\ de\ datos\ para\ probar."{}});}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00064}00064\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00065}00065\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00066}00066\ }
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00067}00067\ \ \ \ \ \ \ \ \ \ \ \ \ var\ resultado\ =\ \_repo.ObtenerPorId(primero.IdSocio);}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00068}00068\ }
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00069}00069\ \ \ \ \ \ \ \ \ \ \ \ \ Assert.IsNotNull(resultado,\ \textcolor{stringliteral}{"{}El\ socio\ debe\ existir"{}});}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00070}00070\ \ \ \ \ \ \ \ \ \ \ \ \ Assert.AreEqual(primero.IdSocio,\ resultado.IdSocio,}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00071}00071\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}El\ ID\ debe\ coincidir"{}});}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00072}00072\ \ \ \ \ \ \ \ \ \ \ \ \ Assert.AreEqual(primero.Nombre,\ resultado.Nombre,}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00073}00073\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}El\ nombre\ debe\ coincidir"{}});}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00074}00074\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00075}00075\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_repositorio_socios_tests_8cs_source_l00076}00076\ \}}
+
+\end{DoxyCode}

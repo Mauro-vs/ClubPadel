@@ -1,0 +1,247 @@
+﻿<UserControl x:Class="ClubPadel.View.View.CuotasView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             mc:Ignorable="d">
+
+    <UserControl.Resources>
+        <Style x:Key="EstiloLabel" TargetType="TextBlock">
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Foreground" Value="#333333"/>
+            <Setter Property="Margin"     Value="0,10,0,4"/>
+        </Style>
+        <Style x:Key="EstiloInput" TargetType="TextBox">
+            <Setter Property="Height"      Value="32"/>
+            <Setter Property="Padding"     Value="8,4"/>
+            <Setter Property="FontSize"    Value="13"/>
+            <Setter Property="BorderBrush" Value="#CCCCCC"/>
+        </Style>
+        <Style x:Key="EstiloBoton" TargetType="Button">
+            <Setter Property="Height"          Value="36"/>
+            <Setter Property="Padding"         Value="16,0"/>
+            <Setter Property="FontSize"        Value="13"/>
+            <Setter Property="FontWeight"      Value="SemiBold"/>
+            <Setter Property="Cursor"          Value="Hand"/>
+            <Setter Property="BorderThickness" Value="0"/>
+        </Style>
+    </UserControl.Resources>
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="280"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- datagrid -->
+        <DockPanel Grid.Column="0" Margin="0,0,16,0">
+
+            <!-- Panel de generación masiva -->
+            <Border DockPanel.Dock="Top"
+                    Background="White" CornerRadius="8"
+                    BorderBrush="#E0E0E0" BorderThickness="1"
+                    Padding="16,12" Margin="0,0,0,12">
+                <Border.Effect>
+                    <DropShadowEffect Color="#CCCCCC" BlurRadius="6"
+                                      ShadowDepth="1" Opacity="0.3"/>
+                </Border.Effect>
+
+                <StackPanel>
+                    <TextBlock Text="⚡ Generación automática de cuotas"
+                               FontSize="14" FontWeight="Bold"
+                               Foreground="#1B5E20" Margin="0,0,0,10"/>
+
+                    <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+
+                        <!-- Mes -->
+                        <StackPanel Margin="0,0,16,0">
+                            <TextBlock Text="Mes" FontWeight="SemiBold"
+                                       FontSize="12" Margin="0,0,0,4"/>
+                            <ComboBox ItemsSource="{Binding ListaMeses}"
+                                      SelectedValue="{Binding MesGenerar}"
+                                      SelectedValuePath="Numero"
+                                      DisplayMemberPath="Nombre"
+                                      Width="120" Height="30" FontSize="13"/>
+                        </StackPanel>
+
+                        <!-- Año -->
+                        <StackPanel Margin="0,0,16,0">
+                            <TextBlock Text="Año" FontWeight="SemiBold"
+                                       FontSize="12" Margin="0,0,0,4"/>
+                            <TextBox Text="{Binding AnyoGenerar,
+                                                UpdateSourceTrigger=PropertyChanged}"
+                                     Width="80" Height="30" Padding="6,4"
+                                     FontSize="13" BorderBrush="#CCCCCC"/>
+                        </StackPanel>
+
+                        <!-- Botón generar -->
+                        <StackPanel VerticalAlignment="Bottom">
+                            <Button Content="⚡ Generar cuotas del mes"
+                                    Command="{Binding GenerarCuotasCommand}"
+                                    Height="30" Padding="16,0"
+                                    FontSize="13" FontWeight="SemiBold"
+                                    Background="#1565C0" Foreground="White"
+                                    BorderThickness="0" Cursor="Hand"/>
+                        </StackPanel>
+
+                    </StackPanel>
+
+                    <TextBlock FontSize="11" Foreground="#888888"
+                               Margin="0,8,0,0" TextWrapping="Wrap">
+                        El importe se calcula automáticamente:
+                        <Bold>horas reservadas × precio/hora de cada instalación.</Bold>
+                        Solo se generan cuotas para socios con reservas ese mes.
+                    </TextBlock>
+                </StackPanel>
+            </Border>
+
+            <!-- Barra superior con botón y filtro -->
+            <StackPanel DockPanel.Dock="Top" Orientation="Horizontal"
+                        Margin="0,0,0,12" VerticalAlignment="Center">
+
+                <Button Content="➕ Nueva cuota"
+                        Command="{Binding NuevoCommand}"
+                        Style="{StaticResource EstiloBoton}"
+                        Background="#2E7D32" Foreground="White"
+                        Margin="0,0,16,0"/>
+
+                <CheckBox Content="Mostrar solo pendientes"
+                          IsChecked="{Binding SoloMostrarPendientes}"
+                          VerticalAlignment="Center"
+                          FontSize="13"/>
+            </StackPanel>
+
+            <!-- DataGrid -->
+            <DataGrid ItemsSource="{Binding ListaCuotas}"
+                      SelectedItem="{Binding CuotaSeleccionada}"
+                      AutoGenerateColumns="False"
+                      IsReadOnly="True"
+                      SelectionMode="Single"
+                      GridLinesVisibility="Horizontal"
+                      AlternatingRowBackground="#F9FBF9"
+                      RowBackground="White"
+                      BorderBrush="#E0E0E0"
+                      FontSize="13">
+
+                <DataGrid.ColumnHeaderStyle>
+                    <Style TargetType="DataGridColumnHeader">
+                        <Setter Property="Background" Value="#1B5E20"/>
+                        <Setter Property="Foreground" Value="White"/>
+                        <Setter Property="FontWeight" Value="SemiBold"/>
+                        <Setter Property="Padding"    Value="10,8"/>
+                    </Style>
+                </DataGrid.ColumnHeaderStyle>
+
+                <!-- Colorear filas según estado de pago -->
+                <DataGrid.RowStyle>
+                    <Style TargetType="DataGridRow">
+                        <Style.Triggers>
+                            <DataTrigger Binding="{Binding Pagado}" Value="False">
+                                <Setter Property="Background" Value="#FFF3E0"/>
+                            </DataTrigger>
+                            <DataTrigger Binding="{Binding Pagado}" Value="True">
+                                <Setter Property="Background" Value="#E8F5E9"/>
+                            </DataTrigger>
+                        </Style.Triggers>
+                    </Style>
+                </DataGrid.RowStyle>
+
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="ID"
+                                        Binding="{Binding IdCuota}"
+                                        Width="45"/>
+                    <DataGridTextColumn Header="Socio"
+                                        Binding="{Binding Socios.Nombre}"
+                                        Width="120"/>
+                    <DataGridTextColumn Header="Apellidos"
+                                        Binding="{Binding Socios.Apellidos}"
+                                        Width="130"/>
+                    <DataGridTextColumn Header="Mes"
+                                        Binding="{Binding Mes}"
+                                        Width="50"/>
+                    <DataGridTextColumn Header="Año"
+                                        Binding="{Binding Año}"
+                                        Width="60"/>
+                    <DataGridTextColumn Header="Importe"
+                                        Binding="{Binding Importe,
+                                            StringFormat={}{0:C}}"
+                                        Width="90"/>
+                    <DataGridCheckBoxColumn Header="Pagada"
+                                            Binding="{Binding Pagado}"
+                                            Width="65"/>
+                    <DataGridTextColumn Header="Fecha pago"
+                                        Binding="{Binding FechaPago,
+                                            StringFormat=dd/MM/yyyy}"
+                                        Width="90"/>
+                </DataGrid.Columns>
+            </DataGrid>
+        </DockPanel>
+
+        <!-- formularios -->
+        <Border Grid.Column="1" Background="White" CornerRadius="8"
+                Padding="20" BorderBrush="#E0E0E0" BorderThickness="1">
+            <Border.Effect>
+                <DropShadowEffect Color="#CCCCCC" BlurRadius="6"
+                                  ShadowDepth="1" Opacity="0.3"/>
+            </Border.Effect>
+
+            <StackPanel>
+                <TextBlock Text="Datos de la cuota"
+                           FontSize="16" FontWeight="Bold"
+                           Foreground="#1B5E20" Margin="0,0,0,10"/>
+
+                <Separator Margin="0,0,0,6"/>
+
+                <TextBlock Text="Socio *" Style="{StaticResource EstiloLabel}"/>
+                <ComboBox ItemsSource="{Binding ListaSocios}"
+                          SelectedItem="{Binding SocioSeleccionado}"
+                          DisplayMemberPath="Nombre"
+                          Height="32" FontSize="13"/>
+
+                <TextBlock Text="Mes *" Style="{StaticResource EstiloLabel}"/>
+                <ComboBox ItemsSource="{Binding ListaMeses}"
+                          SelectedValue="{Binding Mes}"
+                          SelectedValuePath="Numero"
+                          DisplayMemberPath="Nombre"
+                          Height="32" FontSize="13"/>
+
+                <TextBlock Text="Año *" Style="{StaticResource EstiloLabel}"/>
+                <TextBox Text="{Binding Anyo, UpdateSourceTrigger=PropertyChanged}"
+                         Style="{StaticResource EstiloInput}"/>
+
+                <TextBlock Text="Importe (€) *" Style="{StaticResource EstiloLabel}"/>
+                <TextBox Text="{Binding Importe, UpdateSourceTrigger=PropertyChanged}"
+                         Style="{StaticResource EstiloInput}"/>
+
+                <TextBlock Text="* Campos obligatorios"
+                           FontSize="11" Foreground="#999999"
+                           Margin="0,10,0,20"/>
+
+                <Button Content="💾 Guardar cuota"
+                        Command="{Binding GuardarCommand}"
+                        Style="{StaticResource EstiloBoton}"
+                        Background="#2E7D32" Foreground="White"
+                        Margin="0,0,0,8"/>
+
+                <Button Content="✖ Cancelar"
+                        Command="{Binding CancelarCommand}"
+                        Style="{StaticResource EstiloBoton}"
+                        Background="#757575" Foreground="White"
+                        Margin="0,0,0,8"/>
+
+                <Separator Margin="0,8"/>
+
+                <Button Content="✅ Marcar como pagada"
+                        Command="{Binding MarcarPagadaCommand}"
+                        Style="{StaticResource EstiloBoton}"
+                        Background="#1565C0" Foreground="White"
+                        Margin="0,0,0,8"/>
+
+                <Button Content="🗑 Eliminar cuota"
+                        Command="{Binding EliminarCommand}"
+                        Style="{StaticResource EstiloBoton}"
+                        Background="#C62828" Foreground="White"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</UserControl>

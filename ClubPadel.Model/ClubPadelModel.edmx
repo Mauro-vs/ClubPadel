@@ -1,0 +1,474 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+  <!-- EF Runtime content -->
+  <edmx:Runtime>
+    <!-- SSDL content -->
+    <edmx:StorageModels>
+    <Schema Namespace="ClubPadelModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+        <EntityType Name="Cuotas">
+          <Key>
+            <PropertyRef Name="IdCuota" />
+          </Key>
+          <Property Name="IdCuota" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="IdSocio" Type="int" />
+          <Property Name="Mes" Type="int" />
+          <Property Name="Año" Type="int" />
+          <Property Name="Pagado" Type="bit" />
+          <Property Name="FechaPago" Type="date" />
+          <Property Name="Importe" Type="decimal" Precision="10" Scale="2" />
+        </EntityType>
+        <EntityType Name="Empleados">
+          <Key>
+            <PropertyRef Name="IdEmpleado" />
+          </Key>
+          <Property Name="IdEmpleado" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="Nombre" Type="varchar" MaxLength="100" />
+          <Property Name="Usuario" Type="varchar" MaxLength="50" />
+          <Property Name="Rol" Type="varchar" MaxLength="50" />
+          <Property Name="Activo" Type="bit" />
+        </EntityType>
+        <EntityType Name="Instalaciones">
+          <Key>
+            <PropertyRef Name="IdInstalacion" />
+          </Key>
+          <Property Name="IdInstalacion" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="Nombre" Type="varchar" MaxLength="50" />
+          <Property Name="Tipo" Type="varchar" MaxLength="50" />
+          <Property Name="PrecioHora" Type="decimal" Precision="10" Scale="2" />
+          <Property Name="Activa" Type="bit" />
+        </EntityType>
+        <EntityType Name="PagosReservas">
+          <Key>
+            <PropertyRef Name="IdPago" />
+          </Key>
+          <Property Name="IdPago" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="IdReserva" Type="int" />
+          <Property Name="IdEmpleado" Type="int" />
+          <Property Name="Importe" Type="decimal" Precision="10" Scale="2" />
+          <Property Name="FechaPago" Type="date" />
+          <Property Name="MetodoPago" Type="varchar" MaxLength="50" />
+        </EntityType>
+        <EntityType Name="Reservas">
+          <Key>
+            <PropertyRef Name="IdReserva" />
+          </Key>
+          <Property Name="IdReserva" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="IdSocio" Type="int" />
+          <Property Name="IdInstalacion" Type="int" />
+          <Property Name="IdEmpleado" Type="int" />
+          <Property Name="Fecha" Type="date" />
+          <Property Name="HoraInicio" Type="time" Precision="7" />
+          <Property Name="HoraFin" Type="time" Precision="7" />
+          <Property Name="Estado" Type="varchar" MaxLength="20" />
+        </EntityType>
+        <EntityType Name="Socios">
+          <Key>
+            <PropertyRef Name="IdSocio" />
+          </Key>
+          <Property Name="IdSocio" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="Nombre" Type="varchar" MaxLength="50" />
+          <Property Name="Apellidos" Type="varchar" MaxLength="100" />
+          <Property Name="DNI" Type="varchar" MaxLength="20" />
+          <Property Name="Telefono" Type="varchar" MaxLength="20" />
+          <Property Name="Email" Type="varchar" MaxLength="100" />
+          <Property Name="FechaAlta" Type="date" />
+          <Property Name="Activo" Type="bit" />
+        </EntityType>
+        <Association Name="FK__Cuotas__IdSocio__2D27B809">
+          <End Role="Socios" Type="Self.Socios" Multiplicity="0..1" />
+          <End Role="Cuotas" Type="Self.Cuotas" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Socios">
+              <PropertyRef Name="IdSocio" />
+            </Principal>
+            <Dependent Role="Cuotas">
+              <PropertyRef Name="IdSocio" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__PagosRese__IdEmp__35BCFE0A">
+          <End Role="Empleados" Type="Self.Empleados" Multiplicity="0..1" />
+          <End Role="PagosReservas" Type="Self.PagosReservas" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Empleados">
+              <PropertyRef Name="IdEmpleado" />
+            </Principal>
+            <Dependent Role="PagosReservas">
+              <PropertyRef Name="IdEmpleado" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__PagosRese__IdRes__34C8D9D1">
+          <End Role="Reservas" Type="Self.Reservas" Multiplicity="0..1" />
+          <End Role="PagosReservas" Type="Self.PagosReservas" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Reservas">
+              <PropertyRef Name="IdReserva" />
+            </Principal>
+            <Dependent Role="PagosReservas">
+              <PropertyRef Name="IdReserva" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Reservas__IdEmpl__31EC6D26">
+          <End Role="Empleados" Type="Self.Empleados" Multiplicity="0..1" />
+          <End Role="Reservas" Type="Self.Reservas" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Empleados">
+              <PropertyRef Name="IdEmpleado" />
+            </Principal>
+            <Dependent Role="Reservas">
+              <PropertyRef Name="IdEmpleado" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Reservas__IdInst__30F848ED">
+          <End Role="Instalaciones" Type="Self.Instalaciones" Multiplicity="0..1" />
+          <End Role="Reservas" Type="Self.Reservas" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Instalaciones">
+              <PropertyRef Name="IdInstalacion" />
+            </Principal>
+            <Dependent Role="Reservas">
+              <PropertyRef Name="IdInstalacion" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Reservas__IdSoci__300424B4">
+          <End Role="Socios" Type="Self.Socios" Multiplicity="0..1" />
+          <End Role="Reservas" Type="Self.Reservas" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Socios">
+              <PropertyRef Name="IdSocio" />
+            </Principal>
+            <Dependent Role="Reservas">
+              <PropertyRef Name="IdSocio" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <EntityContainer Name="ClubPadelModelStoreContainer">
+          <EntitySet Name="Cuotas" EntityType="Self.Cuotas" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Empleados" EntityType="Self.Empleados" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Instalaciones" EntityType="Self.Instalaciones" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="PagosReservas" EntityType="Self.PagosReservas" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Reservas" EntityType="Self.Reservas" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Socios" EntityType="Self.Socios" Schema="dbo" store:Type="Tables" />
+          <AssociationSet Name="FK__Cuotas__IdSocio__2D27B809" Association="Self.FK__Cuotas__IdSocio__2D27B809">
+            <End Role="Socios" EntitySet="Socios" />
+            <End Role="Cuotas" EntitySet="Cuotas" />
+          </AssociationSet>
+          <AssociationSet Name="FK__PagosRese__IdEmp__35BCFE0A" Association="Self.FK__PagosRese__IdEmp__35BCFE0A">
+            <End Role="Empleados" EntitySet="Empleados" />
+            <End Role="PagosReservas" EntitySet="PagosReservas" />
+          </AssociationSet>
+          <AssociationSet Name="FK__PagosRese__IdRes__34C8D9D1" Association="Self.FK__PagosRese__IdRes__34C8D9D1">
+            <End Role="Reservas" EntitySet="Reservas" />
+            <End Role="PagosReservas" EntitySet="PagosReservas" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Reservas__IdEmpl__31EC6D26" Association="Self.FK__Reservas__IdEmpl__31EC6D26">
+            <End Role="Empleados" EntitySet="Empleados" />
+            <End Role="Reservas" EntitySet="Reservas" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Reservas__IdInst__30F848ED" Association="Self.FK__Reservas__IdInst__30F848ED">
+            <End Role="Instalaciones" EntitySet="Instalaciones" />
+            <End Role="Reservas" EntitySet="Reservas" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Reservas__IdSoci__300424B4" Association="Self.FK__Reservas__IdSoci__300424B4">
+            <End Role="Socios" EntitySet="Socios" />
+            <End Role="Reservas" EntitySet="Reservas" />
+          </AssociationSet>
+        </EntityContainer>
+      </Schema></edmx:StorageModels>
+    <!-- CSDL content -->
+    <edmx:ConceptualModels>
+      <Schema Namespace="ClubPadelModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+        <EntityType Name="Cuotas">
+          <Key>
+            <PropertyRef Name="IdCuota" />
+          </Key>
+          <Property Name="IdCuota" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="IdSocio" Type="Int32" />
+          <Property Name="Mes" Type="Int32" />
+          <Property Name="Año" Type="Int32" />
+          <Property Name="Pagado" Type="Boolean" />
+          <Property Name="FechaPago" Type="DateTime" Precision="0" />
+          <Property Name="Importe" Type="Decimal" Precision="10" Scale="2" />
+          <NavigationProperty Name="Socios" Relationship="Self.FK__Cuotas__IdSocio__2D27B809" FromRole="Cuotas" ToRole="Socios" />
+        </EntityType>
+        <EntityType Name="Empleados">
+          <Key>
+            <PropertyRef Name="IdEmpleado" />
+          </Key>
+          <Property Name="IdEmpleado" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Nombre" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="Usuario" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="Rol" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="Activo" Type="Boolean" />
+          <NavigationProperty Name="PagosReservas" Relationship="Self.FK__PagosRese__IdEmp__35BCFE0A" FromRole="Empleados" ToRole="PagosReservas" />
+          <NavigationProperty Name="Reservas" Relationship="Self.FK__Reservas__IdEmpl__31EC6D26" FromRole="Empleados" ToRole="Reservas" />
+        </EntityType>
+        <EntityType Name="Instalaciones">
+          <Key>
+            <PropertyRef Name="IdInstalacion" />
+          </Key>
+          <Property Name="IdInstalacion" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Nombre" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="Tipo" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="PrecioHora" Type="Decimal" Precision="10" Scale="2" />
+          <Property Name="Activa" Type="Boolean" />
+          <NavigationProperty Name="Reservas" Relationship="Self.FK__Reservas__IdInst__30F848ED" FromRole="Instalaciones" ToRole="Reservas" />
+        </EntityType>
+        <EntityType Name="PagosReservas">
+          <Key>
+            <PropertyRef Name="IdPago" />
+          </Key>
+          <Property Name="IdPago" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="IdReserva" Type="Int32" />
+          <Property Name="IdEmpleado" Type="Int32" />
+          <Property Name="Importe" Type="Decimal" Precision="10" Scale="2" />
+          <Property Name="FechaPago" Type="DateTime" Precision="0" />
+          <Property Name="MetodoPago" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <NavigationProperty Name="Empleados" Relationship="Self.FK__PagosRese__IdEmp__35BCFE0A" FromRole="PagosReservas" ToRole="Empleados" />
+          <NavigationProperty Name="Reservas" Relationship="Self.FK__PagosRese__IdRes__34C8D9D1" FromRole="PagosReservas" ToRole="Reservas" />
+        </EntityType>
+        <EntityType Name="Reservas">
+          <Key>
+            <PropertyRef Name="IdReserva" />
+          </Key>
+          <Property Name="IdReserva" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="IdSocio" Type="Int32" />
+          <Property Name="IdInstalacion" Type="Int32" />
+          <Property Name="IdEmpleado" Type="Int32" />
+          <Property Name="Fecha" Type="DateTime" Precision="0" />
+          <Property Name="HoraInicio" Type="Time" Precision="7" />
+          <Property Name="HoraFin" Type="Time" Precision="7" />
+          <Property Name="Estado" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+          <NavigationProperty Name="Empleados" Relationship="Self.FK__Reservas__IdEmpl__31EC6D26" FromRole="Reservas" ToRole="Empleados" />
+          <NavigationProperty Name="Instalaciones" Relationship="Self.FK__Reservas__IdInst__30F848ED" FromRole="Reservas" ToRole="Instalaciones" />
+          <NavigationProperty Name="PagosReservas" Relationship="Self.FK__PagosRese__IdRes__34C8D9D1" FromRole="Reservas" ToRole="PagosReservas" />
+          <NavigationProperty Name="Socios" Relationship="Self.FK__Reservas__IdSoci__300424B4" FromRole="Reservas" ToRole="Socios" />
+        </EntityType>
+        <EntityType Name="Socios">
+          <Key>
+            <PropertyRef Name="IdSocio" />
+          </Key>
+          <Property Name="IdSocio" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Nombre" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="Apellidos" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="DNI" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+          <Property Name="Telefono" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+          <Property Name="Email" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="FechaAlta" Type="DateTime" Precision="0" />
+          <Property Name="Activo" Type="Boolean" />
+          <NavigationProperty Name="Cuotas" Relationship="Self.FK__Cuotas__IdSocio__2D27B809" FromRole="Socios" ToRole="Cuotas" />
+          <NavigationProperty Name="Reservas" Relationship="Self.FK__Reservas__IdSoci__300424B4" FromRole="Socios" ToRole="Reservas" />
+        </EntityType>
+        <Association Name="FK__Cuotas__IdSocio__2D27B809">
+          <End Role="Socios" Type="Self.Socios" Multiplicity="0..1" />
+          <End Role="Cuotas" Type="Self.Cuotas" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Socios">
+              <PropertyRef Name="IdSocio" />
+            </Principal>
+            <Dependent Role="Cuotas">
+              <PropertyRef Name="IdSocio" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__PagosRese__IdEmp__35BCFE0A">
+          <End Role="Empleados" Type="Self.Empleados" Multiplicity="0..1" />
+          <End Role="PagosReservas" Type="Self.PagosReservas" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Empleados">
+              <PropertyRef Name="IdEmpleado" />
+            </Principal>
+            <Dependent Role="PagosReservas">
+              <PropertyRef Name="IdEmpleado" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Reservas__IdEmpl__31EC6D26">
+          <End Role="Empleados" Type="Self.Empleados" Multiplicity="0..1" />
+          <End Role="Reservas" Type="Self.Reservas" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Empleados">
+              <PropertyRef Name="IdEmpleado" />
+            </Principal>
+            <Dependent Role="Reservas">
+              <PropertyRef Name="IdEmpleado" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Reservas__IdInst__30F848ED">
+          <End Role="Instalaciones" Type="Self.Instalaciones" Multiplicity="0..1" />
+          <End Role="Reservas" Type="Self.Reservas" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Instalaciones">
+              <PropertyRef Name="IdInstalacion" />
+            </Principal>
+            <Dependent Role="Reservas">
+              <PropertyRef Name="IdInstalacion" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__PagosRese__IdRes__34C8D9D1">
+          <End Role="Reservas" Type="Self.Reservas" Multiplicity="0..1" />
+          <End Role="PagosReservas" Type="Self.PagosReservas" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Reservas">
+              <PropertyRef Name="IdReserva" />
+            </Principal>
+            <Dependent Role="PagosReservas">
+              <PropertyRef Name="IdReserva" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Reservas__IdSoci__300424B4">
+          <End Role="Socios" Type="Self.Socios" Multiplicity="0..1" />
+          <End Role="Reservas" Type="Self.Reservas" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Socios">
+              <PropertyRef Name="IdSocio" />
+            </Principal>
+            <Dependent Role="Reservas">
+              <PropertyRef Name="IdSocio" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <EntityContainer Name="ClubPadelEntities" annotation:LazyLoadingEnabled="true">
+          <EntitySet Name="Cuotas" EntityType="Self.Cuotas" />
+          <EntitySet Name="Empleados" EntityType="Self.Empleados" />
+          <EntitySet Name="Instalaciones" EntityType="Self.Instalaciones" />
+          <EntitySet Name="PagosReservas" EntityType="Self.PagosReservas" />
+          <EntitySet Name="Reservas" EntityType="Self.Reservas" />
+          <EntitySet Name="Socios" EntityType="Self.Socios" />
+          <AssociationSet Name="FK__Cuotas__IdSocio__2D27B809" Association="Self.FK__Cuotas__IdSocio__2D27B809">
+            <End Role="Socios" EntitySet="Socios" />
+            <End Role="Cuotas" EntitySet="Cuotas" />
+          </AssociationSet>
+          <AssociationSet Name="FK__PagosRese__IdEmp__35BCFE0A" Association="Self.FK__PagosRese__IdEmp__35BCFE0A">
+            <End Role="Empleados" EntitySet="Empleados" />
+            <End Role="PagosReservas" EntitySet="PagosReservas" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Reservas__IdEmpl__31EC6D26" Association="Self.FK__Reservas__IdEmpl__31EC6D26">
+            <End Role="Empleados" EntitySet="Empleados" />
+            <End Role="Reservas" EntitySet="Reservas" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Reservas__IdInst__30F848ED" Association="Self.FK__Reservas__IdInst__30F848ED">
+            <End Role="Instalaciones" EntitySet="Instalaciones" />
+            <End Role="Reservas" EntitySet="Reservas" />
+          </AssociationSet>
+          <AssociationSet Name="FK__PagosRese__IdRes__34C8D9D1" Association="Self.FK__PagosRese__IdRes__34C8D9D1">
+            <End Role="Reservas" EntitySet="Reservas" />
+            <End Role="PagosReservas" EntitySet="PagosReservas" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Reservas__IdSoci__300424B4" Association="Self.FK__Reservas__IdSoci__300424B4">
+            <End Role="Socios" EntitySet="Socios" />
+            <End Role="Reservas" EntitySet="Reservas" />
+          </AssociationSet>
+        </EntityContainer>
+      </Schema>
+    </edmx:ConceptualModels>
+    <!-- C-S mapping content -->
+    <edmx:Mappings>
+      <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+        <EntityContainerMapping StorageEntityContainer="ClubPadelModelStoreContainer" CdmEntityContainer="ClubPadelEntities">
+          <EntitySetMapping Name="Cuotas">
+            <EntityTypeMapping TypeName="ClubPadelModel.Cuotas">
+              <MappingFragment StoreEntitySet="Cuotas">
+                <ScalarProperty Name="IdCuota" ColumnName="IdCuota" />
+                <ScalarProperty Name="IdSocio" ColumnName="IdSocio" />
+                <ScalarProperty Name="Mes" ColumnName="Mes" />
+                <ScalarProperty Name="Año" ColumnName="Año" />
+                <ScalarProperty Name="Pagado" ColumnName="Pagado" />
+                <ScalarProperty Name="FechaPago" ColumnName="FechaPago" />
+                <ScalarProperty Name="Importe" ColumnName="Importe" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Empleados">
+            <EntityTypeMapping TypeName="ClubPadelModel.Empleados">
+              <MappingFragment StoreEntitySet="Empleados">
+                <ScalarProperty Name="IdEmpleado" ColumnName="IdEmpleado" />
+                <ScalarProperty Name="Nombre" ColumnName="Nombre" />
+                <ScalarProperty Name="Usuario" ColumnName="Usuario" />
+                <ScalarProperty Name="Rol" ColumnName="Rol" />
+                <ScalarProperty Name="Activo" ColumnName="Activo" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Instalaciones">
+            <EntityTypeMapping TypeName="ClubPadelModel.Instalaciones">
+              <MappingFragment StoreEntitySet="Instalaciones">
+                <ScalarProperty Name="IdInstalacion" ColumnName="IdInstalacion" />
+                <ScalarProperty Name="Nombre" ColumnName="Nombre" />
+                <ScalarProperty Name="Tipo" ColumnName="Tipo" />
+                <ScalarProperty Name="PrecioHora" ColumnName="PrecioHora" />
+                <ScalarProperty Name="Activa" ColumnName="Activa" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="PagosReservas">
+            <EntityTypeMapping TypeName="ClubPadelModel.PagosReservas">
+              <MappingFragment StoreEntitySet="PagosReservas">
+                <ScalarProperty Name="IdPago" ColumnName="IdPago" />
+                <ScalarProperty Name="IdReserva" ColumnName="IdReserva" />
+                <ScalarProperty Name="IdEmpleado" ColumnName="IdEmpleado" />
+                <ScalarProperty Name="Importe" ColumnName="Importe" />
+                <ScalarProperty Name="FechaPago" ColumnName="FechaPago" />
+                <ScalarProperty Name="MetodoPago" ColumnName="MetodoPago" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Reservas">
+            <EntityTypeMapping TypeName="ClubPadelModel.Reservas">
+              <MappingFragment StoreEntitySet="Reservas">
+                <ScalarProperty Name="IdReserva" ColumnName="IdReserva" />
+                <ScalarProperty Name="IdSocio" ColumnName="IdSocio" />
+                <ScalarProperty Name="IdInstalacion" ColumnName="IdInstalacion" />
+                <ScalarProperty Name="IdEmpleado" ColumnName="IdEmpleado" />
+                <ScalarProperty Name="Fecha" ColumnName="Fecha" />
+                <ScalarProperty Name="HoraInicio" ColumnName="HoraInicio" />
+                <ScalarProperty Name="HoraFin" ColumnName="HoraFin" />
+                <ScalarProperty Name="Estado" ColumnName="Estado" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Socios">
+            <EntityTypeMapping TypeName="ClubPadelModel.Socios">
+              <MappingFragment StoreEntitySet="Socios">
+                <ScalarProperty Name="IdSocio" ColumnName="IdSocio" />
+                <ScalarProperty Name="Nombre" ColumnName="Nombre" />
+                <ScalarProperty Name="Apellidos" ColumnName="Apellidos" />
+                <ScalarProperty Name="DNI" ColumnName="DNI" />
+                <ScalarProperty Name="Telefono" ColumnName="Telefono" />
+                <ScalarProperty Name="Email" ColumnName="Email" />
+                <ScalarProperty Name="FechaAlta" ColumnName="FechaAlta" />
+                <ScalarProperty Name="Activo" ColumnName="Activo" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+        </EntityContainerMapping>
+      </Mapping>
+    </edmx:Mappings>
+  </edmx:Runtime>
+  <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <Connection>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="MetadataArtifactProcessing" Value="EmbedInOutputAssembly" />
+      </DesignerInfoPropertySet>
+    </Connection>
+    <Options>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="ValidateOnBuild" Value="true" />
+        <DesignerProperty Name="EnablePluralization" Value="false" />
+        <DesignerProperty Name="IncludeForeignKeysInModel" Value="true" />
+        <DesignerProperty Name="UseLegacyProvider" Value="false" />
+        <DesignerProperty Name="CodeGenerationStrategy" Value="Ninguno" />
+      </DesignerInfoPropertySet>
+    </Options>
+    <!-- Diagram content (shape and connector positions) -->
+    <Diagrams></Diagrams>
+  </Designer>
+</edmx:Edmx>

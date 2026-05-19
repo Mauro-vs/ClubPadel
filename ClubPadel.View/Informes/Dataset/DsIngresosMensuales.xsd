@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DsIngresosMensuales" targetNamespace="http://tempuri.org/DsIngresosMensuales.xsd" xmlns:mstns="http://tempuri.org/DsIngresosMensuales.xsd" xmlns="http://tempuri.org/DsIngresosMensuales.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DsIngresosMensuales" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="DsIngresosMensuales" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DsIngresosMensuales">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="DsIngresosMensuales" msprop:Generator_RowClassName="DsIngresosMensualesRow" msprop:Generator_RowEvHandlerName="DsIngresosMensualesRowChangeEventHandler" msprop:Generator_RowDeletedName="DsIngresosMensualesRowDeleted" msprop:Generator_RowDeletingName="DsIngresosMensualesRowDeleting" msprop:Generator_RowEvArgName="DsIngresosMensualesRowChangeEvent" msprop:Generator_TablePropName="_DsIngresosMensuales" msprop:Generator_RowChangedName="DsIngresosMensualesRowChanged" msprop:Generator_UserTableName="DsIngresosMensuales" msprop:Generator_RowChangingName="DsIngresosMensualesRowChanging" msprop:Generator_TableClassName="DsIngresosMensualesDataTable" msprop:Generator_TableVarName="tableDsIngresosMensuales">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Mes" msprop:Generator_UserColumnName="Mes" msprop:Generator_ColumnPropNameInTable="MesColumn" msprop:Generator_ColumnPropNameInRow="Mes" msprop:Generator_ColumnVarNameInTable="columnMes" type="xs:int" minOccurs="0" />
+              <xs:element name="Año" msprop:Generator_UserColumnName="Año" msprop:Generator_ColumnPropNameInTable="AñoColumn" msprop:Generator_ColumnPropNameInRow="Año" msprop:Generator_ColumnVarNameInTable="columnAño" type="xs:int" minOccurs="0" />
+              <xs:element name="TotalIngresos" msprop:Generator_UserColumnName="TotalIngresos" msprop:Generator_ColumnPropNameInTable="TotalIngresosColumn" msprop:Generator_ColumnPropNameInRow="TotalIngresos" msprop:Generator_ColumnVarNameInTable="columnTotalIngresos" type="xs:decimal" minOccurs="0" />
+              <xs:element name="NumReservas" msprop:Generator_UserColumnName="NumReservas" msprop:Generator_ColumnPropNameInTable="NumReservasColumn" msprop:Generator_ColumnPropNameInRow="NumReservas" msprop:Generator_ColumnVarNameInTable="columnNumReservas" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

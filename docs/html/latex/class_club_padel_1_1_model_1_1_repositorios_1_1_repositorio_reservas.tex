@@ -1,0 +1,171 @@
+\doxysection{Club\+Padel.\+Model.\+Repositorios.\+Repositorio\+Reservas Class Reference}
+\hypertarget{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_reservas}{}\label{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_reservas}\index{ClubPadel.Model.Repositorios.RepositorioReservas@{ClubPadel.Model.Repositorios.RepositorioReservas}}
+
+
+Repositorio para operaciones CRUD sobre la tabla \doxylink{class_club_padel_1_1_model_1_1_reservas}{Reservas}.  
+
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+List$<$ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_reservas}{Reservas}} $>$ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_reservas_a109735ba09ba2954636cddea32063de2}{Obtener\+Todas}} ()
+\begin{DoxyCompactList}\small\item\em Obtiene todas las reservas con sus datos relacionados. \end{DoxyCompactList}\item 
+List$<$ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_reservas}{Reservas}} $>$ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_reservas_a6831bb8dd2738d36c6866f09eb0d9374}{Obtener\+Por\+Fecha}} (Date\+Time fecha)
+\begin{DoxyCompactList}\small\item\em Obtiene las reservas de una fecha concreta. \end{DoxyCompactList}\item 
+List$<$ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_reservas}{Reservas}} $>$ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_reservas_aaca680b7506da0f7e7b870affd11f96b}{Obtener\+Por\+Rango\+Fechas}} (Date\+Time desde, Date\+Time hasta)
+\begin{DoxyCompactList}\small\item\em Obtiene las reservas entre dos fechas. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_reservas}{Reservas}} \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_reservas_a64e8595f21e8a9689d9ed251cf71ffda}{Obtener\+Por\+Id}} (int id)
+\begin{DoxyCompactList}\small\item\em Busca una reserva por su ID. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_reservas_a0be0689165093ba873495bed64cbcee6}{Insertar}} (\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_reservas}{Reservas}} reserva)
+\begin{DoxyCompactList}\small\item\em Inserta una nueva reserva. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_reservas_a9c82abbce6c54fda119e7d46fe4ad82a}{Actualizar}} (\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_reservas}{Reservas}} reserva)
+\begin{DoxyCompactList}\small\item\em Actualiza el estado u otros datos de una reserva. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_reservas_a1b48dc54dc431a1e9fb8024ce3e46b87}{Cancelar}} (int id)
+\begin{DoxyCompactList}\small\item\em Cancela una reserva cambiando su estado. \end{DoxyCompactList}\item 
+bool \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_reservas_a866c8e4cd757d647ec1c255de4d0900f}{Existe\+Solapamiento}} (int id\+Instalacion, Date\+Time fecha, Time\+Span hora\+Inicio, Time\+Span hora\+Fin, int id\+Reserva\+Excluir=0)
+\begin{DoxyCompactList}\small\item\em Comprueba si una instalación ya tiene una reserva confirmada que se solape con el horario indicado en la fecha dada. Se usa antes de insertar o actualizar una reserva. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Repositorio para operaciones CRUD sobre la tabla \doxylink{class_club_padel_1_1_model_1_1_reservas}{Reservas}. 
+
+Definition at line \doxymbox{\hyperlink{_repositorio_reservas_8cs_source_l00010}{10}} of file \doxymbox{\hyperlink{_repositorio_reservas_8cs_source}{Repositorio\+Reservas.\+cs}}.
+
+
+
+\label{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_reservas_doc-func-members}
+\Hypertarget{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_reservas_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_reservas_a9c82abbce6c54fda119e7d46fe4ad82a}\index{ClubPadel.Model.Repositorios.RepositorioReservas@{ClubPadel.Model.Repositorios.RepositorioReservas}!Actualizar@{Actualizar}}
+\index{Actualizar@{Actualizar}!ClubPadel.Model.Repositorios.RepositorioReservas@{ClubPadel.Model.Repositorios.RepositorioReservas}}
+\doxysubsubsection{\texorpdfstring{Actualizar()}{Actualizar()}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_reservas_a9c82abbce6c54fda119e7d46fe4ad82a} 
+void Club\+Padel.\+Model.\+Repositorios.\+Repositorio\+Reservas.\+Actualizar (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_reservas}{Reservas}}}]{reserva}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Actualiza el estado u otros datos de una reserva. 
+
+
+
+Definition at line \doxymbox{\hyperlink{_repositorio_reservas_8cs_source_l00087}{87}} of file \doxymbox{\hyperlink{_repositorio_reservas_8cs_source}{Repositorio\+Reservas.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_reservas_a1b48dc54dc431a1e9fb8024ce3e46b87}\index{ClubPadel.Model.Repositorios.RepositorioReservas@{ClubPadel.Model.Repositorios.RepositorioReservas}!Cancelar@{Cancelar}}
+\index{Cancelar@{Cancelar}!ClubPadel.Model.Repositorios.RepositorioReservas@{ClubPadel.Model.Repositorios.RepositorioReservas}}
+\doxysubsubsection{\texorpdfstring{Cancelar()}{Cancelar()}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_reservas_a1b48dc54dc431a1e9fb8024ce3e46b87} 
+void Club\+Padel.\+Model.\+Repositorios.\+Repositorio\+Reservas.\+Cancelar (\begin{DoxyParamCaption}\item[{int}]{id}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Cancela una reserva cambiando su estado. 
+
+
+
+Definition at line \doxymbox{\hyperlink{_repositorio_reservas_8cs_source_l00108}{108}} of file \doxymbox{\hyperlink{_repositorio_reservas_8cs_source}{Repositorio\+Reservas.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_reservas_a866c8e4cd757d647ec1c255de4d0900f}\index{ClubPadel.Model.Repositorios.RepositorioReservas@{ClubPadel.Model.Repositorios.RepositorioReservas}!ExisteSolapamiento@{ExisteSolapamiento}}
+\index{ExisteSolapamiento@{ExisteSolapamiento}!ClubPadel.Model.Repositorios.RepositorioReservas@{ClubPadel.Model.Repositorios.RepositorioReservas}}
+\doxysubsubsection{\texorpdfstring{ExisteSolapamiento()}{ExisteSolapamiento()}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_reservas_a866c8e4cd757d647ec1c255de4d0900f} 
+bool Club\+Padel.\+Model.\+Repositorios.\+Repositorio\+Reservas.\+Existe\+Solapamiento (\begin{DoxyParamCaption}\item[{int}]{id\+Instalacion}{, }\item[{Date\+Time}]{fecha}{, }\item[{Time\+Span}]{hora\+Inicio}{, }\item[{Time\+Span}]{hora\+Fin}{, }\item[{int}]{id\+Reserva\+Excluir}{ = {\ttfamily 0}}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Comprueba si una instalación ya tiene una reserva confirmada que se solape con el horario indicado en la fecha dada. Se usa antes de insertar o actualizar una reserva. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id\+Instalacion} & Instalación a comprobar\\
+\hline
+{\em fecha} & Fecha de la reserva\\
+\hline
+{\em hora\+Inicio} & Hora de inicio del nuevo tramo\\
+\hline
+{\em hora\+Fin} & Hora de fin del nuevo tramo\\
+\hline
+{\em id\+Reserva\+Excluir} & ID de la reserva actual al editar (0 si es nueva)\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+True si existe solapamiento, false si el horario está libre
+\end{DoxyReturn}
+
+
+Definition at line \doxymbox{\hyperlink{_repositorio_reservas_8cs_source_l00131}{131}} of file \doxymbox{\hyperlink{_repositorio_reservas_8cs_source}{Repositorio\+Reservas.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_reservas_a0be0689165093ba873495bed64cbcee6}\index{ClubPadel.Model.Repositorios.RepositorioReservas@{ClubPadel.Model.Repositorios.RepositorioReservas}!Insertar@{Insertar}}
+\index{Insertar@{Insertar}!ClubPadel.Model.Repositorios.RepositorioReservas@{ClubPadel.Model.Repositorios.RepositorioReservas}}
+\doxysubsubsection{\texorpdfstring{Insertar()}{Insertar()}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_reservas_a0be0689165093ba873495bed64cbcee6} 
+void Club\+Padel.\+Model.\+Repositorios.\+Repositorio\+Reservas.\+Insertar (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_reservas}{Reservas}}}]{reserva}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Inserta una nueva reserva. 
+
+
+
+Definition at line \doxymbox{\hyperlink{_repositorio_reservas_8cs_source_l00074}{74}} of file \doxymbox{\hyperlink{_repositorio_reservas_8cs_source}{Repositorio\+Reservas.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_reservas_a6831bb8dd2738d36c6866f09eb0d9374}\index{ClubPadel.Model.Repositorios.RepositorioReservas@{ClubPadel.Model.Repositorios.RepositorioReservas}!ObtenerPorFecha@{ObtenerPorFecha}}
+\index{ObtenerPorFecha@{ObtenerPorFecha}!ClubPadel.Model.Repositorios.RepositorioReservas@{ClubPadel.Model.Repositorios.RepositorioReservas}}
+\doxysubsubsection{\texorpdfstring{ObtenerPorFecha()}{ObtenerPorFecha()}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_reservas_a6831bb8dd2738d36c6866f09eb0d9374} 
+List$<$ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_reservas}{Reservas}} $>$ Club\+Padel.\+Model.\+Repositorios.\+Repositorio\+Reservas.\+Obtener\+Por\+Fecha (\begin{DoxyParamCaption}\item[{Date\+Time}]{fecha}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Obtiene las reservas de una fecha concreta. 
+
+
+
+Definition at line \doxymbox{\hyperlink{_repositorio_reservas_8cs_source_l00030}{30}} of file \doxymbox{\hyperlink{_repositorio_reservas_8cs_source}{Repositorio\+Reservas.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_reservas_a64e8595f21e8a9689d9ed251cf71ffda}\index{ClubPadel.Model.Repositorios.RepositorioReservas@{ClubPadel.Model.Repositorios.RepositorioReservas}!ObtenerPorId@{ObtenerPorId}}
+\index{ObtenerPorId@{ObtenerPorId}!ClubPadel.Model.Repositorios.RepositorioReservas@{ClubPadel.Model.Repositorios.RepositorioReservas}}
+\doxysubsubsection{\texorpdfstring{ObtenerPorId()}{ObtenerPorId()}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_reservas_a64e8595f21e8a9689d9ed251cf71ffda} 
+\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_reservas}{Reservas}} Club\+Padel.\+Model.\+Repositorios.\+Repositorio\+Reservas.\+Obtener\+Por\+Id (\begin{DoxyParamCaption}\item[{int}]{id}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Busca una reserva por su ID. 
+
+
+
+Definition at line \doxymbox{\hyperlink{_repositorio_reservas_8cs_source_l00060}{60}} of file \doxymbox{\hyperlink{_repositorio_reservas_8cs_source}{Repositorio\+Reservas.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_reservas_aaca680b7506da0f7e7b870affd11f96b}\index{ClubPadel.Model.Repositorios.RepositorioReservas@{ClubPadel.Model.Repositorios.RepositorioReservas}!ObtenerPorRangoFechas@{ObtenerPorRangoFechas}}
+\index{ObtenerPorRangoFechas@{ObtenerPorRangoFechas}!ClubPadel.Model.Repositorios.RepositorioReservas@{ClubPadel.Model.Repositorios.RepositorioReservas}}
+\doxysubsubsection{\texorpdfstring{ObtenerPorRangoFechas()}{ObtenerPorRangoFechas()}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_reservas_aaca680b7506da0f7e7b870affd11f96b} 
+List$<$ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_reservas}{Reservas}} $>$ Club\+Padel.\+Model.\+Repositorios.\+Repositorio\+Reservas.\+Obtener\+Por\+Rango\+Fechas (\begin{DoxyParamCaption}\item[{Date\+Time}]{desde}{, }\item[{Date\+Time}]{hasta}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Obtiene las reservas entre dos fechas. 
+
+
+
+Definition at line \doxymbox{\hyperlink{_repositorio_reservas_8cs_source_l00045}{45}} of file \doxymbox{\hyperlink{_repositorio_reservas_8cs_source}{Repositorio\+Reservas.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_reservas_a109735ba09ba2954636cddea32063de2}\index{ClubPadel.Model.Repositorios.RepositorioReservas@{ClubPadel.Model.Repositorios.RepositorioReservas}!ObtenerTodas@{ObtenerTodas}}
+\index{ObtenerTodas@{ObtenerTodas}!ClubPadel.Model.Repositorios.RepositorioReservas@{ClubPadel.Model.Repositorios.RepositorioReservas}}
+\doxysubsubsection{\texorpdfstring{ObtenerTodas()}{ObtenerTodas()}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_reservas_a109735ba09ba2954636cddea32063de2} 
+List$<$ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_reservas}{Reservas}} $>$ Club\+Padel.\+Model.\+Repositorios.\+Repositorio\+Reservas.\+Obtener\+Todas (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Obtiene todas las reservas con sus datos relacionados. 
+
+
+
+Definition at line \doxymbox{\hyperlink{_repositorio_reservas_8cs_source_l00015}{15}} of file \doxymbox{\hyperlink{_repositorio_reservas_8cs_source}{Repositorio\+Reservas.\+cs}}.
+
+
+
+The documentation for this class was generated from the following file:\+\begin{DoxyCompactItemize}
+\item 
+Club\+Padel.\+Model/\+\+Repositorios/\+Repositorio\+Reservas.\+cs\end{DoxyCompactItemize}

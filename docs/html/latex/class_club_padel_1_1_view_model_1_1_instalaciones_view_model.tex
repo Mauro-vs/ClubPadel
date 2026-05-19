@@ -1,0 +1,221 @@
+\doxysection{Club\+Padel.\+View\+Model.\+Instalaciones\+View\+Model Class Reference}
+\hypertarget{class_club_padel_1_1_view_model_1_1_instalaciones_view_model}{}\label{class_club_padel_1_1_view_model_1_1_instalaciones_view_model}\index{ClubPadel.ViewModel.InstalacionesViewModel@{ClubPadel.ViewModel.InstalacionesViewModel}}
+
+
+\doxylink{namespace_club_padel_1_1_view_model}{View\+Model} para la gestión completa de \doxylink{class_club_padel_1_1_model_1_1_instalaciones}{Instalaciones}. Incluye CRUD, filtro de inactivas y búsqueda en tiempo real.  
+
+
+Inheritance diagram for Club\+Padel.\+View\+Model.\+Instalaciones\+View\+Model:\+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=3.000000cm]{class_club_padel_1_1_view_model_1_1_instalaciones_view_model}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Properties}
+\begin{DoxyCompactItemize}
+\item 
+Observable\+Collection$<$ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_instalaciones}{Instalaciones}} $>$ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_a2c51043df9d2b37f904c67a2e2f6e63a}{Lista\+Instalaciones}}\hspace{0.3cm}{\ttfamily  \+[get, set]\+}
+\item 
+\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_instalaciones}{Instalaciones}} \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_a8d1dc8443c842ad04cb3955e8abc9003}{Instalacion\+Seleccionada}}\hspace{0.3cm}{\ttfamily  \+[get, set]\+}
+\item 
+bool \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_a8d42c948ade1601e678a596dd76b671e}{Mostrar\+Inactivas}}\hspace{0.3cm}{\ttfamily  \+[get, set]\+}
+\item 
+string \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_a040ac6e63c60f28724115d1cada72250}{Texto\+Busqueda}}\hspace{0.3cm}{\ttfamily  \+[get, set]\+}
+\item 
+string \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_a20b15cbdc9d054799bac8fbf31380bbb}{Nombre}}\hspace{0.3cm}{\ttfamily  \+[get, set]\+}
+\item 
+string \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_a48ec691611ebd4c74aed6d21dc122d9e}{Tipo}}\hspace{0.3cm}{\ttfamily  \+[get, set]\+}
+\item 
+decimal \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_ab63a19991298ed502792c425d2d2209d}{Precio\+Hora}}\hspace{0.3cm}{\ttfamily  \+[get, set]\+}
+\item 
+bool \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_a36386afae26027a0f567971e43022819}{Activa}}\hspace{0.3cm}{\ttfamily  \+[get, set]\+}
+\item 
+Observable\+Collection$<$ string $>$ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_a30330fad359f6fbe2651ae1634b46eb1}{Tipos\+Instalacion}}\hspace{0.3cm}{\ttfamily  \+[get]\+}
+\item 
+\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{Relay\+Command}} \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_a3bab0ac2b820ffe17dae31e882065638}{Nuevo\+Command}}\hspace{0.3cm}{\ttfamily  \+[get]\+}
+\item 
+\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{Relay\+Command}} \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_a389b25772accbf073e449066127edf21}{Guardar\+Command}}\hspace{0.3cm}{\ttfamily  \+[get]\+}
+\item 
+\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{Relay\+Command}} \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_aa7cb11341f9cad2f62986465c9236a41}{Cancelar\+Command}}\hspace{0.3cm}{\ttfamily  \+[get]\+}
+\item 
+\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{Relay\+Command}} \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_a2af8e099dfabf86d6544d9fbef123a7c}{Desactivar\+Command}}\hspace{0.3cm}{\ttfamily  \+[get]\+}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Additional Inherited Members}
+\doxysubsection*{Protected Member Functions inherited from \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_base_view_model}{Club\+Padel.\+View\+Model.\+Base\+View\+Model}}}
+\begin{DoxyCompactItemize}
+\item 
+void \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_base_view_model_a82b69c58c0c5105402c5ba984f763175}{On\+Property\+Changed}} (string property\+Name)
+\begin{DoxyCompactList}\small\item\em Notifica a la vista que una propiedad ha cambiado su valor. Se llama desde el setter de cada propiedad enlazada. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Events inherited from \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_base_view_model}{Club\+Padel.\+View\+Model.\+Base\+View\+Model}}}
+\begin{DoxyCompactItemize}
+\item 
+Property\+Changed\+Event\+Handler \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_base_view_model_ad195ee1a6332cac53d6fb9b0740e71c8}{Property\+Changed}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+\doxylink{namespace_club_padel_1_1_view_model}{View\+Model} para la gestión completa de \doxylink{class_club_padel_1_1_model_1_1_instalaciones}{Instalaciones}. Incluye CRUD, filtro de inactivas y búsqueda en tiempo real. 
+
+Definition at line \doxymbox{\hyperlink{_instalaciones_view_model_8cs_source_l00015}{15}} of file \doxymbox{\hyperlink{_instalaciones_view_model_8cs_source}{Instalaciones\+View\+Model.\+cs}}.
+
+
+
+\label{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_doc-constructors}
+\Hypertarget{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_a30edf53811cd83edbacca2c8efb1a034}\index{ClubPadel.ViewModel.InstalacionesViewModel@{ClubPadel.ViewModel.InstalacionesViewModel}!InstalacionesViewModel@{InstalacionesViewModel}}
+\index{InstalacionesViewModel@{InstalacionesViewModel}!ClubPadel.ViewModel.InstalacionesViewModel@{ClubPadel.ViewModel.InstalacionesViewModel}}
+\doxysubsubsection{\texorpdfstring{InstalacionesViewModel()}{InstalacionesViewModel()}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_a30edf53811cd83edbacca2c8efb1a034} 
+Club\+Padel.\+View\+Model.\+Instalaciones\+View\+Model.\+Instalaciones\+View\+Model (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_instalaciones_view_model_8cs_source_l00109}{109}} of file \doxymbox{\hyperlink{_instalaciones_view_model_8cs_source}{Instalaciones\+View\+Model.\+cs}}.
+
+
+
+\label{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_doc-property-members}
+\Hypertarget{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_doc-property-members}
+\doxysubsection{Property Documentation}
+\Hypertarget{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_a36386afae26027a0f567971e43022819}\index{ClubPadel.ViewModel.InstalacionesViewModel@{ClubPadel.ViewModel.InstalacionesViewModel}!Activa@{Activa}}
+\index{Activa@{Activa}!ClubPadel.ViewModel.InstalacionesViewModel@{ClubPadel.ViewModel.InstalacionesViewModel}}
+\doxysubsubsection{\texorpdfstring{Activa}{Activa}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_a36386afae26027a0f567971e43022819} 
+bool Club\+Padel.\+View\+Model.\+Instalaciones\+View\+Model.\+Activa\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_instalaciones_view_model_8cs_source_l00092}{92}} of file \doxymbox{\hyperlink{_instalaciones_view_model_8cs_source}{Instalaciones\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_aa7cb11341f9cad2f62986465c9236a41}\index{ClubPadel.ViewModel.InstalacionesViewModel@{ClubPadel.ViewModel.InstalacionesViewModel}!CancelarCommand@{CancelarCommand}}
+\index{CancelarCommand@{CancelarCommand}!ClubPadel.ViewModel.InstalacionesViewModel@{ClubPadel.ViewModel.InstalacionesViewModel}}
+\doxysubsubsection{\texorpdfstring{CancelarCommand}{CancelarCommand}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_aa7cb11341f9cad2f62986465c9236a41} 
+\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{Relay\+Command}} Club\+Padel.\+View\+Model.\+Instalaciones\+View\+Model.\+Cancelar\+Command\hspace{0.3cm}{\ttfamily [get]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_instalaciones_view_model_8cs_source_l00106}{106}} of file \doxymbox{\hyperlink{_instalaciones_view_model_8cs_source}{Instalaciones\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_a2af8e099dfabf86d6544d9fbef123a7c}\index{ClubPadel.ViewModel.InstalacionesViewModel@{ClubPadel.ViewModel.InstalacionesViewModel}!DesactivarCommand@{DesactivarCommand}}
+\index{DesactivarCommand@{DesactivarCommand}!ClubPadel.ViewModel.InstalacionesViewModel@{ClubPadel.ViewModel.InstalacionesViewModel}}
+\doxysubsubsection{\texorpdfstring{DesactivarCommand}{DesactivarCommand}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_a2af8e099dfabf86d6544d9fbef123a7c} 
+\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{Relay\+Command}} Club\+Padel.\+View\+Model.\+Instalaciones\+View\+Model.\+Desactivar\+Command\hspace{0.3cm}{\ttfamily [get]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_instalaciones_view_model_8cs_source_l00107}{107}} of file \doxymbox{\hyperlink{_instalaciones_view_model_8cs_source}{Instalaciones\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_a389b25772accbf073e449066127edf21}\index{ClubPadel.ViewModel.InstalacionesViewModel@{ClubPadel.ViewModel.InstalacionesViewModel}!GuardarCommand@{GuardarCommand}}
+\index{GuardarCommand@{GuardarCommand}!ClubPadel.ViewModel.InstalacionesViewModel@{ClubPadel.ViewModel.InstalacionesViewModel}}
+\doxysubsubsection{\texorpdfstring{GuardarCommand}{GuardarCommand}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_a389b25772accbf073e449066127edf21} 
+\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{Relay\+Command}} Club\+Padel.\+View\+Model.\+Instalaciones\+View\+Model.\+Guardar\+Command\hspace{0.3cm}{\ttfamily [get]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_instalaciones_view_model_8cs_source_l00105}{105}} of file \doxymbox{\hyperlink{_instalaciones_view_model_8cs_source}{Instalaciones\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_a8d1dc8443c842ad04cb3955e8abc9003}\index{ClubPadel.ViewModel.InstalacionesViewModel@{ClubPadel.ViewModel.InstalacionesViewModel}!InstalacionSeleccionada@{InstalacionSeleccionada}}
+\index{InstalacionSeleccionada@{InstalacionSeleccionada}!ClubPadel.ViewModel.InstalacionesViewModel@{ClubPadel.ViewModel.InstalacionesViewModel}}
+\doxysubsubsection{\texorpdfstring{InstalacionSeleccionada}{InstalacionSeleccionada}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_a8d1dc8443c842ad04cb3955e8abc9003} 
+\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_instalaciones}{Instalaciones}} Club\+Padel.\+View\+Model.\+Instalaciones\+View\+Model.\+Instalacion\+Seleccionada\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_instalaciones_view_model_8cs_source_l00032}{32}} of file \doxymbox{\hyperlink{_instalaciones_view_model_8cs_source}{Instalaciones\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_a2c51043df9d2b37f904c67a2e2f6e63a}\index{ClubPadel.ViewModel.InstalacionesViewModel@{ClubPadel.ViewModel.InstalacionesViewModel}!ListaInstalaciones@{ListaInstalaciones}}
+\index{ListaInstalaciones@{ListaInstalaciones}!ClubPadel.ViewModel.InstalacionesViewModel@{ClubPadel.ViewModel.InstalacionesViewModel}}
+\doxysubsubsection{\texorpdfstring{ListaInstalaciones}{ListaInstalaciones}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_a2c51043df9d2b37f904c67a2e2f6e63a} 
+Observable\+Collection$<$\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_instalaciones}{Instalaciones}}$>$ Club\+Padel.\+View\+Model.\+Instalaciones\+View\+Model.\+Lista\+Instalaciones\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_instalaciones_view_model_8cs_source_l00021}{21}} of file \doxymbox{\hyperlink{_instalaciones_view_model_8cs_source}{Instalaciones\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_a8d42c948ade1601e678a596dd76b671e}\index{ClubPadel.ViewModel.InstalacionesViewModel@{ClubPadel.ViewModel.InstalacionesViewModel}!MostrarInactivas@{MostrarInactivas}}
+\index{MostrarInactivas@{MostrarInactivas}!ClubPadel.ViewModel.InstalacionesViewModel@{ClubPadel.ViewModel.InstalacionesViewModel}}
+\doxysubsubsection{\texorpdfstring{MostrarInactivas}{MostrarInactivas}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_a8d42c948ade1601e678a596dd76b671e} 
+bool Club\+Padel.\+View\+Model.\+Instalaciones\+View\+Model.\+Mostrar\+Inactivas\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_instalaciones_view_model_8cs_source_l00045}{45}} of file \doxymbox{\hyperlink{_instalaciones_view_model_8cs_source}{Instalaciones\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_a20b15cbdc9d054799bac8fbf31380bbb}\index{ClubPadel.ViewModel.InstalacionesViewModel@{ClubPadel.ViewModel.InstalacionesViewModel}!Nombre@{Nombre}}
+\index{Nombre@{Nombre}!ClubPadel.ViewModel.InstalacionesViewModel@{ClubPadel.ViewModel.InstalacionesViewModel}}
+\doxysubsubsection{\texorpdfstring{Nombre}{Nombre}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_a20b15cbdc9d054799bac8fbf31380bbb} 
+string Club\+Padel.\+View\+Model.\+Instalaciones\+View\+Model.\+Nombre\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_instalaciones_view_model_8cs_source_l00071}{71}} of file \doxymbox{\hyperlink{_instalaciones_view_model_8cs_source}{Instalaciones\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_a3bab0ac2b820ffe17dae31e882065638}\index{ClubPadel.ViewModel.InstalacionesViewModel@{ClubPadel.ViewModel.InstalacionesViewModel}!NuevoCommand@{NuevoCommand}}
+\index{NuevoCommand@{NuevoCommand}!ClubPadel.ViewModel.InstalacionesViewModel@{ClubPadel.ViewModel.InstalacionesViewModel}}
+\doxysubsubsection{\texorpdfstring{NuevoCommand}{NuevoCommand}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_a3bab0ac2b820ffe17dae31e882065638} 
+\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{Relay\+Command}} Club\+Padel.\+View\+Model.\+Instalaciones\+View\+Model.\+Nuevo\+Command\hspace{0.3cm}{\ttfamily [get]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_instalaciones_view_model_8cs_source_l00104}{104}} of file \doxymbox{\hyperlink{_instalaciones_view_model_8cs_source}{Instalaciones\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_ab63a19991298ed502792c425d2d2209d}\index{ClubPadel.ViewModel.InstalacionesViewModel@{ClubPadel.ViewModel.InstalacionesViewModel}!PrecioHora@{PrecioHora}}
+\index{PrecioHora@{PrecioHora}!ClubPadel.ViewModel.InstalacionesViewModel@{ClubPadel.ViewModel.InstalacionesViewModel}}
+\doxysubsubsection{\texorpdfstring{PrecioHora}{PrecioHora}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_ab63a19991298ed502792c425d2d2209d} 
+decimal Club\+Padel.\+View\+Model.\+Instalaciones\+View\+Model.\+Precio\+Hora\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_instalaciones_view_model_8cs_source_l00085}{85}} of file \doxymbox{\hyperlink{_instalaciones_view_model_8cs_source}{Instalaciones\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_a040ac6e63c60f28724115d1cada72250}\index{ClubPadel.ViewModel.InstalacionesViewModel@{ClubPadel.ViewModel.InstalacionesViewModel}!TextoBusqueda@{TextoBusqueda}}
+\index{TextoBusqueda@{TextoBusqueda}!ClubPadel.ViewModel.InstalacionesViewModel@{ClubPadel.ViewModel.InstalacionesViewModel}}
+\doxysubsubsection{\texorpdfstring{TextoBusqueda}{TextoBusqueda}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_a040ac6e63c60f28724115d1cada72250} 
+string Club\+Padel.\+View\+Model.\+Instalaciones\+View\+Model.\+Texto\+Busqueda\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_instalaciones_view_model_8cs_source_l00058}{58}} of file \doxymbox{\hyperlink{_instalaciones_view_model_8cs_source}{Instalaciones\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_a48ec691611ebd4c74aed6d21dc122d9e}\index{ClubPadel.ViewModel.InstalacionesViewModel@{ClubPadel.ViewModel.InstalacionesViewModel}!Tipo@{Tipo}}
+\index{Tipo@{Tipo}!ClubPadel.ViewModel.InstalacionesViewModel@{ClubPadel.ViewModel.InstalacionesViewModel}}
+\doxysubsubsection{\texorpdfstring{Tipo}{Tipo}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_a48ec691611ebd4c74aed6d21dc122d9e} 
+string Club\+Padel.\+View\+Model.\+Instalaciones\+View\+Model.\+Tipo\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_instalaciones_view_model_8cs_source_l00078}{78}} of file \doxymbox{\hyperlink{_instalaciones_view_model_8cs_source}{Instalaciones\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_a30330fad359f6fbe2651ae1634b46eb1}\index{ClubPadel.ViewModel.InstalacionesViewModel@{ClubPadel.ViewModel.InstalacionesViewModel}!TiposInstalacion@{TiposInstalacion}}
+\index{TiposInstalacion@{TiposInstalacion}!ClubPadel.ViewModel.InstalacionesViewModel@{ClubPadel.ViewModel.InstalacionesViewModel}}
+\doxysubsubsection{\texorpdfstring{TiposInstalacion}{TiposInstalacion}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_instalaciones_view_model_a30330fad359f6fbe2651ae1634b46eb1} 
+Observable\+Collection$<$string$>$ Club\+Padel.\+View\+Model.\+Instalaciones\+View\+Model.\+Tipos\+Instalacion\hspace{0.3cm}{\ttfamily [get]}}
+
+{\bfseries Initial value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{=}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{new}\ ObservableCollection<string>\ \{\ \textcolor{stringliteral}{"{}Pádel"{}},\ \textcolor{stringliteral}{"{}Tenis"{}},\ \textcolor{stringliteral}{"{}Gimnasio"{}},\ \textcolor{stringliteral}{"{}Squash"{}},\ \textcolor{stringliteral}{"{}Otro"{}}\ \}}
+
+\end{DoxyCode}
+
+
+Definition at line \doxymbox{\hyperlink{_instalaciones_view_model_8cs_source_l00098}{98}} of file \doxymbox{\hyperlink{_instalaciones_view_model_8cs_source}{Instalaciones\+View\+Model.\+cs}}.
+
+
+
+The documentation for this class was generated from the following file:\+\begin{DoxyCompactItemize}
+\item 
+Club\+Padel.\+View\+Model/\+Instalaciones\+View\+Model.\+cs\end{DoxyCompactItemize}

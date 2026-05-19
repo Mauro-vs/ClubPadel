@@ -1,0 +1,73 @@
+\doxysection{Main\+View\+Model.\+cs}
+\hypertarget{_main_view_model_8cs_source}{}\label{_main_view_model_8cs_source}\index{ClubPadel.ViewModel/MainViewModel.cs@{ClubPadel.ViewModel/MainViewModel.cs}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00001}00001\ \textcolor{keyword}{using\ }\doxymbox{\hyperlink{namespace_club_padel_1_1_view_model_1_1_command}{ClubPadel.ViewModel.Command}};}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00002}00002\ }
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00003}00003\ \textcolor{keyword}{namespace\ }\doxymbox{\hyperlink{namespace_club_padel_1_1_view_model}{ClubPadel.ViewModel}}}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00004}00004\ \{}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00009}\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_main_view_model}{00009}}\ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keyword}{class\ }MainViewModel\ :\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_base_view_model}{BaseViewModel}}}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00010}00010\ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00011}00011\ \ \ \ \ \ \ \ \ \textcolor{comment}{//Vista\ actualmente\ mostrada\ en\ el\ ContentControl}}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00012}00012\ \ \ \ \ \ \ \ \ \textcolor{keyword}{private}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_base_view_model}{BaseViewModel}}\ \_vistaActual;}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00013}00013\ }
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00014}00014\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_base_view_model}{BaseViewModel}}\ VistaActual}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00015}00015\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00016}00016\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{get}\ =>\ \_vistaActual;}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00017}00017\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{set}\ \{\ \_vistaActual\ =\ value;\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_base_view_model_a82b69c58c0c5105402c5ba984f763175}{OnPropertyChanged}}(nameof(VistaActual));\ \}}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00018}00018\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00019}00019\ }
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00020}00020\ \ \ \ \ \ \ \ \ \textcolor{comment}{//Propiedad\ para\ resaltar\ el\ botón\ activo\ del\ menú\ }}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00021}00021\ \ \ \ \ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{string}\ \_seccionActual;}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00022}00022\ }
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00023}00023\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keywordtype}{string}\ SeccionActual}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00024}00024\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00025}00025\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{get}\ =>\ \_seccionActual;}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00026}00026\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{set}\ \{\ \_seccionActual\ =\ value;\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_base_view_model_a82b69c58c0c5105402c5ba984f763175}{OnPropertyChanged}}(nameof(SeccionActual));\ \}}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00027}00027\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00028}00028\ }
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00029}00029\ \ \ \ \ \ \ \ \ \textcolor{comment}{//Comandos\ de\ navegación\ }}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00030}00030\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{RelayCommand}}\ IrDashboardCommand\ \{\ \textcolor{keyword}{get};\ \}}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00031}00031\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{RelayCommand}}\ IrSociosCommand\ \{\ \textcolor{keyword}{get};\ \}}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00032}00032\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{RelayCommand}}\ IrInstalacionesCommand\ \{\ \textcolor{keyword}{get};\ \}}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00033}00033\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{RelayCommand}}\ IrReservasCommand\ \{\ \textcolor{keyword}{get};\ \}}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00034}00034\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{RelayCommand}}\ IrCuotasCommand\ \{\ \textcolor{keyword}{get};\ \}}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00035}00035\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{RelayCommand}}\ IrEmpleadosCommand\ \{\ \textcolor{keyword}{get};\ \}}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00036}00036\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{RelayCommand}}\ IrInformesCommand\ \{\ \textcolor{keyword}{get};\ \}}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00037}00037\ }
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00038}00038\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ MainViewModel()}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00039}00039\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00040}00040\ \ \ \ \ \ \ \ \ \ \ \ \ IrDashboardCommand\ =\ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{RelayCommand}}(()\ =>\ NavegarA(\textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_dashboard_view_model}{DashboardViewModel}}(),\ \textcolor{stringliteral}{"{}Dashboard"{}}));}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00041}00041\ \ \ \ \ \ \ \ \ \ \ \ \ IrSociosCommand\ =\ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{RelayCommand}}(()\ =>\ NavegarA(\textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_socios_view_model}{SociosViewModel}}(),\ \textcolor{stringliteral}{"{}Socios"{}}));}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00042}00042\ \ \ \ \ \ \ \ \ \ \ \ \ IrInstalacionesCommand\ =\ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{RelayCommand}}(()\ =>\ NavegarA(\textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_instalaciones_view_model}{InstalacionesViewModel}}(),\ \textcolor{stringliteral}{"{}Instalaciones"{}}));}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00043}00043\ \ \ \ \ \ \ \ \ \ \ \ \ IrReservasCommand\ =\ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{RelayCommand}}(()\ =>\ NavegarA(\textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_reservas_view_model}{ReservasViewModel}}(),\ \textcolor{stringliteral}{"{}Reservas"{}}));}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00044}00044\ \ \ \ \ \ \ \ \ \ \ \ \ IrCuotasCommand\ =\ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{RelayCommand}}(()\ =>\ NavegarA(\textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_cuotas_view_model}{CuotasViewModel}}(),\ \textcolor{stringliteral}{"{}Cuotas"{}}));}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00045}00045\ \ \ \ \ \ \ \ \ \ \ \ \ IrEmpleadosCommand\ =\ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{RelayCommand}}(()\ =>\ NavegarA(\textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_empleados_view_model}{EmpleadosViewModel}}(),\ \textcolor{stringliteral}{"{}Empleados"{}}));}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00046}00046\ \ \ \ \ \ \ \ \ \ \ \ \ IrInformesCommand\ =\ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{RelayCommand}}(()\ =>\ NavegarA(\textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_informes_view_model}{InformesViewModel}}(),\ \textcolor{stringliteral}{"{}Informes"{}}));}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00047}00047\ }
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00048}00048\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Registrar\ el\ servicio\ de\ navegación\ para\ que\ otros\ ViewModels\ puedan\ usarlo}}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00049}00049\ \ \ \ \ \ \ \ \ \ \ \ \ NavigationService.NavegarA\ =\ (seccion)\ =>}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00050}00050\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00051}00051\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{switch}\ (seccion)}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00052}00052\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00053}00053\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \textcolor{stringliteral}{"{}Socios"{}}:\ NavegarA(\textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_socios_view_model}{SociosViewModel}}(),\ \textcolor{stringliteral}{"{}Socios"{}});\ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00054}00054\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \textcolor{stringliteral}{"{}Reservas"{}}:\ NavegarA(\textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_reservas_view_model}{ReservasViewModel}}(),\ \textcolor{stringliteral}{"{}Reservas"{}});\ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00055}00055\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \textcolor{stringliteral}{"{}Cuotas"{}}:\ NavegarA(\textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_cuotas_view_model}{CuotasViewModel}}(),\ \textcolor{stringliteral}{"{}Cuotas"{}});\ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00056}00056\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \textcolor{stringliteral}{"{}Instalaciones"{}}:\ NavegarA(\textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_instalaciones_view_model}{InstalacionesViewModel}}(),\ \textcolor{stringliteral}{"{}Instalaciones"{}});\ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00057}00057\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \textcolor{stringliteral}{"{}Empleados"{}}:\ NavegarA(\textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_empleados_view_model}{EmpleadosViewModel}}(),\ \textcolor{stringliteral}{"{}Empleados"{}});\ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00058}00058\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \textcolor{stringliteral}{"{}Informes"{}}:\ NavegarA(\textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_informes_view_model}{InformesViewModel}}(),\ \textcolor{stringliteral}{"{}Informes"{}});\ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00059}00059\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00060}00060\ \ \ \ \ \ \ \ \ \ \ \ \ \};}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00061}00061\ }
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00062}00062\ \ \ \ \ \ \ \ \ \ \ \ \ NavegarA(\textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_dashboard_view_model}{DashboardViewModel}}(),\ \textcolor{stringliteral}{"{}Dashboard"{}});}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00063}00063\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00064}00064\ }
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00068}00068\ \ \ \ \ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{void}\ NavegarA(\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_base_view_model}{BaseViewModel}}\ vista,\ \textcolor{keywordtype}{string}\ sec)}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00069}00069\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00070}00070\ \ \ \ \ \ \ \ \ \ \ \ \ VistaActual\ =\ vista;}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00071}00071\ \ \ \ \ \ \ \ \ \ \ \ \ SeccionActual\ =\ sec;}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00072}00072\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00073}00073\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_main_view_model_8cs_source_l00074}00074\ \}}
+
+\end{DoxyCode}

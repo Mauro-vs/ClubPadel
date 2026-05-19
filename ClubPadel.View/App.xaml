@@ -1,0 +1,38 @@
+﻿<Application x:Class="ClubPadel.View.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="clr-namespace:ClubPadel.ViewModel;assembly=ClubPadel.ViewModel"
+             xmlns:vistas="clr-namespace:ClubPadel.View.View"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+
+        <DataTemplate DataType="{x:Type vm:DashboardViewModel}">
+            <vistas:DashboardView/>
+        </DataTemplate>
+
+        <DataTemplate DataType="{x:Type vm:SociosViewModel}">
+            <vistas:SociosView/>
+        </DataTemplate>
+
+        <DataTemplate DataType="{x:Type vm:InstalacionesViewModel}">
+            <vistas:InstalacionesView/>
+        </DataTemplate>
+
+        <DataTemplate DataType="{x:Type vm:ReservasViewModel}">
+            <vistas:ReservasView/>
+        </DataTemplate>
+
+        <DataTemplate DataType="{x:Type vm:CuotasViewModel}">
+            <vistas:CuotasView/>
+        </DataTemplate>
+
+        <DataTemplate DataType="{x:Type vm:EmpleadosViewModel}">
+            <vistas:EmpleadosView/>
+        </DataTemplate>
+
+        <DataTemplate DataType="{x:Type vm:InformesViewModel}">
+            <vistas:InformesView/>
+        </DataTemplate>
+
+    </Application.Resources>
+</Application>

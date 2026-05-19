@@ -1,0 +1,155 @@
+\doxysection{Club\+Padel.\+Model.\+Repositorios.\+Repositorio\+Socios Class Reference}
+\hypertarget{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_socios}{}\label{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_socios}\index{ClubPadel.Model.Repositorios.RepositorioSocios@{ClubPadel.Model.Repositorios.RepositorioSocios}}
+
+
+Repositorio para operaciones CRUD sobre la tabla \doxylink{class_club_padel_1_1_model_1_1_socios}{Socios}.  
+
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+List$<$ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_socios}{Socios}} $>$ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_socios_a320cc01562a58dde03a2aa20a981cd4d}{Obtener\+Todos}} ()
+\begin{DoxyCompactList}\small\item\em Obtiene todos los socios activos. \end{DoxyCompactList}\item 
+List$<$ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_socios}{Socios}} $>$ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_socios_a163d9f6af3bab17406791a0462f9017c}{Obtener\+Todos\+Con\+Inactivos}} ()
+\begin{DoxyCompactList}\small\item\em Obtiene todos los socios incluyendo los dados de baja. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_socios}{Socios}} \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_socios_a3b984a4c7377a65bd7cba2f14d3fe77c}{Obtener\+Por\+Id}} (int id)
+\begin{DoxyCompactList}\small\item\em Busca un socio por su ID. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_socios_a5134e1b5fea26328db4abb27b23b9121}{Insertar}} (\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_socios}{Socios}} socio)
+\begin{DoxyCompactList}\small\item\em Inserta un nuevo socio en la base de datos. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_socios_abeff6da0fad616dcd5224c829244e42e}{Actualizar}} (\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_socios}{Socios}} socio)
+\begin{DoxyCompactList}\small\item\em Actualiza los datos de un socio existente. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_socios_ad4215d877d1791ff96c37bc7c36f6327}{Desactivar}} (int id)
+\begin{DoxyCompactList}\small\item\em Da de baja a un socio (Soft\+Delete). \end{DoxyCompactList}\item 
+bool \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_socios_ac16ed2792e035e557964b5f73fb6f653}{Tiene\+Cuotas\+Al\+Dia}} (int id\+Socio)
+\begin{DoxyCompactList}\small\item\em Comprueba si un socio tiene todas las cuotas pagadas. \end{DoxyCompactList}\item 
+bool \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_socios_aaa26f181f7a0516d3120d5022a64346e}{Tiene\+Reservas\+Futuras}} (int id\+Socio)
+\begin{DoxyCompactList}\small\item\em Comprueba si el socio tiene reservas futuras activas. Se usa antes de darle de baja para evitar inconsistencias. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Repositorio para operaciones CRUD sobre la tabla \doxylink{class_club_padel_1_1_model_1_1_socios}{Socios}. 
+
+Definition at line \doxymbox{\hyperlink{_repositorio_socios_8cs_source_l00010}{10}} of file \doxymbox{\hyperlink{_repositorio_socios_8cs_source}{Repositorio\+Socios.\+cs}}.
+
+
+
+\label{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_socios_doc-func-members}
+\Hypertarget{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_socios_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_socios_abeff6da0fad616dcd5224c829244e42e}\index{ClubPadel.Model.Repositorios.RepositorioSocios@{ClubPadel.Model.Repositorios.RepositorioSocios}!Actualizar@{Actualizar}}
+\index{Actualizar@{Actualizar}!ClubPadel.Model.Repositorios.RepositorioSocios@{ClubPadel.Model.Repositorios.RepositorioSocios}}
+\doxysubsubsection{\texorpdfstring{Actualizar()}{Actualizar()}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_socios_abeff6da0fad616dcd5224c829244e42e} 
+void Club\+Padel.\+Model.\+Repositorios.\+Repositorio\+Socios.\+Actualizar (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_socios}{Socios}}}]{socio}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Actualiza los datos de un socio existente. 
+
+
+
+Definition at line \doxymbox{\hyperlink{_repositorio_socios_8cs_source_l00062}{62}} of file \doxymbox{\hyperlink{_repositorio_socios_8cs_source}{Repositorio\+Socios.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_socios_ad4215d877d1791ff96c37bc7c36f6327}\index{ClubPadel.Model.Repositorios.RepositorioSocios@{ClubPadel.Model.Repositorios.RepositorioSocios}!Desactivar@{Desactivar}}
+\index{Desactivar@{Desactivar}!ClubPadel.Model.Repositorios.RepositorioSocios@{ClubPadel.Model.Repositorios.RepositorioSocios}}
+\doxysubsubsection{\texorpdfstring{Desactivar()}{Desactivar()}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_socios_ad4215d877d1791ff96c37bc7c36f6327} 
+void Club\+Padel.\+Model.\+Repositorios.\+Repositorio\+Socios.\+Desactivar (\begin{DoxyParamCaption}\item[{int}]{id}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Da de baja a un socio (Soft\+Delete). 
+
+
+
+Definition at line \doxymbox{\hyperlink{_repositorio_socios_8cs_source_l00082}{82}} of file \doxymbox{\hyperlink{_repositorio_socios_8cs_source}{Repositorio\+Socios.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_socios_a5134e1b5fea26328db4abb27b23b9121}\index{ClubPadel.Model.Repositorios.RepositorioSocios@{ClubPadel.Model.Repositorios.RepositorioSocios}!Insertar@{Insertar}}
+\index{Insertar@{Insertar}!ClubPadel.Model.Repositorios.RepositorioSocios@{ClubPadel.Model.Repositorios.RepositorioSocios}}
+\doxysubsubsection{\texorpdfstring{Insertar()}{Insertar()}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_socios_a5134e1b5fea26328db4abb27b23b9121} 
+void Club\+Padel.\+Model.\+Repositorios.\+Repositorio\+Socios.\+Insertar (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_socios}{Socios}}}]{socio}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Inserta un nuevo socio en la base de datos. 
+
+
+
+Definition at line \doxymbox{\hyperlink{_repositorio_socios_8cs_source_l00048}{48}} of file \doxymbox{\hyperlink{_repositorio_socios_8cs_source}{Repositorio\+Socios.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_socios_a3b984a4c7377a65bd7cba2f14d3fe77c}\index{ClubPadel.Model.Repositorios.RepositorioSocios@{ClubPadel.Model.Repositorios.RepositorioSocios}!ObtenerPorId@{ObtenerPorId}}
+\index{ObtenerPorId@{ObtenerPorId}!ClubPadel.Model.Repositorios.RepositorioSocios@{ClubPadel.Model.Repositorios.RepositorioSocios}}
+\doxysubsubsection{\texorpdfstring{ObtenerPorId()}{ObtenerPorId()}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_socios_a3b984a4c7377a65bd7cba2f14d3fe77c} 
+\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_socios}{Socios}} Club\+Padel.\+Model.\+Repositorios.\+Repositorio\+Socios.\+Obtener\+Por\+Id (\begin{DoxyParamCaption}\item[{int}]{id}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Busca un socio por su ID. 
+
+
+
+Definition at line \doxymbox{\hyperlink{_repositorio_socios_8cs_source_l00037}{37}} of file \doxymbox{\hyperlink{_repositorio_socios_8cs_source}{Repositorio\+Socios.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_socios_a320cc01562a58dde03a2aa20a981cd4d}\index{ClubPadel.Model.Repositorios.RepositorioSocios@{ClubPadel.Model.Repositorios.RepositorioSocios}!ObtenerTodos@{ObtenerTodos}}
+\index{ObtenerTodos@{ObtenerTodos}!ClubPadel.Model.Repositorios.RepositorioSocios@{ClubPadel.Model.Repositorios.RepositorioSocios}}
+\doxysubsubsection{\texorpdfstring{ObtenerTodos()}{ObtenerTodos()}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_socios_a320cc01562a58dde03a2aa20a981cd4d} 
+List$<$ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_socios}{Socios}} $>$ Club\+Padel.\+Model.\+Repositorios.\+Repositorio\+Socios.\+Obtener\+Todos (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Obtiene todos los socios activos. 
+
+
+
+Definition at line \doxymbox{\hyperlink{_repositorio_socios_8cs_source_l00015}{15}} of file \doxymbox{\hyperlink{_repositorio_socios_8cs_source}{Repositorio\+Socios.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_socios_a163d9f6af3bab17406791a0462f9017c}\index{ClubPadel.Model.Repositorios.RepositorioSocios@{ClubPadel.Model.Repositorios.RepositorioSocios}!ObtenerTodosConInactivos@{ObtenerTodosConInactivos}}
+\index{ObtenerTodosConInactivos@{ObtenerTodosConInactivos}!ClubPadel.Model.Repositorios.RepositorioSocios@{ClubPadel.Model.Repositorios.RepositorioSocios}}
+\doxysubsubsection{\texorpdfstring{ObtenerTodosConInactivos()}{ObtenerTodosConInactivos()}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_socios_a163d9f6af3bab17406791a0462f9017c} 
+List$<$ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_socios}{Socios}} $>$ Club\+Padel.\+Model.\+Repositorios.\+Repositorio\+Socios.\+Obtener\+Todos\+Con\+Inactivos (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Obtiene todos los socios incluyendo los dados de baja. 
+
+
+
+Definition at line \doxymbox{\hyperlink{_repositorio_socios_8cs_source_l00026}{26}} of file \doxymbox{\hyperlink{_repositorio_socios_8cs_source}{Repositorio\+Socios.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_socios_ac16ed2792e035e557964b5f73fb6f653}\index{ClubPadel.Model.Repositorios.RepositorioSocios@{ClubPadel.Model.Repositorios.RepositorioSocios}!TieneCuotasAlDia@{TieneCuotasAlDia}}
+\index{TieneCuotasAlDia@{TieneCuotasAlDia}!ClubPadel.Model.Repositorios.RepositorioSocios@{ClubPadel.Model.Repositorios.RepositorioSocios}}
+\doxysubsubsection{\texorpdfstring{TieneCuotasAlDia()}{TieneCuotasAlDia()}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_socios_ac16ed2792e035e557964b5f73fb6f653} 
+bool Club\+Padel.\+Model.\+Repositorios.\+Repositorio\+Socios.\+Tiene\+Cuotas\+Al\+Dia (\begin{DoxyParamCaption}\item[{int}]{id\+Socio}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Comprueba si un socio tiene todas las cuotas pagadas. 
+
+
+
+Definition at line \doxymbox{\hyperlink{_repositorio_socios_8cs_source_l00097}{97}} of file \doxymbox{\hyperlink{_repositorio_socios_8cs_source}{Repositorio\+Socios.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_socios_aaa26f181f7a0516d3120d5022a64346e}\index{ClubPadel.Model.Repositorios.RepositorioSocios@{ClubPadel.Model.Repositorios.RepositorioSocios}!TieneReservasFuturas@{TieneReservasFuturas}}
+\index{TieneReservasFuturas@{TieneReservasFuturas}!ClubPadel.Model.Repositorios.RepositorioSocios@{ClubPadel.Model.Repositorios.RepositorioSocios}}
+\doxysubsubsection{\texorpdfstring{TieneReservasFuturas()}{TieneReservasFuturas()}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_socios_aaa26f181f7a0516d3120d5022a64346e} 
+bool Club\+Padel.\+Model.\+Repositorios.\+Repositorio\+Socios.\+Tiene\+Reservas\+Futuras (\begin{DoxyParamCaption}\item[{int}]{id\+Socio}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Comprueba si el socio tiene reservas futuras activas. Se usa antes de darle de baja para evitar inconsistencias. 
+
+
+
+Definition at line \doxymbox{\hyperlink{_repositorio_socios_8cs_source_l00109}{109}} of file \doxymbox{\hyperlink{_repositorio_socios_8cs_source}{Repositorio\+Socios.\+cs}}.
+
+
+
+The documentation for this class was generated from the following file:\+\begin{DoxyCompactItemize}
+\item 
+Club\+Padel.\+Model/\+\+Repositorios/\+Repositorio\+Socios.\+cs\end{DoxyCompactItemize}

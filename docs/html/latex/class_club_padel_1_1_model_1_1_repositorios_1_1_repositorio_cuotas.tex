@@ -1,0 +1,206 @@
+\doxysection{Club\+Padel.\+Model.\+Repositorios.\+Repositorio\+Cuotas Class Reference}
+\hypertarget{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_cuotas}{}\label{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_cuotas}\index{ClubPadel.Model.Repositorios.RepositorioCuotas@{ClubPadel.Model.Repositorios.RepositorioCuotas}}
+
+
+Repositorio para operaciones sobre la tabla \doxylink{class_club_padel_1_1_model_1_1_cuotas}{Cuotas}. Gestiona la creación, consulta y pago de cuotas mensuales.  
+
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+List$<$ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_cuotas}{Cuotas}} $>$ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_cuotas_ac8a89926f9fec61e041d38df1534a7aa}{Obtener\+Todas}} ()
+\begin{DoxyCompactList}\small\item\em Obtiene todas las cuotas con datos del socio. \end{DoxyCompactList}\item 
+List$<$ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_cuotas}{Cuotas}} $>$ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_cuotas_a756bc9e8bad8f051287db97fb0773db4}{Obtener\+Pendientes}} ()
+\begin{DoxyCompactList}\small\item\em Obtiene las cuotas pendientes de pago. \end{DoxyCompactList}\item 
+List$<$ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_cuotas}{Cuotas}} $>$ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_cuotas_a1b59d9bccb14a45290e63faf938a1d08}{Obtener\+Por\+Socio}} (int id\+Socio)
+\begin{DoxyCompactList}\small\item\em Obtiene las cuotas de un socio concreto. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_cuotas_a81e0c8464bc204872d2918da26241963}{Insertar}} (\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_cuotas}{Cuotas}} cuota)
+\begin{DoxyCompactList}\small\item\em Inserta una nueva cuota manual en la base de datos. La marca automáticamente como no pagada. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_cuotas_a212877e941d1edfbaf93f6a0f0ceb1e3}{Marcar\+Como\+Pagada}} (int id\+Cuota)
+\begin{DoxyCompactList}\small\item\em Marca una cuota como pagada registrando la fecha de pago actual. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_cuotas_a04e0ea329b83b60a2e72e1e50112aa4c}{Eliminar}} (int id\+Cuota)
+\begin{DoxyCompactList}\small\item\em Elimina una cuota solo si no está pagada. Las cuotas ya pagadas no se pueden eliminar. \end{DoxyCompactList}\item 
+bool \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_cuotas_ab11fb8796bcb9c3b912d90e937578c06}{Existe\+Cuota}} (int id\+Socio, int mes, int anyo)
+\begin{DoxyCompactList}\small\item\em Comprueba si ya existe una cuota para un socio en un mes y año concretos. Se usa para evitar duplicados en la generación masiva. \end{DoxyCompactList}\item 
+int \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_cuotas_ac83a744a03348d9b63f5247a5509b492}{Generar\+Cuotas\+Mensuales}} (int mes, int anyo)
+\begin{DoxyCompactList}\small\item\em Genera las cuotas mensuales para todos los socios activos calculando el importe según sus reservas del mes:\+ duración de cada reserva × precio/\+hora de la instalación. Solo genera cuotas para socios que tengan reservas ese mes. No crea duplicados si ya existe la cuota. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Repositorio para operaciones sobre la tabla \doxylink{class_club_padel_1_1_model_1_1_cuotas}{Cuotas}. Gestiona la creación, consulta y pago de cuotas mensuales. 
+
+Definition at line \doxymbox{\hyperlink{_repositorio_cuotas_8cs_source_l00012}{12}} of file \doxymbox{\hyperlink{_repositorio_cuotas_8cs_source}{Repositorio\+Cuotas.\+cs}}.
+
+
+
+\label{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_cuotas_doc-func-members}
+\Hypertarget{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_cuotas_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_cuotas_a04e0ea329b83b60a2e72e1e50112aa4c}\index{ClubPadel.Model.Repositorios.RepositorioCuotas@{ClubPadel.Model.Repositorios.RepositorioCuotas}!Eliminar@{Eliminar}}
+\index{Eliminar@{Eliminar}!ClubPadel.Model.Repositorios.RepositorioCuotas@{ClubPadel.Model.Repositorios.RepositorioCuotas}}
+\doxysubsubsection{\texorpdfstring{Eliminar()}{Eliminar()}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_cuotas_a04e0ea329b83b60a2e72e1e50112aa4c} 
+void Club\+Padel.\+Model.\+Repositorios.\+Repositorio\+Cuotas.\+Eliminar (\begin{DoxyParamCaption}\item[{int}]{id\+Cuota}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Elimina una cuota solo si no está pagada. Las cuotas ya pagadas no se pueden eliminar. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id\+Cuota} & ID de la cuota a eliminar\\
+\hline
+\end{DoxyParams}
+
+
+Definition at line \doxymbox{\hyperlink{_repositorio_cuotas_8cs_source_l00093}{93}} of file \doxymbox{\hyperlink{_repositorio_cuotas_8cs_source}{Repositorio\+Cuotas.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_cuotas_ab11fb8796bcb9c3b912d90e937578c06}\index{ClubPadel.Model.Repositorios.RepositorioCuotas@{ClubPadel.Model.Repositorios.RepositorioCuotas}!ExisteCuota@{ExisteCuota}}
+\index{ExisteCuota@{ExisteCuota}!ClubPadel.Model.Repositorios.RepositorioCuotas@{ClubPadel.Model.Repositorios.RepositorioCuotas}}
+\doxysubsubsection{\texorpdfstring{ExisteCuota()}{ExisteCuota()}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_cuotas_ab11fb8796bcb9c3b912d90e937578c06} 
+bool Club\+Padel.\+Model.\+Repositorios.\+Repositorio\+Cuotas.\+Existe\+Cuota (\begin{DoxyParamCaption}\item[{int}]{id\+Socio}{, }\item[{int}]{mes}{, }\item[{int}]{anyo}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Comprueba si ya existe una cuota para un socio en un mes y año concretos. Se usa para evitar duplicados en la generación masiva. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id\+Socio} & ID del socio a comprobar\\
+\hline
+{\em mes} & Número del mes (1-\/12)\\
+\hline
+{\em anyo} & Año de la cuota\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+True si ya existe la cuota, false si no existe
+\end{DoxyReturn}
+
+
+Definition at line \doxymbox{\hyperlink{_repositorio_cuotas_8cs_source_l00113}{113}} of file \doxymbox{\hyperlink{_repositorio_cuotas_8cs_source}{Repositorio\+Cuotas.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_cuotas_ac83a744a03348d9b63f5247a5509b492}\index{ClubPadel.Model.Repositorios.RepositorioCuotas@{ClubPadel.Model.Repositorios.RepositorioCuotas}!GenerarCuotasMensuales@{GenerarCuotasMensuales}}
+\index{GenerarCuotasMensuales@{GenerarCuotasMensuales}!ClubPadel.Model.Repositorios.RepositorioCuotas@{ClubPadel.Model.Repositorios.RepositorioCuotas}}
+\doxysubsubsection{\texorpdfstring{GenerarCuotasMensuales()}{GenerarCuotasMensuales()}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_cuotas_ac83a744a03348d9b63f5247a5509b492} 
+int Club\+Padel.\+Model.\+Repositorios.\+Repositorio\+Cuotas.\+Generar\+Cuotas\+Mensuales (\begin{DoxyParamCaption}\item[{int}]{mes}{, }\item[{int}]{anyo}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Genera las cuotas mensuales para todos los socios activos calculando el importe según sus reservas del mes:\+ duración de cada reserva × precio/\+hora de la instalación. Solo genera cuotas para socios que tengan reservas ese mes. No crea duplicados si ya existe la cuota. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em mes} & Número del mes a generar (1-\/12)\\
+\hline
+{\em anyo} & Año de las cuotas a generar\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Número de cuotas generadas
+\end{DoxyReturn}
+
+
+Definition at line \doxymbox{\hyperlink{_repositorio_cuotas_8cs_source_l00134}{134}} of file \doxymbox{\hyperlink{_repositorio_cuotas_8cs_source}{Repositorio\+Cuotas.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_cuotas_a81e0c8464bc204872d2918da26241963}\index{ClubPadel.Model.Repositorios.RepositorioCuotas@{ClubPadel.Model.Repositorios.RepositorioCuotas}!Insertar@{Insertar}}
+\index{Insertar@{Insertar}!ClubPadel.Model.Repositorios.RepositorioCuotas@{ClubPadel.Model.Repositorios.RepositorioCuotas}}
+\doxysubsubsection{\texorpdfstring{Insertar()}{Insertar()}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_cuotas_a81e0c8464bc204872d2918da26241963} 
+void Club\+Padel.\+Model.\+Repositorios.\+Repositorio\+Cuotas.\+Insertar (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_cuotas}{Cuotas}}}]{cuota}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Inserta una nueva cuota manual en la base de datos. La marca automáticamente como no pagada. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em cuota} & Objeto \doxylink{class_club_padel_1_1_model_1_1_cuotas}{Cuotas} con los datos a insertar\\
+\hline
+\end{DoxyParams}
+
+
+Definition at line \doxymbox{\hyperlink{_repositorio_cuotas_8cs_source_l00061}{61}} of file \doxymbox{\hyperlink{_repositorio_cuotas_8cs_source}{Repositorio\+Cuotas.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_cuotas_a212877e941d1edfbaf93f6a0f0ceb1e3}\index{ClubPadel.Model.Repositorios.RepositorioCuotas@{ClubPadel.Model.Repositorios.RepositorioCuotas}!MarcarComoPagada@{MarcarComoPagada}}
+\index{MarcarComoPagada@{MarcarComoPagada}!ClubPadel.Model.Repositorios.RepositorioCuotas@{ClubPadel.Model.Repositorios.RepositorioCuotas}}
+\doxysubsubsection{\texorpdfstring{MarcarComoPagada()}{MarcarComoPagada()}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_cuotas_a212877e941d1edfbaf93f6a0f0ceb1e3} 
+void Club\+Padel.\+Model.\+Repositorios.\+Repositorio\+Cuotas.\+Marcar\+Como\+Pagada (\begin{DoxyParamCaption}\item[{int}]{id\+Cuota}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Marca una cuota como pagada registrando la fecha de pago actual. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id\+Cuota} & ID de la cuota a marcar como pagada\\
+\hline
+\end{DoxyParams}
+
+
+Definition at line \doxymbox{\hyperlink{_repositorio_cuotas_8cs_source_l00075}{75}} of file \doxymbox{\hyperlink{_repositorio_cuotas_8cs_source}{Repositorio\+Cuotas.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_cuotas_a756bc9e8bad8f051287db97fb0773db4}\index{ClubPadel.Model.Repositorios.RepositorioCuotas@{ClubPadel.Model.Repositorios.RepositorioCuotas}!ObtenerPendientes@{ObtenerPendientes}}
+\index{ObtenerPendientes@{ObtenerPendientes}!ClubPadel.Model.Repositorios.RepositorioCuotas@{ClubPadel.Model.Repositorios.RepositorioCuotas}}
+\doxysubsubsection{\texorpdfstring{ObtenerPendientes()}{ObtenerPendientes()}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_cuotas_a756bc9e8bad8f051287db97fb0773db4} 
+List$<$ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_cuotas}{Cuotas}} $>$ Club\+Padel.\+Model.\+Repositorios.\+Repositorio\+Cuotas.\+Obtener\+Pendientes (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Obtiene las cuotas pendientes de pago. 
+
+\begin{DoxyReturn}{Returns}
+Lista de cuotas con Pagado = false
+\end{DoxyReturn}
+
+
+Definition at line \doxymbox{\hyperlink{_repositorio_cuotas_8cs_source_l00030}{30}} of file \doxymbox{\hyperlink{_repositorio_cuotas_8cs_source}{Repositorio\+Cuotas.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_cuotas_a1b59d9bccb14a45290e63faf938a1d08}\index{ClubPadel.Model.Repositorios.RepositorioCuotas@{ClubPadel.Model.Repositorios.RepositorioCuotas}!ObtenerPorSocio@{ObtenerPorSocio}}
+\index{ObtenerPorSocio@{ObtenerPorSocio}!ClubPadel.Model.Repositorios.RepositorioCuotas@{ClubPadel.Model.Repositorios.RepositorioCuotas}}
+\doxysubsubsection{\texorpdfstring{ObtenerPorSocio()}{ObtenerPorSocio()}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_cuotas_a1b59d9bccb14a45290e63faf938a1d08} 
+List$<$ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_cuotas}{Cuotas}} $>$ Club\+Padel.\+Model.\+Repositorios.\+Repositorio\+Cuotas.\+Obtener\+Por\+Socio (\begin{DoxyParamCaption}\item[{int}]{id\+Socio}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Obtiene las cuotas de un socio concreto. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id\+Socio} & ID del socio a consultar\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Lista de cuotas del socio indicado
+\end{DoxyReturn}
+
+
+Definition at line \doxymbox{\hyperlink{_repositorio_cuotas_8cs_source_l00046}{46}} of file \doxymbox{\hyperlink{_repositorio_cuotas_8cs_source}{Repositorio\+Cuotas.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_cuotas_ac8a89926f9fec61e041d38df1534a7aa}\index{ClubPadel.Model.Repositorios.RepositorioCuotas@{ClubPadel.Model.Repositorios.RepositorioCuotas}!ObtenerTodas@{ObtenerTodas}}
+\index{ObtenerTodas@{ObtenerTodas}!ClubPadel.Model.Repositorios.RepositorioCuotas@{ClubPadel.Model.Repositorios.RepositorioCuotas}}
+\doxysubsubsection{\texorpdfstring{ObtenerTodas()}{ObtenerTodas()}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_cuotas_ac8a89926f9fec61e041d38df1534a7aa} 
+List$<$ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_cuotas}{Cuotas}} $>$ Club\+Padel.\+Model.\+Repositorios.\+Repositorio\+Cuotas.\+Obtener\+Todas (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Obtiene todas las cuotas con datos del socio. 
+
+\begin{DoxyReturn}{Returns}
+Lista completa de cuotas con información del socio
+\end{DoxyReturn}
+
+
+Definition at line \doxymbox{\hyperlink{_repositorio_cuotas_8cs_source_l00018}{18}} of file \doxymbox{\hyperlink{_repositorio_cuotas_8cs_source}{Repositorio\+Cuotas.\+cs}}.
+
+
+
+The documentation for this class was generated from the following file:\+\begin{DoxyCompactItemize}
+\item 
+Club\+Padel.\+Model/\+\+Repositorios/\+Repositorio\+Cuotas.\+cs\end{DoxyCompactItemize}

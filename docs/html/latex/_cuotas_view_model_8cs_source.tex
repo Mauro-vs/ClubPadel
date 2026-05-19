@@ -1,0 +1,303 @@
+\doxysection{Cuotas\+View\+Model.\+cs}
+\hypertarget{_cuotas_view_model_8cs_source}{}\label{_cuotas_view_model_8cs_source}\index{ClubPadel.ViewModel/CuotasViewModel.cs@{ClubPadel.ViewModel/CuotasViewModel.cs}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00001}00001\ \textcolor{keyword}{using\ }\doxymbox{\hyperlink{namespace_club_padel_1_1_model}{ClubPadel.Model}};}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00002}00002\ \textcolor{keyword}{using\ }\doxymbox{\hyperlink{namespace_club_padel_1_1_model_1_1_repositorios}{ClubPadel.Model.Repositorios}};}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00003}00003\ \textcolor{keyword}{using\ }\doxymbox{\hyperlink{namespace_club_padel_1_1_view_model_1_1_command}{ClubPadel.ViewModel.Command}};}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00004}00004\ \textcolor{keyword}{using\ }System;}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00005}00005\ \textcolor{keyword}{using\ }System.Collections.ObjectModel;}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00006}00006\ \textcolor{keyword}{using\ }System.Linq;}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00007}00007\ \textcolor{keyword}{using\ }System.Windows;}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00008}00008\ }
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00009}00009\ \textcolor{keyword}{namespace\ }\doxymbox{\hyperlink{namespace_club_padel_1_1_view_model}{ClubPadel.ViewModel}}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00010}00010\ \{}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00016}\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_cuotas_view_model}{00016}}\ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keyword}{class\ }CuotasViewModel\ :\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_base_view_model}{BaseViewModel}}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00017}00017\ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00018}00018\ \ \ \ \ \ \ \ \ \textcolor{keyword}{private}\ readonly\ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_cuotas}{RepositorioCuotas}}\ \_repoCuotas\ =\ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_cuotas}{RepositorioCuotas}}();}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00019}00019\ \ \ \ \ \ \ \ \ \textcolor{keyword}{private}\ readonly\ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_socios}{RepositorioSocios}}\ \_repoSocios\ =\ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_socios}{RepositorioSocios}}();}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00020}00020\ }
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00021}00021\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Lista\ enlazada\ al\ DataGrid\ }}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00022}00022\ \ \ \ \ \ \ \ \ \textcolor{keyword}{private}\ ObservableCollection<Cuotas>\ \_listaCuotas;}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00023}00023\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ ObservableCollection<Cuotas>\ ListaCuotas}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00024}00024\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00025}00025\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{get}\ =>\ \_listaCuotas;}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00026}00026\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{set}\ \{\ \_listaCuotas\ =\ value;\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_base_view_model_a82b69c58c0c5105402c5ba984f763175}{OnPropertyChanged}}(nameof(ListaCuotas));\ \}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00027}00027\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00028}00028\ }
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00029}00029\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Lista\ socios\ para\ el\ ComboBox\ }}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00030}00030\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ ObservableCollection<Socios>\ ListaSocios\ \{\ \textcolor{keyword}{get};\ \textcolor{keyword}{set};\ \}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00031}00031\ }
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00032}00032\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Lista\ de\ meses\ para\ ComboBoxes\ }}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00033}00033\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ ObservableCollection<MesItem>\ ListaMeses\ \{\ \textcolor{keyword}{get};\ \}\ =}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00034}00034\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{new}\ ObservableCollection<MesItem>}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00035}00035\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00036}00036\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_mes_item}{MesItem}}\ \{\ Numero\ =\ 1,\ \ Nombre\ =\ \textcolor{stringliteral}{"{}Enero"{}}\ \},}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00037}00037\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_mes_item}{MesItem}}\ \{\ Numero\ =\ 2,\ \ Nombre\ =\ \textcolor{stringliteral}{"{}Febrero"{}}\ \},}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00038}00038\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_mes_item}{MesItem}}\ \{\ Numero\ =\ 3,\ \ Nombre\ =\ \textcolor{stringliteral}{"{}Marzo"{}}\ \},}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00039}00039\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_mes_item}{MesItem}}\ \{\ Numero\ =\ 4,\ \ Nombre\ =\ \textcolor{stringliteral}{"{}Abril"{}}\ \},}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00040}00040\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_mes_item}{MesItem}}\ \{\ Numero\ =\ 5,\ \ Nombre\ =\ \textcolor{stringliteral}{"{}Mayo"{}}\ \},}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00041}00041\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_mes_item}{MesItem}}\ \{\ Numero\ =\ 6,\ \ Nombre\ =\ \textcolor{stringliteral}{"{}Junio"{}}\ \},}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00042}00042\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_mes_item}{MesItem}}\ \{\ Numero\ =\ 7,\ \ Nombre\ =\ \textcolor{stringliteral}{"{}Julio"{}}\ \},}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00043}00043\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_mes_item}{MesItem}}\ \{\ Numero\ =\ 8,\ \ Nombre\ =\ \textcolor{stringliteral}{"{}Agosto"{}}\ \},}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00044}00044\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_mes_item}{MesItem}}\ \{\ Numero\ =\ 9,\ \ Nombre\ =\ \textcolor{stringliteral}{"{}Septiembre"{}}\ \},}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00045}00045\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_mes_item}{MesItem}}\ \{\ Numero\ =\ 10,\ Nombre\ =\ \textcolor{stringliteral}{"{}Octubre"{}}\ \},}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00046}00046\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_mes_item}{MesItem}}\ \{\ Numero\ =\ 11,\ Nombre\ =\ \textcolor{stringliteral}{"{}Noviembre"{}}\ \},}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00047}00047\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_mes_item}{MesItem}}\ \{\ Numero\ =\ 12,\ Nombre\ =\ \textcolor{stringliteral}{"{}Diciembre"{}}\ \}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00048}00048\ \ \ \ \ \ \ \ \ \ \ \ \ \};}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00049}00049\ }
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00050}00050\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Cuota\ seleccionada\ en\ el\ DataGrid\ }}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00051}00051\ \ \ \ \ \ \ \ \ \textcolor{keyword}{private}\ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_cuotas}{Cuotas}}\ \_cuotaSeleccionada;}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00052}00052\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_cuotas}{Cuotas}}\ CuotaSeleccionada}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00053}00053\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00054}00054\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{get}\ =>\ \_cuotaSeleccionada;}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00055}00055\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{set}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00056}00056\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00057}00057\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \_cuotaSeleccionada\ =\ value;}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00058}00058\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_base_view_model_a82b69c58c0c5105402c5ba984f763175}{OnPropertyChanged}}(nameof(CuotaSeleccionada));}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00059}00059\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ CargarFormulario(value);}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00060}00060\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00061}00061\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00062}00062\ }
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00063}00063\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Filtro\ pendientes\ }}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00064}00064\ \ \ \ \ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{bool}\ \_soloMostrarPendientes;}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00065}00065\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keywordtype}{bool}\ SoloMostrarPendientes}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00066}00066\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00067}00067\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{get}\ =>\ \_soloMostrarPendientes;}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00068}00068\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{set}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00069}00069\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00070}00070\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \_soloMostrarPendientes\ =\ value;}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00071}00071\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_base_view_model_a82b69c58c0c5105402c5ba984f763175}{OnPropertyChanged}}(nameof(SoloMostrarPendientes));}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00072}00072\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ CargarLista();}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00073}00073\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00074}00074\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00075}00075\ }
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00076}00076\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Campos\ del\ formulario}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00077}00077\ \ \ \ \ \ \ \ \ \textcolor{keyword}{private}\ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_socios}{Socios}}\ \_socioSeleccionado;}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00078}00078\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_socios}{Socios}}\ SocioSeleccionado}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00079}00079\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00080}00080\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{get}\ =>\ \_socioSeleccionado;}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00081}00081\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{set}\ \{\ \_socioSeleccionado\ =\ value;\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_base_view_model_a82b69c58c0c5105402c5ba984f763175}{OnPropertyChanged}}(nameof(SocioSeleccionado));\ \}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00082}00082\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00083}00083\ }
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00084}00084\ \ \ \ \ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{int}\ \_mes;}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00085}00085\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keywordtype}{int}\ Mes}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00086}00086\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00087}00087\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{get}\ =>\ \_mes;}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00088}00088\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{set}\ \{\ \_mes\ =\ value;\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_base_view_model_a82b69c58c0c5105402c5ba984f763175}{OnPropertyChanged}}(nameof(Mes));\ \}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00089}00089\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00090}00090\ }
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00091}00091\ \ \ \ \ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{int}\ \_anyo\ =\ DateTime.Now.Year;}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00092}00092\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keywordtype}{int}\ Anyo}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00093}00093\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00094}00094\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{get}\ =>\ \_anyo;}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00095}00095\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{set}\ \{\ \_anyo\ =\ value;\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_base_view_model_a82b69c58c0c5105402c5ba984f763175}{OnPropertyChanged}}(nameof(Anyo));\ \}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00096}00096\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00097}00097\ }
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00098}00098\ \ \ \ \ \ \ \ \ \textcolor{keyword}{private}\ decimal\ \_importe;}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00099}00099\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ decimal\ Importe}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00100}00100\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00101}00101\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{get}\ =>\ \_importe;}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00102}00102\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{set}\ \{\ \_importe\ =\ value;\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_base_view_model_a82b69c58c0c5105402c5ba984f763175}{OnPropertyChanged}}(nameof(Importe));\ \}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00103}00103\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00104}00104\ }
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00105}00105\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Propiedades\ para\ la\ generación\ masiva}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00106}00106\ \ \ \ \ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{int}\ \_mesGenerar\ =\ DateTime.Now.Month;}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00107}00107\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keywordtype}{int}\ MesGenerar}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00108}00108\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00109}00109\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{get}\ =>\ \_mesGenerar;}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00110}00110\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{set}\ \{\ \_mesGenerar\ =\ value;\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_base_view_model_a82b69c58c0c5105402c5ba984f763175}{OnPropertyChanged}}(nameof(MesGenerar));\ \}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00111}00111\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00112}00112\ }
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00113}00113\ \ \ \ \ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{int}\ \_anyoGenerar\ =\ DateTime.Now.Year;}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00114}00114\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keywordtype}{int}\ AnyoGenerar}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00115}00115\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00116}00116\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{get}\ =>\ \_anyoGenerar;}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00117}00117\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{set}\ \{\ \_anyoGenerar\ =\ value;\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_base_view_model_a82b69c58c0c5105402c5ba984f763175}{OnPropertyChanged}}(nameof(AnyoGenerar));\ \}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00118}00118\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00119}00119\ }
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00120}00120\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Modo\ edición}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00121}00121\ \ \ \ \ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{bool}\ \_esEdicion;}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00122}00122\ }
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00123}00123\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Comandos\ }}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00124}00124\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{RelayCommand}}\ NuevoCommand\ \{\ \textcolor{keyword}{get};\ \}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00125}00125\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{RelayCommand}}\ GuardarCommand\ \{\ \textcolor{keyword}{get};\ \}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00126}00126\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{RelayCommand}}\ CancelarCommand\ \{\ \textcolor{keyword}{get};\ \}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00127}00127\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{RelayCommand}}\ MarcarPagadaCommand\ \{\ \textcolor{keyword}{get};\ \}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00128}00128\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{RelayCommand}}\ EliminarCommand\ \{\ \textcolor{keyword}{get};\ \}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00129}00129\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{RelayCommand}}\ GenerarCuotasCommand\ \{\ \textcolor{keyword}{get};\ \}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00130}00130\ }
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00131}00131\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ CuotasViewModel()}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00132}00132\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00133}00133\ \ \ \ \ \ \ \ \ \ \ \ \ NuevoCommand\ =\ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{RelayCommand}}(EjecutarNuevo);}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00134}00134\ \ \ \ \ \ \ \ \ \ \ \ \ GuardarCommand\ =\ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{RelayCommand}}(EjecutarGuardar,\ PuedeGuardar);}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00135}00135\ \ \ \ \ \ \ \ \ \ \ \ \ CancelarCommand\ =\ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{RelayCommand}}(EjecutarCancelar);}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00136}00136\ \ \ \ \ \ \ \ \ \ \ \ \ MarcarPagadaCommand\ =\ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{RelayCommand}}(EjecutarMarcarPagada,}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00137}00137\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ()\ =>\ CuotaSeleccionada\ !=\ \textcolor{keyword}{null}\ \&\&}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00138}00138\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ CuotaSeleccionada.Pagado\ ==\ \textcolor{keyword}{false});}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00139}00139\ \ \ \ \ \ \ \ \ \ \ \ \ EliminarCommand\ =\ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{RelayCommand}}(EjecutarEliminar,}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00140}00140\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ()\ =>\ CuotaSeleccionada\ !=\ \textcolor{keyword}{null}\ \&\&}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00141}00141\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ CuotaSeleccionada.Pagado\ ==\ \textcolor{keyword}{false});}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00142}00142\ \ \ \ \ \ \ \ \ \ \ \ \ GenerarCuotasCommand\ =\ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{RelayCommand}}(EjecutarGenerarCuotas,}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00143}00143\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ PuedeGenerarCuotas);}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00144}00144\ }
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00145}00145\ \ \ \ \ \ \ \ \ \ \ \ \ ListaSocios\ =\ \textcolor{keyword}{new}\ ObservableCollection<Socios>(\_repoSocios.ObtenerTodos());}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00146}00146\ \ \ \ \ \ \ \ \ \ \ \ \ CargarLista();}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00147}00147\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00148}00148\ }
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00149}00149\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Métodos\ privados}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00150}00150\ }
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00154}00154\ \ \ \ \ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{void}\ CargarLista()}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00155}00155\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00156}00156\ \ \ \ \ \ \ \ \ \ \ \ \ var\ lista\ =\ SoloMostrarPendientes}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00157}00157\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ?\ \_repoCuotas.ObtenerPendientes()}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00158}00158\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ :\ \_repoCuotas.ObtenerTodas();}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00159}00159\ }
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00160}00160\ \ \ \ \ \ \ \ \ \ \ \ \ ListaCuotas\ =\ \textcolor{keyword}{new}\ ObservableCollection<Cuotas>(lista);}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00161}00161\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00162}00162\ }
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00167}00167\ \ \ \ \ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{void}\ CargarFormulario(\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_cuotas}{Cuotas}}\ cuota)}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00168}00168\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00169}00169\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (cuota\ ==\ \textcolor{keyword}{null})\ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00170}00170\ }
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00171}00171\ \ \ \ \ \ \ \ \ \ \ \ \ SocioSeleccionado\ =\ ListaSocios.FirstOrDefault(s\ =>\ s.IdSocio\ ==\ cuota.IdSocio);}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00172}00172\ \ \ \ \ \ \ \ \ \ \ \ \ Mes\ =\ cuota.Mes\ ??\ 1;}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00173}00173\ \ \ \ \ \ \ \ \ \ \ \ \ Anyo\ =\ cuota.Año\ ??\ DateTime.Now.Year;}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00174}00174\ \ \ \ \ \ \ \ \ \ \ \ \ Importe\ =\ cuota.Importe\ ??\ 0;}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00175}00175\ \ \ \ \ \ \ \ \ \ \ \ \ \_esEdicion\ =\ \textcolor{keyword}{true};}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00176}00176\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00177}00177\ }
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00181}00181\ \ \ \ \ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{void}\ EjecutarNuevo()}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00182}00182\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00183}00183\ \ \ \ \ \ \ \ \ \ \ \ \ CuotaSeleccionada\ =\ \textcolor{keyword}{null};}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00184}00184\ \ \ \ \ \ \ \ \ \ \ \ \ SocioSeleccionado\ =\ \textcolor{keyword}{null};}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00185}00185\ \ \ \ \ \ \ \ \ \ \ \ \ Mes\ =\ DateTime.Now.Month;}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00186}00186\ \ \ \ \ \ \ \ \ \ \ \ \ Anyo\ =\ DateTime.Now.Year;}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00187}00187\ \ \ \ \ \ \ \ \ \ \ \ \ Importe\ =\ 0;}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00188}00188\ \ \ \ \ \ \ \ \ \ \ \ \ \_esEdicion\ =\ \textcolor{keyword}{false};}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00189}00189\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00190}00190\ }
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00195}00195\ \ \ \ \ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{bool}\ PuedeGuardar()\ =>}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00196}00196\ \ \ \ \ \ \ \ \ \ \ \ \ SocioSeleccionado\ !=\ \textcolor{keyword}{null}\ \&\&}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00197}00197\ \ \ \ \ \ \ \ \ \ \ \ \ Mes\ >=\ 1\ \&\&\ Mes\ <=\ 12\ \&\&}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00198}00198\ \ \ \ \ \ \ \ \ \ \ \ \ Anyo\ >\ 2000\ \&\&}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00199}00199\ \ \ \ \ \ \ \ \ \ \ \ \ Importe\ >\ 0;}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00200}00200\ }
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00204}00204\ \ \ \ \ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{void}\ EjecutarGuardar()}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00205}00205\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00206}00206\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (\_esEdicion)}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00207}00207\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00208}00208\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ MessageBox.Show(\textcolor{stringliteral}{"{}Las\ cuotas\ ya\ registradas\ no\ se\ pueden\ modificar."{}},}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00209}00209\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Aviso"{}},\ MessageBoxButton.OK,}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00210}00210\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ MessageBoxImage.Information);}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00211}00211\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00212}00212\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00213}00213\ }
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00214}00214\ \ \ \ \ \ \ \ \ \ \ \ \ var\ cuota\ =\ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_cuotas}{Cuotas}}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00215}00215\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00216}00216\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ IdSocio\ =\ SocioSeleccionado.IdSocio,}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00217}00217\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ Mes\ =\ Mes,}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00218}00218\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ Año\ =\ Anyo,}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00219}00219\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ Importe\ =\ Importe,}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00220}00220\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ Pagado\ =\ \textcolor{keyword}{false}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00221}00221\ \ \ \ \ \ \ \ \ \ \ \ \ \};}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00222}00222\ }
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00223}00223\ \ \ \ \ \ \ \ \ \ \ \ \ \_repoCuotas.Insertar(cuota);}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00224}00224\ \ \ \ \ \ \ \ \ \ \ \ \ MessageBox.Show(\textcolor{stringliteral}{"{}Cuota\ registrada\ correctamente."{}},}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00225}00225\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Éxito"{}},\ MessageBoxButton.OK,}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00226}00226\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ MessageBoxImage.Information);}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00227}00227\ \ \ \ \ \ \ \ \ \ \ \ \ CargarLista();}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00228}00228\ \ \ \ \ \ \ \ \ \ \ \ \ EjecutarNuevo();}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00229}00229\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00230}00230\ }
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00234}00234\ \ \ \ \ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{void}\ EjecutarCancelar()\ =>\ EjecutarNuevo();}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00235}00235\ }
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00239}00239\ \ \ \ \ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{void}\ EjecutarMarcarPagada()}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00240}00240\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00241}00241\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (CuotaSeleccionada\ ==\ \textcolor{keyword}{null})\ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00242}00242\ }
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00243}00243\ \ \ \ \ \ \ \ \ \ \ \ \ var\ resultado\ =\ MessageBox.Show(}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00244}00244\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \$\textcolor{stringliteral}{"{}¿Marcar\ como\ pagada\ la\ cuota\ de\ "{}}\ +}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00245}00245\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \$\textcolor{stringliteral}{"{}\{CuotaSeleccionada.Socios?.Nombre\}\ —\ "{}}\ +}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00246}00246\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \$\textcolor{stringliteral}{"{}Mes\ \{CuotaSeleccionada.Mes\}/\{CuotaSeleccionada.Año\}?"{}},}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00247}00247\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Confirmar\ pago"{}},}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00248}00248\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ MessageBoxButton.YesNo,}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00249}00249\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ MessageBoxImage.Question);}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00250}00250\ }
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00251}00251\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (resultado\ ==\ MessageBoxResult.Yes)}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00252}00252\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00253}00253\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \_repoCuotas.MarcarComoPagada(CuotaSeleccionada.IdCuota);}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00254}00254\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ MessageBox.Show(\textcolor{stringliteral}{"{}Cuota\ marcada\ como\ pagada."{}},}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00255}00255\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Éxito"{}},\ MessageBoxButton.OK,}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00256}00256\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ MessageBoxImage.Information);}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00257}00257\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ CargarLista();}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00258}00258\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ EjecutarNuevo();}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00259}00259\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00260}00260\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00261}00261\ }
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00265}00265\ \ \ \ \ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{void}\ EjecutarEliminar()}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00266}00266\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00267}00267\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (CuotaSeleccionada\ ==\ \textcolor{keyword}{null})\ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00268}00268\ }
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00269}00269\ \ \ \ \ \ \ \ \ \ \ \ \ var\ resultado\ =\ MessageBox.Show(}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00270}00270\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}¿Eliminar\ esta\ cuota?\ Esta\ acción\ no\ se\ puede\ deshacer."{}},}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00271}00271\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Confirmar\ eliminación"{}},}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00272}00272\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ MessageBoxButton.YesNo,}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00273}00273\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ MessageBoxImage.Warning);}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00274}00274\ }
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00275}00275\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (resultado\ ==\ MessageBoxResult.Yes)}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00276}00276\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00277}00277\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \_repoCuotas.Eliminar(CuotaSeleccionada.IdCuota);}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00278}00278\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ CargarLista();}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00279}00279\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ EjecutarNuevo();}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00280}00280\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00281}00281\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00282}00282\ }
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00287}00287\ \ \ \ \ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{bool}\ PuedeGenerarCuotas()\ =>}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00288}00288\ \ \ \ \ \ \ \ \ \ \ \ \ MesGenerar\ >=\ 1\ \&\&\ MesGenerar\ <=\ 12\ \&\&}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00289}00289\ \ \ \ \ \ \ \ \ \ \ \ \ AnyoGenerar\ >\ 2000;}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00290}00290\ }
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00295}00295\ \ \ \ \ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{void}\ EjecutarGenerarCuotas()}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00296}00296\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00297}00297\ \ \ \ \ \ \ \ \ \ \ \ \ var\ nombreMes\ =\ \textcolor{keyword}{new}\ System.Globalization.CultureInfo(\textcolor{stringliteral}{"{}es-\/ES"{}})}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00298}00298\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ .DateTimeFormat.GetMonthName(MesGenerar);}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00299}00299\ }
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00300}00300\ \ \ \ \ \ \ \ \ \ \ \ \ var\ confirmacion\ =\ MessageBox.Show(}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00301}00301\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \$\textcolor{stringliteral}{"{}¿Generar\ cuotas\ de\ \{nombreMes\}\ \{AnyoGenerar\}?\(\backslash\)n\(\backslash\)n"{}}\ +}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00302}00302\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \$\textcolor{stringliteral}{"{}El\ importe\ de\ cada\ socio\ se\ calculará\ automáticamente\(\backslash\)n"{}}\ +}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00303}00303\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \$\textcolor{stringliteral}{"{}según\ sus\ reservas\ del\ mes\ y\ el\ precio/hora\ de\ cada\ instalación.\(\backslash\)n\(\backslash\)n"{}}\ +}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00304}00304\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \$\textcolor{stringliteral}{"{}Solo\ se\ crearán\ cuotas\ para\ socios\ con\ reservas\ ese\ mes\(\backslash\)n"{}}\ +}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00305}00305\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \$\textcolor{stringliteral}{"{}y\ que\ no\ tengan\ cuota\ ya\ generada."{}},}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00306}00306\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Confirmar\ generación"{}},}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00307}00307\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ MessageBoxButton.YesNo,}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00308}00308\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ MessageBoxImage.Question);}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00309}00309\ }
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00310}00310\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (confirmacion\ !=\ MessageBoxResult.Yes)\ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00311}00311\ }
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00312}00312\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ generadas\ =\ \_repoCuotas.GenerarCuotasMensuales(MesGenerar,\ AnyoGenerar);}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00313}00313\ }
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00314}00314\ \ \ \ \ \ \ \ \ \ \ \ \ MessageBox.Show(}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00315}00315\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ generadas\ >\ 0}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00316}00316\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ?\ \$\textcolor{stringliteral}{"{}Se\ han\ generado\ \{generadas\}\ cuota(s)\ correctamente.\(\backslash\)n\(\backslash\)n"{}}\ +}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00317}00317\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \$\textcolor{stringliteral}{"{}El\ importe\ de\ cada\ una\ refleja\ el\ uso\ real\ de\ las\ instalaciones."{}}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00318}00318\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ :\ \textcolor{stringliteral}{"{}No\ se\ han\ generado\ cuotas\ nuevas.\(\backslash\)n\(\backslash\)n"{}}\ +}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00319}00319\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Posibles\ motivos:\(\backslash\)n"{}}\ +}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00320}00320\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}•\ No\ hay\ reservas\ confirmadas\ ese\ mes\(\backslash\)n"{}}\ +}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00321}00321\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}•\ Todos\ los\ socios\ ya\ tienen\ cuota\ generada"{}},}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00322}00322\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Generación\ completada"{}},}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00323}00323\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ MessageBoxButton.OK,}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00324}00324\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ MessageBoxImage.Information);}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00325}00325\ }
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00326}00326\ \ \ \ \ \ \ \ \ \ \ \ \ CargarLista();}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00327}00327\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00328}00328\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00329}00329\ }
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00333}\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_mes_item}{00333}}\ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_mes_item}{MesItem}}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00334}00334\ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00338}\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_mes_item_a6ab3180f73f489fdb796100b17a79b24}{00338}}\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_mes_item_a6ab3180f73f489fdb796100b17a79b24}{Numero}}\ \{\ \textcolor{keyword}{get};\ \textcolor{keyword}{set};\ \}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00339}00339\ }
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00343}\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_mes_item_a5234a30ac0d71fa873c8491c8b657318}{00343}}\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keywordtype}{string}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_mes_item_a5234a30ac0d71fa873c8491c8b657318}{Nombre}}\ \{\ \textcolor{keyword}{get};\ \textcolor{keyword}{set};\ \}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00344}00344\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_cuotas_view_model_8cs_source_l00345}00345\ \}}
+
+\end{DoxyCode}

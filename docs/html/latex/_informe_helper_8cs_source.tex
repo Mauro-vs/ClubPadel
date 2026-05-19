@@ -1,0 +1,135 @@
+\doxysection{Informe\+Helper.\+cs}
+\hypertarget{_informe_helper_8cs_source}{}\label{_informe_helper_8cs_source}\index{ClubPadel.View/Helper/InformeHelper.cs@{ClubPadel.View/Helper/InformeHelper.cs}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00001}00001\ \textcolor{keyword}{using\ }\doxymbox{\hyperlink{namespace_club_padel_1_1_model}{ClubPadel.Model}};}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00002}00002\ \textcolor{keyword}{using\ }\doxymbox{\hyperlink{namespace_club_padel_1_1_view_1_1_informes_1_1_dataset}{ClubPadel.View.Informes.Dataset}};}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00003}00003\ \textcolor{keyword}{using\ }System;}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00004}00004\ \textcolor{keyword}{using\ }System.Linq;}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00005}00005\ }
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00006}\doxymbox{\hyperlink{namespace_club_padel_1_1_view_1_1_helper}{00006}}\ \textcolor{keyword}{namespace\ }\doxymbox{\hyperlink{namespace_club_padel_1_1_view_1_1_helper}{ClubPadel.View.Helper}}}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00007}00007\ \{}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00012}\doxymbox{\hyperlink{class_club_padel_1_1_view_1_1_helper_1_1_informe_helper}{00012}}\ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{class_club_padel_1_1_view_1_1_helper_1_1_informe_helper}{InformeHelper}}}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00013}00013\ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00017}\doxymbox{\hyperlink{class_club_padel_1_1_view_1_1_helper_1_1_informe_helper_a7c95f1ab6ac6e1232a9536b36a9e6ead}{00017}}\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_1_1_informes_1_1_dataset_1_1_ds_socios}{DsSocios}}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_1_1_helper_1_1_informe_helper_a7c95f1ab6ac6e1232a9536b36a9e6ead}{CargarSociosActivos}}()}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00018}00018\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00019}00019\ \ \ \ \ \ \ \ \ \ \ \ \ var\ ds\ =\ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_1_1_informes_1_1_dataset_1_1_ds_socios}{DsSocios}}();}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00020}00020\ }
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00021}00021\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{using}\ (var\ db\ =\ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_club_padel_entities}{ClubPadelEntities}}())}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00022}00022\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00023}00023\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ var\ socios\ =\ db.Socios}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00024}00024\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ .Where(s\ =>\ s.Activo\ ==\ \textcolor{keyword}{true})}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00025}00025\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ .OrderBy(s\ =>\ s.Apellidos)}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00026}00026\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ .ToList();}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00027}00027\ }
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00028}00028\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{foreach}\ (var\ s\ \textcolor{keywordflow}{in}\ socios)}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00029}00029\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00030}00030\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ds.Socio.Rows.Add(}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00031}00031\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ s.IdSocio,}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00032}00032\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ s.Nombre,}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00033}00033\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ s.Apellidos,}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00034}00034\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ s.DNI,}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00035}00035\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ s.Telefono,}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00036}00036\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ s.Email,}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00037}00037\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ s.FechaAlta}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00038}00038\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ );}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00039}00039\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00040}00040\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00041}00041\ }
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00042}00042\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ ds;}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00043}00043\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00044}00044\ }
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00048}\doxymbox{\hyperlink{class_club_padel_1_1_view_1_1_helper_1_1_informe_helper_a1d56c58f788327ad0aef25cd446e35e5}{00048}}\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_1_1_informes_1_1_dataset_1_1_ds_reservas_por_instalacion}{DsReservasPorInstalacion}}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_1_1_helper_1_1_informe_helper_a1d56c58f788327ad0aef25cd446e35e5}{CargarReservasPorInstalacion}}()}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00049}00049\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00050}00050\ \ \ \ \ \ \ \ \ \ \ \ \ var\ ds\ =\ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_1_1_informes_1_1_dataset_1_1_ds_reservas_por_instalacion}{DsReservasPorInstalacion}}();}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00051}00051\ }
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00052}00052\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{using}\ (var\ db\ =\ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_club_padel_entities}{ClubPadelEntities}}())}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00053}00053\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00054}00054\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ var\ reservas\ =\ db.Reservas}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00055}00055\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ .Include(\textcolor{stringliteral}{"{}Socios"{}})}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00056}00056\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ .Include(\textcolor{stringliteral}{"{}Instalaciones"{}})}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00057}00057\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ .OrderBy(r\ =>\ r.Instalaciones.Nombre)}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00058}00058\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ .ThenBy(r\ =>\ r.Fecha)}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00059}00059\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ .ToList();}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00060}00060\ }
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00061}00061\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{foreach}\ (var\ r\ \textcolor{keywordflow}{in}\ reservas)}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00062}00062\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00063}00063\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ds.ReservasPorInstalacion.Rows.Add(}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00064}00064\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ r.IdReserva,}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00065}00065\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ r.Instalaciones.Nombre,}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00066}00066\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ r.Socios.Nombre\ +\ \textcolor{stringliteral}{"{}\ "{}}\ +\ r.Socios.Apellidos,}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00067}00067\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ r.Fecha,}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00068}00068\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ r.HoraInicio.ToString(),}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00069}00069\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ r.HoraFin.ToString(),}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00070}00070\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ r.Estado}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00071}00071\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ );}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00072}00072\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00073}00073\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00074}00074\ }
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00075}00075\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ ds;}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00076}00076\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00077}00077\ }
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00081}\doxymbox{\hyperlink{class_club_padel_1_1_view_1_1_helper_1_1_informe_helper_a63d701687588e59f00b9967716e99ac4}{00081}}\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_1_1_informes_1_1_dataset_1_1_ds_ingresos_mensuales}{DsIngresosMensuales}}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_1_1_helper_1_1_informe_helper_a63d701687588e59f00b9967716e99ac4}{CargarIngresosMensuales}}()}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00082}00082\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00083}00083\ \ \ \ \ \ \ \ \ \ \ \ \ var\ ds\ =\ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_1_1_informes_1_1_dataset_1_1_ds_ingresos_mensuales}{DsIngresosMensuales}}();}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00084}00084\ }
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00085}00085\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{using}\ (var\ db\ =\ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_club_padel_entities}{ClubPadelEntities}}())}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00086}00086\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00087}00087\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ var\ pagos\ =\ db.PagosReservas}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00088}00088\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ .Include(\textcolor{stringliteral}{"{}Reservas"{}})}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00089}00089\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ .ToList()}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00090}00090\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ .GroupBy(p\ =>\ \textcolor{keyword}{new}}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00091}00091\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00092}00092\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ Mes\ =\ p.FechaPago.HasValue\ ?\ p.FechaPago.Value.Month\ :\ 0,}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00093}00093\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ Anyo\ =\ p.FechaPago.HasValue\ ?\ p.FechaPago.Value.Year\ :\ 0}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00094}00094\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \})}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00095}00095\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ .OrderBy(g\ =>\ g.Key.Anyo)}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00096}00096\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ .ThenBy(g\ =>\ g.Key.Mes);}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00097}00097\ }
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00098}00098\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{foreach}\ (var\ grupo\ \textcolor{keywordflow}{in}\ pagos)}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00099}00099\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00100}00100\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ds.\_DsIngresosMensuales.Rows.Add(}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00101}00101\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ grupo.Key.Mes,}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00102}00102\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ grupo.Key.Anyo,}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00103}00103\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ grupo.Sum(p\ =>\ p.Importe),}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00104}00104\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ grupo.Count()}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00105}00105\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ );}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00106}00106\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00107}00107\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00108}00108\ }
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00109}00109\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ ds;}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00110}00110\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00111}00111\ }
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00115}\doxymbox{\hyperlink{class_club_padel_1_1_view_1_1_helper_1_1_informe_helper_a83962299d9dd65304c9a9e7c6134ca37}{00115}}\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_1_1_informes_1_1_dataset_1_1_ds_reservas_fecha}{DsReservasFecha}}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_1_1_helper_1_1_informe_helper_a83962299d9dd65304c9a9e7c6134ca37}{CargarReservasPorFecha}}(DateTime\ desde,\ DateTime\ hasta)}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00116}00116\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00117}00117\ \ \ \ \ \ \ \ \ \ \ \ \ var\ ds\ =\ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_1_1_informes_1_1_dataset_1_1_ds_reservas_fecha}{DsReservasFecha}}();}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00118}00118\ }
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00119}00119\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{using}\ (var\ db\ =\ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_club_padel_entities}{ClubPadelEntities}}())}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00120}00120\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00121}00121\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ var\ reservas\ =\ db.Reservas}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00122}00122\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ .Include(\textcolor{stringliteral}{"{}Socios"{}})}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00123}00123\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ .Include(\textcolor{stringliteral}{"{}Instalaciones"{}})}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00124}00124\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ .Where(r\ =>\ r.Fecha\ >=\ desde\ \&\&\ r.Fecha\ <=\ hasta)}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00125}00125\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ .OrderBy(r\ =>\ r.Fecha)}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00126}00126\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ .ToList();}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00127}00127\ }
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00128}00128\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{foreach}\ (var\ r\ \textcolor{keywordflow}{in}\ reservas)}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00129}00129\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00130}00130\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ds.\_DsReservasFecha.Rows.Add(}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00131}00131\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ r.IdReserva,}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00132}00132\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ r.Socios.Nombre\ +\ \textcolor{stringliteral}{"{}\ "{}}\ +\ r.Socios.Apellidos,}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00133}00133\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ r.Instalaciones.Nombre,}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00134}00134\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ r.Fecha,}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00135}00135\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ r.HoraInicio.ToString(),}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00136}00136\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ r.HoraFin.ToString(),}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00137}00137\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ r.Estado}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00138}00138\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ );}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00139}00139\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00140}00140\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00141}00141\ }
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00142}00142\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ ds;}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00143}00143\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00144}00144\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_informe_helper_8cs_source_l00145}00145\ \}}
+
+\end{DoxyCode}

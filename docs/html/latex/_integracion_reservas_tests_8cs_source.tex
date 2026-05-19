@@ -1,0 +1,84 @@
+\doxysection{Integracion\+Reservas\+Tests.\+cs}
+\hypertarget{_integracion_reservas_tests_8cs_source}{}\label{_integracion_reservas_tests_8cs_source}\index{ClubPadel.Test/IntegracionReservasTests.cs@{ClubPadel.Test/IntegracionReservasTests.cs}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00001}00001\ \textcolor{keyword}{using\ }\doxymbox{\hyperlink{namespace_club_padel_1_1_model}{ClubPadel.Model}};}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00002}00002\ \textcolor{keyword}{using\ }\doxymbox{\hyperlink{namespace_club_padel_1_1_model_1_1_repositorios}{ClubPadel.Model.Repositorios}};}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00003}00003\ }
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00004}\doxymbox{\hyperlink{namespace_club_padel_1_1_tests}{00004}}\ \textcolor{keyword}{namespace\ }\doxymbox{\hyperlink{namespace_club_padel_1_1_tests}{ClubPadel.Tests}}}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00005}00005\ \{}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00011}00011\ \ \ \ \ [TestClass]}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00012}\doxymbox{\hyperlink{class_club_padel_1_1_tests_1_1_integracion_reservas_tests}{00012}}\ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{class_club_padel_1_1_tests_1_1_integracion_reservas_tests}{IntegracionReservasTests}}}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00013}00013\ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00014}00014\ \ \ \ \ \ \ \ \ \textcolor{keyword}{private}\ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_reservas}{RepositorioReservas}}?\ \_repoReservas;}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00015}00015\ \ \ \ \ \ \ \ \ \textcolor{keyword}{private}\ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_socios}{RepositorioSocios}}?\ \_repoSocios;}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00016}00016\ \ \ \ \ \ \ \ \ \textcolor{keyword}{private}\ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_instalaciones}{RepositorioInstalaciones}}?\ \_repoInstalaciones;}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00017}00017\ \ \ \ \ \ \ \ \ \textcolor{keyword}{private}\ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_empleados}{RepositorioEmpleados}}?\ \_repoEmpleados;}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00018}00018\ }
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00019}00019\ \ \ \ \ \ \ \ \ [TestInitialize]}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00020}00020\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keywordtype}{void}\ Inicializar()}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00021}00021\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00022}00022\ \ \ \ \ \ \ \ \ \ \ \ \ \_repoReservas\ =\ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_reservas}{RepositorioReservas}}();}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00023}00023\ \ \ \ \ \ \ \ \ \ \ \ \ \_repoSocios\ =\ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_socios}{RepositorioSocios}}();}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00024}00024\ \ \ \ \ \ \ \ \ \ \ \ \ \_repoInstalaciones\ =\ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_instalaciones}{RepositorioInstalaciones}}();}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00025}00025\ \ \ \ \ \ \ \ \ \ \ \ \ \_repoEmpleados\ =\ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_empleados}{RepositorioEmpleados}}();}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00026}00026\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00027}00027\ }
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00035}00035\ \ \ \ \ \ \ \ \ [TestMethod]}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00036}\doxymbox{\hyperlink{class_club_padel_1_1_tests_1_1_integracion_reservas_tests_aa00b78d9f02239f06e343a66169ed054}{00036}}\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_club_padel_1_1_tests_1_1_integracion_reservas_tests_aa00b78d9f02239f06e343a66169ed054}{CrearReserva\_FlujoCompleto\_SeGuardaCorrectamente}}()}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00037}00037\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00038}00038\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Arrange}}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00039}00039\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (\_repoSocios\ ==\ \textcolor{keyword}{null}\ ||\ \_repoInstalaciones\ ==\ \textcolor{keyword}{null}\ ||\ \_repoEmpleados\ ==\ \textcolor{keyword}{null}\ ||\ \_repoReservas\ ==\ \textcolor{keyword}{null})}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00040}00040\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00041}00041\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ Assert.Inconclusive(\textcolor{stringliteral}{"{}Los\ repositorios\ no\ han\ sido\ inicializados\ correctamente."{}});}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00042}00042\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00043}00043\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00044}00044\ }
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00045}00045\ \ \ \ \ \ \ \ \ \ \ \ \ var\ socio\ =\ \_repoSocios.ObtenerTodos().FirstOrDefault();}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00046}00046\ \ \ \ \ \ \ \ \ \ \ \ \ var\ instalacion\ =\ \_repoInstalaciones.ObtenerTodas().FirstOrDefault();}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00047}00047\ \ \ \ \ \ \ \ \ \ \ \ \ var\ empleado\ =\ \_repoEmpleados.ObtenerTodos().FirstOrDefault();}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00048}00048\ }
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00049}00049\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (socio\ ==\ \textcolor{keyword}{null}\ ||\ instalacion\ ==\ \textcolor{keyword}{null}\ ||\ empleado\ ==\ \textcolor{keyword}{null})}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00050}00050\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00051}00051\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ Assert.Inconclusive(}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00052}00052\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Se\ necesitan\ datos\ en\ Socios,\ Instalaciones\ y\ Empleados\ para\ este\ test."{}});}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00053}00053\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00054}00054\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00055}00055\ }
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00056}00056\ \ \ \ \ \ \ \ \ \ \ \ \ var\ fechaTest\ =\ DateTime.Today.AddDays(30);}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00057}00057\ }
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00058}00058\ \ \ \ \ \ \ \ \ \ \ \ \ var\ reserva\ =\ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_reservas}{Reservas}}}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00059}00059\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00060}00060\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ IdSocio\ =\ socio.IdSocio,}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00061}00061\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ IdInstalacion\ =\ instalacion.IdInstalacion,}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00062}00062\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ IdEmpleado\ =\ empleado.IdEmpleado,}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00063}00063\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ Fecha\ =\ fechaTest,}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00064}00064\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ HoraInicio\ =\ \textcolor{keyword}{new}\ TimeSpan(10,\ 0,\ 0),}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00065}00065\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ HoraFin\ =\ \textcolor{keyword}{new}\ TimeSpan(11,\ 0,\ 0),}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00066}00066\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ Estado\ =\ \textcolor{stringliteral}{"{}Confirmada"{}}}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00067}00067\ \ \ \ \ \ \ \ \ \ \ \ \ \};}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00068}00068\ }
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00069}00069\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Act}}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00070}00070\ \ \ \ \ \ \ \ \ \ \ \ \ \_repoReservas.Insertar(reserva);}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00071}00071\ }
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00072}00072\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Assert}}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00073}00073\ \ \ \ \ \ \ \ \ \ \ \ \ var\ reservasGuardadas\ =\ \_repoReservas.ObtenerPorFecha(fechaTest);}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00074}00074\ \ \ \ \ \ \ \ \ \ \ \ \ var\ reservaCreada\ =\ reservasGuardadas.FirstOrDefault(r\ =>}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00075}00075\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ r.IdSocio\ ==\ socio.IdSocio\ \&\&}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00076}00076\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ r.IdInstalacion\ ==\ instalacion.IdInstalacion\ \&\&}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00077}00077\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ r.Estado\ ==\ \textcolor{stringliteral}{"{}Confirmada"{}});}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00078}00078\ }
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00079}00079\ \ \ \ \ \ \ \ \ \ \ \ \ Assert.IsNotNull(reservaCreada,}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00080}00080\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}La\ reserva\ debe\ haberse\ guardado\ en\ la\ base\ de\ datos"{}});}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00081}00081\ \ \ \ \ \ \ \ \ \ \ \ \ Assert.AreEqual(\textcolor{keyword}{new}\ TimeSpan(10,\ 0,\ 0),\ reservaCreada.HoraInicio,}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00082}00082\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}La\ hora\ de\ inicio\ debe\ coincidir"{}});}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00083}00083\ \ \ \ \ \ \ \ \ \ \ \ \ Assert.AreEqual(\textcolor{keyword}{new}\ TimeSpan(11,\ 0,\ 0),\ reservaCreada.HoraFin,}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00084}00084\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}La\ hora\ de\ fin\ debe\ coincidir"{}});}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00085}00085\ }
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00086}00086\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Cleanup\ —\ cancelamos\ la\ reserva\ de\ prueba}}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00087}00087\ \ \ \ \ \ \ \ \ \ \ \ \ \_repoReservas.Cancelar(reservaCreada.IdReserva);}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00088}00088\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00089}00089\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_integracion_reservas_tests_8cs_source_l00090}00090\ \}}
+
+\end{DoxyCode}

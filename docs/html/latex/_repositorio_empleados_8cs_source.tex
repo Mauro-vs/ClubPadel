@@ -1,0 +1,76 @@
+\doxysection{Repositorio\+Empleados.\+cs}
+\hypertarget{_repositorio_empleados_8cs_source}{}\label{_repositorio_empleados_8cs_source}\index{ClubPadel.Model/Repositorios/RepositorioEmpleados.cs@{ClubPadel.Model/Repositorios/RepositorioEmpleados.cs}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00001}00001\ \textcolor{keyword}{using\ }System;}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00002}00002\ \textcolor{keyword}{using\ }System.Collections.Generic;}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00003}00003\ \textcolor{keyword}{using\ }System.Linq;}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00004}00004\ }
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00005}00005\ \textcolor{keyword}{namespace\ }\doxymbox{\hyperlink{namespace_club_padel_1_1_model_1_1_repositorios}{ClubPadel.Model.Repositorios}}}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00006}00006\ \{}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00010}\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_empleados}{00010}}\ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_empleados}{RepositorioEmpleados}}}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00011}00011\ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00015}\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_empleados_a8eef6813ad092b7bf661e4b8d04f8a7e}{00015}}\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ List<Empleados>\ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_empleados_a8eef6813ad092b7bf661e4b8d04f8a7e}{ObtenerTodos}}()}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00016}00016\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00017}00017\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{using}\ (var\ db\ =\ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_club_padel_entities}{ClubPadelEntities}}())}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00018}00018\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00019}00019\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ db.Empleados.Where(e\ =>\ e.Activo\ ==\ \textcolor{keyword}{true}).ToList();}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00020}00020\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00021}00021\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00022}00022\ }
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00026}\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_empleados_aee059191c9fcad2cb514cdaba5841142}{00026}}\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ List<Empleados>\ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_empleados_aee059191c9fcad2cb514cdaba5841142}{ObtenerTodosConInactivos}}()}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00027}00027\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00028}00028\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{using}\ (var\ db\ =\ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_club_padel_entities}{ClubPadelEntities}}())}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00029}00029\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00030}00030\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ db.Empleados.ToList();}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00031}00031\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00032}00032\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00033}00033\ }
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00037}\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_empleados_a37e9415c8f1ea37f46cf385731232eff}{00037}}\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_empleados}{Empleados}}\ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_empleados_a37e9415c8f1ea37f46cf385731232eff}{ObtenerPorId}}(\textcolor{keywordtype}{int}\ \textcolor{keywordtype}{id})}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00038}00038\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00039}00039\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{using}\ (var\ db\ =\ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_club_padel_entities}{ClubPadelEntities}}())}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00040}00040\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00041}00041\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ db.Empleados.Find(\textcolor{keywordtype}{id});}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00042}00042\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00043}00043\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00044}00044\ }
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00048}\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_empleados_af23f2524a1af184aed67a21e8f021f3e}{00048}}\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_empleados_af23f2524a1af184aed67a21e8f021f3e}{Insertar}}(\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_empleados}{Empleados}}\ empleado)}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00049}00049\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00050}00050\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{using}\ (var\ db\ =\ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_club_padel_entities}{ClubPadelEntities}}())}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00051}00051\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00052}00052\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ empleado.Activo\ =\ \textcolor{keyword}{true};}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00053}00053\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ db.Empleados.Add(empleado);}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00054}00054\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ db.SaveChanges();}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00055}00055\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00056}00056\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00057}00057\ }
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00061}\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_empleados_a5382a511eadc48eeb5a4faa9e27f5770}{00061}}\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_empleados_a5382a511eadc48eeb5a4faa9e27f5770}{Actualizar}}(\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_empleados}{Empleados}}\ empleado)}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00062}00062\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00063}00063\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{using}\ (var\ db\ =\ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_club_padel_entities}{ClubPadelEntities}}())}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00064}00064\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00065}00065\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ var\ existente\ =\ db.Empleados.Find(empleado.IdEmpleado);}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00066}00066\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (existente\ ==\ \textcolor{keyword}{null})\ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00067}00067\ }
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00068}00068\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ existente.Nombre\ =\ empleado.Nombre;}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00069}00069\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ existente.Usuario\ =\ empleado.Usuario;}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00070}00070\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ existente.Rol\ =\ empleado.Rol;}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00071}00071\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ existente.Activo\ =\ empleado.Activo;}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00072}00072\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ db.SaveChanges();}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00073}00073\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00074}00074\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00075}00075\ }
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00079}\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_empleados_acf5111cb28d88defcddde100f7698c80}{00079}}\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_repositorios_1_1_repositorio_empleados_acf5111cb28d88defcddde100f7698c80}{Desactivar}}(\textcolor{keywordtype}{int}\ \textcolor{keywordtype}{id})}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00080}00080\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00081}00081\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{using}\ (var\ db\ =\ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_club_padel_entities}{ClubPadelEntities}}())}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00082}00082\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00083}00083\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ var\ empleado\ =\ db.Empleados.Find(\textcolor{keywordtype}{id});}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00084}00084\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (empleado\ ==\ \textcolor{keyword}{null})\ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00085}00085\ }
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00086}00086\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ empleado.Activo\ =\ \textcolor{keyword}{false};}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00087}00087\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ db.SaveChanges();}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00088}00088\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00089}00089\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00090}00090\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_repositorio_empleados_8cs_source_l00091}00091\ \}}
+
+\end{DoxyCode}

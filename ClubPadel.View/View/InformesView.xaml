@@ -1,0 +1,122 @@
+﻿<UserControl x:Class="ClubPadel.View.View.InformesView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:local="clr-namespace:ClubPadel.View.View"
+             mc:Ignorable="d"
+             d:DesignHeight="450" d:DesignWidth="800">
+
+    <UserControl.Resources>
+        <Style x:Key="EstiloTarjetaInforme" TargetType="Border">
+            <Setter Property="Background"      Value="White"/>
+            <Setter Property="CornerRadius"    Value="8"/>
+            <Setter Property="Padding"         Value="24"/>
+            <Setter Property="Margin"          Value="0,0,16,16"/>
+            <Setter Property="BorderBrush"     Value="#E0E0E0"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="Effect">
+                <Setter.Value>
+                    <DropShadowEffect Color="#CCCCCC" BlurRadius="6"
+                                      ShadowDepth="1" Opacity="0.3"/>
+                </Setter.Value>
+            </Setter>
+        </Style>
+        <Style x:Key="EstiloBotonInforme" TargetType="Button">
+            <Setter Property="Height"          Value="38"/>
+            <Setter Property="Padding"         Value="16,0"/>
+            <Setter Property="FontSize"        Value="13"/>
+            <Setter Property="FontWeight"      Value="SemiBold"/>
+            <Setter Property="Cursor"          Value="Hand"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Background"      Value="#1B5E20"/>
+            <Setter Property="Foreground"      Value="White"/>
+            <Setter Property="Margin"          Value="0,12,0,0"/>
+        </Style>
+    </UserControl.Resources>
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel Margin="10">
+
+            <TextBlock Text="Selecciona el informe que deseas generar"
+                       FontSize="15" Foreground="#555555"
+                       Margin="0,0,0,24"/>
+
+            <UniformGrid Rows="2" Columns="2">
+
+                <!-- Informe 1 — Socios activos -->
+                <Border Style="{StaticResource EstiloTarjetaInforme}">
+                    <StackPanel>
+                        <TextBlock Text="👥 Listado de socios activos"
+                                   FontSize="16" FontWeight="Bold"
+                                   Foreground="#1B5E20"/>
+                        <TextBlock Text="Listado completo de todos los socios dados de alta en el club ordenados por apellido."
+                                   FontSize="12" Foreground="#777777"
+                                   Margin="0,8,0,0" TextWrapping="Wrap"/>
+                        <TextBlock Text="Tipo: Informe simple de listado"
+                                   FontSize="11" Foreground="#AAAAAA"
+                                   Margin="0,6,0,0" FontStyle="Italic"/>
+                        <Button Content="📄 Generar informe"
+                                Command="{Binding InformeSociosCommand}"
+                                Style="{StaticResource EstiloBotonInforme}"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- Informe 2 — Reservas por instalación -->
+                <Border Style="{StaticResource EstiloTarjetaInforme}">
+                    <StackPanel>
+                        <TextBlock Text="🏟 Reservas por instalación"
+                                   FontSize="16" FontWeight="Bold"
+                                   Foreground="#1B5E20"/>
+                        <TextBlock Text="Todas las reservas agrupadas por instalación, mostrando el socio, fecha y horario de cada una."
+                                   FontSize="12" Foreground="#777777"
+                                   Margin="0,8,0,0" TextWrapping="Wrap"/>
+                        <TextBlock Text="Tipo: Informe agrupado"
+                                   FontSize="11" Foreground="#AAAAAA"
+                                   Margin="0,6,0,0" FontStyle="Italic"/>
+                        <Button Content="📄 Generar informe"
+                                Command="{Binding InformeReservasCommand}"
+                                Style="{StaticResource EstiloBotonInforme}"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- Informe 3 — Ingresos mensuales -->
+                <Border Style="{StaticResource EstiloTarjetaInforme}">
+                    <StackPanel>
+                        <TextBlock Text="💶 Ingresos mensuales"
+                                   FontSize="16" FontWeight="Bold"
+                                   Foreground="#1B5E20"/>
+                        <TextBlock Text="Resumen de ingresos agrupados por mes y año con el total de cuotas cobradas y el importe recaudado."
+                                   FontSize="12" Foreground="#777777"
+                                   Margin="0,8,0,0" TextWrapping="Wrap"/>
+                        <TextBlock Text="Tipo: Informe con totales y estadísticas"
+                                   FontSize="11" Foreground="#AAAAAA"
+                                   Margin="0,6,0,0" FontStyle="Italic"/>
+                        <Button Content="📄 Generar informe"
+                                Command="{Binding InformeIngresosCommand}"
+                                Style="{StaticResource EstiloBotonInforme}"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- Informe 4 — Listado de reservas -->
+                <Border Style="{StaticResource EstiloTarjetaInforme}">
+                    <StackPanel>
+                        <TextBlock Text="📅 Listado de reservas"
+                                   FontSize="16" FontWeight="Bold"
+                                   Foreground="#1B5E20"/>
+                        <TextBlock Text="Listado completo de todas las reservas del club ordenadas por fecha."
+                                   FontSize="12" Foreground="#777777"
+                                   Margin="0,8,0,0" TextWrapping="Wrap"/>
+                        <TextBlock Text="Tipo: Informe de listado por fecha"
+                                   FontSize="11" Foreground="#AAAAAA"
+                                   Margin="0,6,0,0" FontStyle="Italic"/>
+                        <Button Content="📄 Generar informe"
+                                Command="{Binding InformeFechasCommand}"
+                                Style="{StaticResource EstiloBotonInforme}"/>
+                    </StackPanel>
+                </Border>
+
+            </UniformGrid>
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>

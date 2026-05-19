@@ -1,0 +1,67 @@
+\doxysection{Informes\+View\+Model.\+cs}
+\hypertarget{_informes_view_model_8cs_source}{}\label{_informes_view_model_8cs_source}\index{ClubPadel.ViewModel/InformesViewModel.cs@{ClubPadel.ViewModel/InformesViewModel.cs}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00001}00001\ \textcolor{keyword}{using\ }\doxymbox{\hyperlink{namespace_club_padel_1_1_view_model_1_1_command}{ClubPadel.ViewModel.Command}};}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00002}00002\ \textcolor{keyword}{using\ }System;}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00003}00003\ }
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00004}00004\ \textcolor{keyword}{namespace\ }\doxymbox{\hyperlink{namespace_club_padel_1_1_view_model}{ClubPadel.ViewModel}}}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00005}00005\ \{}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00010}\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_informes_view_model}{00010}}\ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keyword}{class\ }InformesViewModel\ :\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_base_view_model}{BaseViewModel}}}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00011}00011\ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00012}00012\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ ──\ Fechas\ para\ el\ informe\ filtrado\ por\ fechas\ ─────────────────────}}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00013}00013\ \ \ \ \ \ \ \ \ \textcolor{keyword}{private}\ DateTime\ \_fechaDesde\ =\ DateTime.Today.AddMonths(-\/1);}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00014}00014\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ DateTime\ FechaDesde}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00015}00015\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00016}00016\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{get}\ =>\ \_fechaDesde;}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00017}00017\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{set}\ \{\ \_fechaDesde\ =\ value;\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_base_view_model_a82b69c58c0c5105402c5ba984f763175}{OnPropertyChanged}}(nameof(FechaDesde));\ \}}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00018}00018\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00019}00019\ }
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00020}00020\ \ \ \ \ \ \ \ \ \textcolor{keyword}{private}\ DateTime\ \_fechaHasta\ =\ DateTime.Today;}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00021}00021\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ DateTime\ FechaHasta}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00022}00022\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00023}00023\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{get}\ =>\ \_fechaHasta;}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00024}00024\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{set}\ \{\ \_fechaHasta\ =\ value;\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_base_view_model_a82b69c58c0c5105402c5ba984f763175}{OnPropertyChanged}}(nameof(FechaHasta));\ \}}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00025}00025\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00026}00026\ }
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00027}00027\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ ──\ Comandos\ ──────────────────────────────────────────────────────}}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00028}00028\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{RelayCommand}}\ InformeSociosCommand\ \{\ \textcolor{keyword}{get};\ \}}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00029}00029\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{RelayCommand}}\ InformeReservasCommand\ \{\ \textcolor{keyword}{get};\ \}}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00030}00030\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{RelayCommand}}\ InformeIngresosCommand\ \{\ \textcolor{keyword}{get};\ \}}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00031}00031\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{RelayCommand}}\ InformeFechasCommand\ \{\ \textcolor{keyword}{get};\ \}}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00032}00032\ }
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00033}00033\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ InformesViewModel()}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00034}00034\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00035}00035\ \ \ \ \ \ \ \ \ \ \ \ \ InformeSociosCommand\ =\ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{RelayCommand}}(AbrirInformeSocios);}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00036}00036\ \ \ \ \ \ \ \ \ \ \ \ \ InformeReservasCommand\ =\ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{RelayCommand}}(AbrirInformeReservas);}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00037}00037\ \ \ \ \ \ \ \ \ \ \ \ \ InformeIngresosCommand\ =\ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{RelayCommand}}(AbrirInformeIngresos);}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00038}00038\ \ \ \ \ \ \ \ \ \ \ \ \ InformeFechasCommand\ =\ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{RelayCommand}}(AbrirInformeFechas,}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00039}00039\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ()\ =>\ FechaDesde\ <=\ FechaHasta);}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00040}00040\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00041}00041\ }
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00042}00042\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ ──\ Eventos\ para\ que\ la\ View\ abra\ el\ visor\ ─────────────────────────}}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00043}00043\ \ \ \ \ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keyword}{event}\ Action<TipoInforme,\ DateTime?,\ DateTime?>\ AbrirVisor;}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00044}00044\ }
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00048}00048\ \ \ \ \ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{void}\ AbrirInformeSocios()\ =>}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00049}00049\ \ \ \ \ \ \ \ \ \ \ \ \ AbrirVisor?.Invoke(\doxymbox{\hyperlink{namespace_club_padel_1_1_view_model_a9617100b7e05ab57881f4f47096ef841}{TipoInforme}}.Socios,\ \textcolor{keyword}{null},\ \textcolor{keyword}{null});}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00050}00050\ }
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00054}00054\ \ \ \ \ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{void}\ AbrirInformeReservas()\ =>}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00055}00055\ \ \ \ \ \ \ \ \ \ \ \ \ AbrirVisor?.Invoke(\doxymbox{\hyperlink{namespace_club_padel_1_1_view_model_a9617100b7e05ab57881f4f47096ef841}{TipoInforme}}.ReservasPorInstalacion,\ \textcolor{keyword}{null},\ \textcolor{keyword}{null});}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00056}00056\ }
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00060}00060\ \ \ \ \ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{void}\ AbrirInformeIngresos()\ =>}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00061}00061\ \ \ \ \ \ \ \ \ \ \ \ \ AbrirVisor?.Invoke(\doxymbox{\hyperlink{namespace_club_padel_1_1_view_model_a9617100b7e05ab57881f4f47096ef841}{TipoInforme}}.IngresosMensuales,\ \textcolor{keyword}{null},\ \textcolor{keyword}{null});}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00062}00062\ }
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00066}00066\ \ \ \ \ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{void}\ AbrirInformeFechas()\ =>}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00067}00067\ \ \ \ \ \ \ \ \ \ \ \ \ AbrirVisor?.Invoke(\doxymbox{\hyperlink{namespace_club_padel_1_1_view_model_a9617100b7e05ab57881f4f47096ef841}{TipoInforme}}.ReservasPorFecha,\ FechaDesde,\ FechaHasta);}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00068}00068\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00069}00069\ }
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00071}\doxymbox{\hyperlink{namespace_club_padel_1_1_view_model_a9617100b7e05ab57881f4f47096ef841}{00071}}\ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keyword}{enum}\ \doxymbox{\hyperlink{namespace_club_padel_1_1_view_model_a9617100b7e05ab57881f4f47096ef841}{TipoInforme}}}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00072}00072\ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00073}00073\ \ \ \ \ \ \ \ \ Socios,}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00074}00074\ \ \ \ \ \ \ \ \ ReservasPorInstalacion,}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00075}00075\ \ \ \ \ \ \ \ \ IngresosMensuales,}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00076}00076\ \ \ \ \ \ \ \ \ ReservasPorFecha}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00077}00077\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_informes_view_model_8cs_source_l00078}00078\ \}}
+
+\end{DoxyCode}

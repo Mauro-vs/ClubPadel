@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DsReservasFecha" targetNamespace="http://tempuri.org/DsReservasFecha.xsd" xmlns:mstns="http://tempuri.org/DsReservasFecha.xsd" xmlns="http://tempuri.org/DsReservasFecha.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DsReservasFecha" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_UserDSName="DsReservasFecha" msprop:Generator_DataSetName="DsReservasFecha">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="DsReservasFecha" msprop:Generator_RowEvHandlerName="DsReservasFechaRowChangeEventHandler" msprop:Generator_RowDeletedName="DsReservasFechaRowDeleted" msprop:Generator_RowDeletingName="DsReservasFechaRowDeleting" msprop:Generator_RowEvArgName="DsReservasFechaRowChangeEvent" msprop:Generator_TablePropName="_DsReservasFecha" msprop:Generator_RowChangedName="DsReservasFechaRowChanged" msprop:Generator_RowChangingName="DsReservasFechaRowChanging" msprop:Generator_TableClassName="DsReservasFechaDataTable" msprop:Generator_RowClassName="DsReservasFechaRow" msprop:Generator_TableVarName="tableDsReservasFecha" msprop:Generator_UserTableName="DsReservasFecha">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="IdReserva" msprop:Generator_ColumnPropNameInRow="IdReserva" msprop:Generator_ColumnPropNameInTable="IdReservaColumn" msprop:Generator_ColumnVarNameInTable="columnIdReserva" msprop:Generator_UserColumnName="IdReserva" type="xs:int" minOccurs="0" />
+              <xs:element name="Instalacion" msprop:Generator_ColumnPropNameInRow="Instalacion" msprop:Generator_ColumnPropNameInTable="InstalacionColumn" msprop:Generator_ColumnVarNameInTable="columnInstalacion" msprop:Generator_UserColumnName="Instalacion" type="xs:string" minOccurs="0" />
+              <xs:element name="Socios" msprop:Generator_ColumnPropNameInRow="Socios" msprop:Generator_ColumnPropNameInTable="SociosColumn" msprop:Generator_ColumnVarNameInTable="columnSocios" msprop:Generator_UserColumnName="Socios" type="xs:string" minOccurs="0" />
+              <xs:element name="Fecha" msprop:Generator_ColumnPropNameInRow="Fecha" msprop:Generator_ColumnPropNameInTable="FechaColumn" msprop:Generator_ColumnVarNameInTable="columnFecha" msprop:Generator_UserColumnName="Fecha" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="HoraInicio" msprop:Generator_ColumnPropNameInRow="HoraInicio" msprop:Generator_ColumnPropNameInTable="HoraInicioColumn" msprop:Generator_ColumnVarNameInTable="columnHoraInicio" msprop:Generator_UserColumnName="HoraInicio" type="xs:string" minOccurs="0" />
+              <xs:element name="HoraFin" msprop:Generator_ColumnPropNameInRow="HoraFin" msprop:Generator_ColumnPropNameInTable="HoraFinColumn" msprop:Generator_ColumnVarNameInTable="columnHoraFin" msprop:Generator_UserColumnName="HoraFin" type="xs:string" minOccurs="0" />
+              <xs:element name="Estado" msprop:Generator_ColumnPropNameInRow="Estado" msprop:Generator_ColumnPropNameInTable="EstadoColumn" msprop:Generator_ColumnVarNameInTable="columnEstado" msprop:Generator_UserColumnName="Estado" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

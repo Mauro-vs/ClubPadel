@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="f406e81fcdf84068b2e01f8202800e00" Name="Diagram1">
+        <EntityTypeShape EntityType="ClubPadelModel.Cuotas" Width="1.5" PointX="6" PointY="8.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="ClubPadelModel.Empleados" Width="1.5" PointX="0.75" PointY="4.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="ClubPadelModel.Instalaciones" Width="1.5" PointX="3.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="ClubPadelModel.PagosReservas" Width="1.5" PointX="3" PointY="4.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="ClubPadelModel.Reservas" Width="1.5" PointX="6" PointY="4" IsExpanded="true" />
+        <EntityTypeShape EntityType="ClubPadelModel.Socios" Width="1.5" PointX="3.75" PointY="8.625" IsExpanded="true" />
+        <AssociationConnector Association="ClubPadelModel.FK__Cuotas__IdSocio__2D27B809" ManuallyRouted="false" />
+        <AssociationConnector Association="ClubPadelModel.FK__PagosRese__IdEmp__35BCFE0A" ManuallyRouted="false" />
+        <AssociationConnector Association="ClubPadelModel.FK__Reservas__IdEmpl__31EC6D26" ManuallyRouted="false" />
+        <AssociationConnector Association="ClubPadelModel.FK__Reservas__IdInst__30F848ED" ManuallyRouted="false" />
+        <AssociationConnector Association="ClubPadelModel.FK__PagosRese__IdRes__34C8D9D1" ManuallyRouted="false" />
+        <AssociationConnector Association="ClubPadelModel.FK__Reservas__IdSoci__300424B4" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

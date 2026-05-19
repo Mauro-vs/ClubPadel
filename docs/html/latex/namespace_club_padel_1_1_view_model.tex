@@ -1,0 +1,55 @@
+\doxysection{Club\+Padel.\+View\+Model Namespace Reference}
+\hypertarget{namespace_club_padel_1_1_view_model}{}\label{namespace_club_padel_1_1_view_model}\index{ClubPadel.ViewModel@{ClubPadel.ViewModel}}
+\doxysubsubsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+class \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_base_view_model}{Base\+View\+Model}}
+\begin{DoxyCompactList}\small\item\em Clase base para todos los View\+Models del proyecto. Implementa INotify\+Property\+Changed para notificar cambios a la vista automáticamente. \end{DoxyCompactList}\item 
+class \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_cuotas_view_model}{Cuotas\+View\+Model}}
+\begin{DoxyCompactList}\small\item\em \doxylink{namespace_club_padel_1_1_view_model}{View\+Model} para la gestión de \doxylink{class_club_padel_1_1_model_1_1_cuotas}{Cuotas} mensuales. Permite ver, crear, marcar como pagadas y generar cuotas automáticamente basándose en las reservas realizadas y el precio/\+hora de cada instalación. \end{DoxyCompactList}\item 
+class \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_dashboard_view_model}{Dashboard\+View\+Model}}
+\begin{DoxyCompactList}\small\item\em \doxylink{namespace_club_padel_1_1_view_model}{View\+Model} para el Dashboard principal. Carga contadores resumen y gestiona los accesos rápidos de navegación. \end{DoxyCompactList}\item 
+class \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_empleados_view_model}{Empleados\+View\+Model}}
+\begin{DoxyCompactList}\small\item\em \doxylink{namespace_club_padel_1_1_view_model}{View\+Model} para la gestión completa de \doxylink{class_club_padel_1_1_model_1_1_empleados}{Empleados}. Incluye CRUD y búsqueda en tiempo real. \end{DoxyCompactList}\item 
+class \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_informes_view_model}{Informes\+View\+Model}}
+\begin{DoxyCompactList}\small\item\em \doxylink{namespace_club_padel_1_1_view_model}{View\+Model} para la pantalla de Informes. Gestiona las fechas de filtro y los comandos para lanzar cada informe. \end{DoxyCompactList}\item 
+class \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_instalaciones_view_model}{Instalaciones\+View\+Model}}
+\begin{DoxyCompactList}\small\item\em \doxylink{namespace_club_padel_1_1_view_model}{View\+Model} para la gestión completa de \doxylink{class_club_padel_1_1_model_1_1_instalaciones}{Instalaciones}. Incluye CRUD, filtro de inactivas y búsqueda en tiempo real. \end{DoxyCompactList}\item 
+class \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_main_view_model}{Main\+View\+Model}}
+\begin{DoxyCompactList}\small\item\em \doxylink{namespace_club_padel_1_1_view_model}{View\+Model} principal de la aplicación. Gestiona la navegación entre las diferentes vistas del menú lateral. \end{DoxyCompactList}\item 
+class \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_mes_item}{Mes\+Item}}
+\begin{DoxyCompactList}\small\item\em Clase auxiliar para mostrar nombres de meses en los Combo\+Boxes. \end{DoxyCompactList}\item 
+class {\bfseries Navigation\+Service}
+\begin{DoxyCompactList}\small\item\em Servicio estático de navegación. Permite a cualquier \doxylink{namespace_club_padel_1_1_view_model}{View\+Model} solicitar un cambio de vista sin conocer directamente al \doxylink{class_club_padel_1_1_view_model_1_1_main_view_model}{Main\+View\+Model}. \end{DoxyCompactList}\item 
+class \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_reservas_view_model}{Reservas\+View\+Model}}
+\begin{DoxyCompactList}\small\item\em \doxylink{namespace_club_padel_1_1_view_model}{View\+Model} para la gestión completa de \doxylink{class_club_padel_1_1_model_1_1_reservas}{Reservas}. Incluye CRUD, búsqueda, validación de cuotas al día y validación de solapamiento de horarios. \end{DoxyCompactList}\item 
+class \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_socios_view_model}{Socios\+View\+Model}}
+\begin{DoxyCompactList}\small\item\em \doxylink{namespace_club_padel_1_1_view_model}{View\+Model} para la gestión completa de \doxylink{class_club_padel_1_1_model_1_1_socios}{Socios}. Maneja el Data\+Grid, el formulario y las operaciones CRUD. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Enumerations}
+\begin{DoxyCompactItemize}
+\item 
+enum \doxymbox{\hyperlink{namespace_club_padel_1_1_view_model_a9617100b7e05ab57881f4f47096ef841}{Tipo\+Informe}} \{ {\bfseries Socios}
+, {\bfseries Reservas\+Por\+Instalacion}
+, {\bfseries Ingresos\+Mensuales}
+, {\bfseries Reservas\+Por\+Fecha}
+ \}
+\begin{DoxyCompactList}\small\item\em Enumera los tipos de informe disponibles. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\label{namespace_club_padel_1_1_view_model_doc-enum-members}
+\Hypertarget{namespace_club_padel_1_1_view_model_doc-enum-members}
+\doxysubsection{Enumeration Type Documentation}
+\Hypertarget{namespace_club_padel_1_1_view_model_a9617100b7e05ab57881f4f47096ef841}\index{ClubPadel.ViewModel@{ClubPadel.ViewModel}!TipoInforme@{TipoInforme}}
+\index{TipoInforme@{TipoInforme}!ClubPadel.ViewModel@{ClubPadel.ViewModel}}
+\doxysubsubsection{\texorpdfstring{TipoInforme}{TipoInforme}}
+{\footnotesize\ttfamily \label{namespace_club_padel_1_1_view_model_a9617100b7e05ab57881f4f47096ef841} 
+enum \doxymbox{\hyperlink{namespace_club_padel_1_1_view_model_a9617100b7e05ab57881f4f47096ef841}{Club\+Padel.\+View\+Model.\+Tipo\+Informe}}}
+
+
+
+Enumera los tipos de informe disponibles. 
+
+
+
+Definition at line \doxymbox{\hyperlink{_informes_view_model_8cs_source_l00071}{71}} of file \doxymbox{\hyperlink{_informes_view_model_8cs_source}{Informes\+View\+Model.\+cs}}.
+

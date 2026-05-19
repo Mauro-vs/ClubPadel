@@ -1,0 +1,209 @@
+\doxysection{Club\+Padel.\+View\+Model.\+Empleados\+View\+Model Class Reference}
+\hypertarget{class_club_padel_1_1_view_model_1_1_empleados_view_model}{}\label{class_club_padel_1_1_view_model_1_1_empleados_view_model}\index{ClubPadel.ViewModel.EmpleadosViewModel@{ClubPadel.ViewModel.EmpleadosViewModel}}
+
+
+\doxylink{namespace_club_padel_1_1_view_model}{View\+Model} para la gestión completa de \doxylink{class_club_padel_1_1_model_1_1_empleados}{Empleados}. Incluye CRUD y búsqueda en tiempo real.  
+
+
+Inheritance diagram for Club\+Padel.\+View\+Model.\+Empleados\+View\+Model:\+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=3.000000cm]{class_club_padel_1_1_view_model_1_1_empleados_view_model}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Properties}
+\begin{DoxyCompactItemize}
+\item 
+Observable\+Collection$<$ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_empleados}{Empleados}} $>$ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_empleados_view_model_a9b8718af1edc4dd8966df63fa00a12b5}{Lista\+Empleados}}\hspace{0.3cm}{\ttfamily  \+[get, set]\+}
+\item 
+\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_empleados}{Empleados}} \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_empleados_view_model_afc74c2912e5df9dc0042382a9d23cebf}{Empleado\+Seleccionado}}\hspace{0.3cm}{\ttfamily  \+[get, set]\+}
+\item 
+string \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_empleados_view_model_ae27ef557818c5be1209749cacf53f4f2}{Texto\+Busqueda}}\hspace{0.3cm}{\ttfamily  \+[get, set]\+}
+\item 
+Observable\+Collection$<$ string $>$ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_empleados_view_model_adb008b1c2b63bba0a0deb80bb26c7253}{Lista\+Roles}}\hspace{0.3cm}{\ttfamily  \+[get]\+}
+\item 
+string \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_empleados_view_model_a85cf095dcbed8e7ce4913d5b47366335}{Nombre}}\hspace{0.3cm}{\ttfamily  \+[get, set]\+}
+\item 
+string \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_empleados_view_model_a724b79fce2c54af71a8fbdebc512d0fb}{Usuario}}\hspace{0.3cm}{\ttfamily  \+[get, set]\+}
+\item 
+string \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_empleados_view_model_a2e3a4d0aacb7febdccf9b92ee8a34ad8}{Rol}}\hspace{0.3cm}{\ttfamily  \+[get, set]\+}
+\item 
+bool \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_empleados_view_model_afe306f7e67b10f72da83afabf644db8d}{Activo}}\hspace{0.3cm}{\ttfamily  \+[get, set]\+}
+\item 
+\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{Relay\+Command}} \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_empleados_view_model_ac4d29eccde480c40ce1e9ad18e5dcc9e}{Nuevo\+Command}}\hspace{0.3cm}{\ttfamily  \+[get]\+}
+\item 
+\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{Relay\+Command}} \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_empleados_view_model_a6f3016b01ef7a76a0d682535bce54d68}{Guardar\+Command}}\hspace{0.3cm}{\ttfamily  \+[get]\+}
+\item 
+\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{Relay\+Command}} \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_empleados_view_model_a0e69d43269e12581a430f8fa0640d106}{Cancelar\+Command}}\hspace{0.3cm}{\ttfamily  \+[get]\+}
+\item 
+\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{Relay\+Command}} \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_empleados_view_model_a6b464377b60d4a4f34b625b04dfd76ae}{Desactivar\+Command}}\hspace{0.3cm}{\ttfamily  \+[get]\+}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Additional Inherited Members}
+\doxysubsection*{Protected Member Functions inherited from \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_base_view_model}{Club\+Padel.\+View\+Model.\+Base\+View\+Model}}}
+\begin{DoxyCompactItemize}
+\item 
+void \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_base_view_model_a82b69c58c0c5105402c5ba984f763175}{On\+Property\+Changed}} (string property\+Name)
+\begin{DoxyCompactList}\small\item\em Notifica a la vista que una propiedad ha cambiado su valor. Se llama desde el setter de cada propiedad enlazada. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Events inherited from \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_base_view_model}{Club\+Padel.\+View\+Model.\+Base\+View\+Model}}}
+\begin{DoxyCompactItemize}
+\item 
+Property\+Changed\+Event\+Handler \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_base_view_model_ad195ee1a6332cac53d6fb9b0740e71c8}{Property\+Changed}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+\doxylink{namespace_club_padel_1_1_view_model}{View\+Model} para la gestión completa de \doxylink{class_club_padel_1_1_model_1_1_empleados}{Empleados}. Incluye CRUD y búsqueda en tiempo real. 
+
+Definition at line \doxymbox{\hyperlink{_empleados_view_model_8cs_source_l00015}{15}} of file \doxymbox{\hyperlink{_empleados_view_model_8cs_source}{Empleados\+View\+Model.\+cs}}.
+
+
+
+\label{class_club_padel_1_1_view_model_1_1_empleados_view_model_doc-constructors}
+\Hypertarget{class_club_padel_1_1_view_model_1_1_empleados_view_model_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_club_padel_1_1_view_model_1_1_empleados_view_model_ab2e2b1fef52bc54065a522bfd494bf6a}\index{ClubPadel.ViewModel.EmpleadosViewModel@{ClubPadel.ViewModel.EmpleadosViewModel}!EmpleadosViewModel@{EmpleadosViewModel}}
+\index{EmpleadosViewModel@{EmpleadosViewModel}!ClubPadel.ViewModel.EmpleadosViewModel@{ClubPadel.ViewModel.EmpleadosViewModel}}
+\doxysubsubsection{\texorpdfstring{EmpleadosViewModel()}{EmpleadosViewModel()}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_empleados_view_model_ab2e2b1fef52bc54065a522bfd494bf6a} 
+Club\+Padel.\+View\+Model.\+Empleados\+View\+Model.\+Empleados\+View\+Model (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_empleados_view_model_8cs_source_l00097}{97}} of file \doxymbox{\hyperlink{_empleados_view_model_8cs_source}{Empleados\+View\+Model.\+cs}}.
+
+
+
+\label{class_club_padel_1_1_view_model_1_1_empleados_view_model_doc-property-members}
+\Hypertarget{class_club_padel_1_1_view_model_1_1_empleados_view_model_doc-property-members}
+\doxysubsection{Property Documentation}
+\Hypertarget{class_club_padel_1_1_view_model_1_1_empleados_view_model_afe306f7e67b10f72da83afabf644db8d}\index{ClubPadel.ViewModel.EmpleadosViewModel@{ClubPadel.ViewModel.EmpleadosViewModel}!Activo@{Activo}}
+\index{Activo@{Activo}!ClubPadel.ViewModel.EmpleadosViewModel@{ClubPadel.ViewModel.EmpleadosViewModel}}
+\doxysubsubsection{\texorpdfstring{Activo}{Activo}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_empleados_view_model_afe306f7e67b10f72da83afabf644db8d} 
+bool Club\+Padel.\+View\+Model.\+Empleados\+View\+Model.\+Activo\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_empleados_view_model_8cs_source_l00083}{83}} of file \doxymbox{\hyperlink{_empleados_view_model_8cs_source}{Empleados\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_empleados_view_model_a0e69d43269e12581a430f8fa0640d106}\index{ClubPadel.ViewModel.EmpleadosViewModel@{ClubPadel.ViewModel.EmpleadosViewModel}!CancelarCommand@{CancelarCommand}}
+\index{CancelarCommand@{CancelarCommand}!ClubPadel.ViewModel.EmpleadosViewModel@{ClubPadel.ViewModel.EmpleadosViewModel}}
+\doxysubsubsection{\texorpdfstring{CancelarCommand}{CancelarCommand}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_empleados_view_model_a0e69d43269e12581a430f8fa0640d106} 
+\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{Relay\+Command}} Club\+Padel.\+View\+Model.\+Empleados\+View\+Model.\+Cancelar\+Command\hspace{0.3cm}{\ttfamily [get]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_empleados_view_model_8cs_source_l00094}{94}} of file \doxymbox{\hyperlink{_empleados_view_model_8cs_source}{Empleados\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_empleados_view_model_a6b464377b60d4a4f34b625b04dfd76ae}\index{ClubPadel.ViewModel.EmpleadosViewModel@{ClubPadel.ViewModel.EmpleadosViewModel}!DesactivarCommand@{DesactivarCommand}}
+\index{DesactivarCommand@{DesactivarCommand}!ClubPadel.ViewModel.EmpleadosViewModel@{ClubPadel.ViewModel.EmpleadosViewModel}}
+\doxysubsubsection{\texorpdfstring{DesactivarCommand}{DesactivarCommand}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_empleados_view_model_a6b464377b60d4a4f34b625b04dfd76ae} 
+\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{Relay\+Command}} Club\+Padel.\+View\+Model.\+Empleados\+View\+Model.\+Desactivar\+Command\hspace{0.3cm}{\ttfamily [get]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_empleados_view_model_8cs_source_l00095}{95}} of file \doxymbox{\hyperlink{_empleados_view_model_8cs_source}{Empleados\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_empleados_view_model_afc74c2912e5df9dc0042382a9d23cebf}\index{ClubPadel.ViewModel.EmpleadosViewModel@{ClubPadel.ViewModel.EmpleadosViewModel}!EmpleadoSeleccionado@{EmpleadoSeleccionado}}
+\index{EmpleadoSeleccionado@{EmpleadoSeleccionado}!ClubPadel.ViewModel.EmpleadosViewModel@{ClubPadel.ViewModel.EmpleadosViewModel}}
+\doxysubsubsection{\texorpdfstring{EmpleadoSeleccionado}{EmpleadoSeleccionado}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_empleados_view_model_afc74c2912e5df9dc0042382a9d23cebf} 
+\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_empleados}{Empleados}} Club\+Padel.\+View\+Model.\+Empleados\+View\+Model.\+Empleado\+Seleccionado\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_empleados_view_model_8cs_source_l00032}{32}} of file \doxymbox{\hyperlink{_empleados_view_model_8cs_source}{Empleados\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_empleados_view_model_a6f3016b01ef7a76a0d682535bce54d68}\index{ClubPadel.ViewModel.EmpleadosViewModel@{ClubPadel.ViewModel.EmpleadosViewModel}!GuardarCommand@{GuardarCommand}}
+\index{GuardarCommand@{GuardarCommand}!ClubPadel.ViewModel.EmpleadosViewModel@{ClubPadel.ViewModel.EmpleadosViewModel}}
+\doxysubsubsection{\texorpdfstring{GuardarCommand}{GuardarCommand}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_empleados_view_model_a6f3016b01ef7a76a0d682535bce54d68} 
+\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{Relay\+Command}} Club\+Padel.\+View\+Model.\+Empleados\+View\+Model.\+Guardar\+Command\hspace{0.3cm}{\ttfamily [get]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_empleados_view_model_8cs_source_l00093}{93}} of file \doxymbox{\hyperlink{_empleados_view_model_8cs_source}{Empleados\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_empleados_view_model_a9b8718af1edc4dd8966df63fa00a12b5}\index{ClubPadel.ViewModel.EmpleadosViewModel@{ClubPadel.ViewModel.EmpleadosViewModel}!ListaEmpleados@{ListaEmpleados}}
+\index{ListaEmpleados@{ListaEmpleados}!ClubPadel.ViewModel.EmpleadosViewModel@{ClubPadel.ViewModel.EmpleadosViewModel}}
+\doxysubsubsection{\texorpdfstring{ListaEmpleados}{ListaEmpleados}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_empleados_view_model_a9b8718af1edc4dd8966df63fa00a12b5} 
+Observable\+Collection$<$\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_empleados}{Empleados}}$>$ Club\+Padel.\+View\+Model.\+Empleados\+View\+Model.\+Lista\+Empleados\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_empleados_view_model_8cs_source_l00021}{21}} of file \doxymbox{\hyperlink{_empleados_view_model_8cs_source}{Empleados\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_empleados_view_model_adb008b1c2b63bba0a0deb80bb26c7253}\index{ClubPadel.ViewModel.EmpleadosViewModel@{ClubPadel.ViewModel.EmpleadosViewModel}!ListaRoles@{ListaRoles}}
+\index{ListaRoles@{ListaRoles}!ClubPadel.ViewModel.EmpleadosViewModel@{ClubPadel.ViewModel.EmpleadosViewModel}}
+\doxysubsubsection{\texorpdfstring{ListaRoles}{ListaRoles}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_empleados_view_model_adb008b1c2b63bba0a0deb80bb26c7253} 
+Observable\+Collection$<$string$>$ Club\+Padel.\+View\+Model.\+Empleados\+View\+Model.\+Lista\+Roles\hspace{0.3cm}{\ttfamily [get]}}
+
+{\bfseries Initial value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{=}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{new}\ ObservableCollection<string>\ \{\ \textcolor{stringliteral}{"{}Administrador"{}},\ \textcolor{stringliteral}{"{}Recepcionista"{}},\ \textcolor{stringliteral}{"{}Monitor"{}}\ \}}
+
+\end{DoxyCode}
+
+
+Definition at line \doxymbox{\hyperlink{_empleados_view_model_8cs_source_l00057}{57}} of file \doxymbox{\hyperlink{_empleados_view_model_8cs_source}{Empleados\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_empleados_view_model_a85cf095dcbed8e7ce4913d5b47366335}\index{ClubPadel.ViewModel.EmpleadosViewModel@{ClubPadel.ViewModel.EmpleadosViewModel}!Nombre@{Nombre}}
+\index{Nombre@{Nombre}!ClubPadel.ViewModel.EmpleadosViewModel@{ClubPadel.ViewModel.EmpleadosViewModel}}
+\doxysubsubsection{\texorpdfstring{Nombre}{Nombre}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_empleados_view_model_a85cf095dcbed8e7ce4913d5b47366335} 
+string Club\+Padel.\+View\+Model.\+Empleados\+View\+Model.\+Nombre\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_empleados_view_model_8cs_source_l00062}{62}} of file \doxymbox{\hyperlink{_empleados_view_model_8cs_source}{Empleados\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_empleados_view_model_ac4d29eccde480c40ce1e9ad18e5dcc9e}\index{ClubPadel.ViewModel.EmpleadosViewModel@{ClubPadel.ViewModel.EmpleadosViewModel}!NuevoCommand@{NuevoCommand}}
+\index{NuevoCommand@{NuevoCommand}!ClubPadel.ViewModel.EmpleadosViewModel@{ClubPadel.ViewModel.EmpleadosViewModel}}
+\doxysubsubsection{\texorpdfstring{NuevoCommand}{NuevoCommand}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_empleados_view_model_ac4d29eccde480c40ce1e9ad18e5dcc9e} 
+\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{Relay\+Command}} Club\+Padel.\+View\+Model.\+Empleados\+View\+Model.\+Nuevo\+Command\hspace{0.3cm}{\ttfamily [get]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_empleados_view_model_8cs_source_l00092}{92}} of file \doxymbox{\hyperlink{_empleados_view_model_8cs_source}{Empleados\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_empleados_view_model_a2e3a4d0aacb7febdccf9b92ee8a34ad8}\index{ClubPadel.ViewModel.EmpleadosViewModel@{ClubPadel.ViewModel.EmpleadosViewModel}!Rol@{Rol}}
+\index{Rol@{Rol}!ClubPadel.ViewModel.EmpleadosViewModel@{ClubPadel.ViewModel.EmpleadosViewModel}}
+\doxysubsubsection{\texorpdfstring{Rol}{Rol}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_empleados_view_model_a2e3a4d0aacb7febdccf9b92ee8a34ad8} 
+string Club\+Padel.\+View\+Model.\+Empleados\+View\+Model.\+Rol\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_empleados_view_model_8cs_source_l00076}{76}} of file \doxymbox{\hyperlink{_empleados_view_model_8cs_source}{Empleados\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_empleados_view_model_ae27ef557818c5be1209749cacf53f4f2}\index{ClubPadel.ViewModel.EmpleadosViewModel@{ClubPadel.ViewModel.EmpleadosViewModel}!TextoBusqueda@{TextoBusqueda}}
+\index{TextoBusqueda@{TextoBusqueda}!ClubPadel.ViewModel.EmpleadosViewModel@{ClubPadel.ViewModel.EmpleadosViewModel}}
+\doxysubsubsection{\texorpdfstring{TextoBusqueda}{TextoBusqueda}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_empleados_view_model_ae27ef557818c5be1209749cacf53f4f2} 
+string Club\+Padel.\+View\+Model.\+Empleados\+View\+Model.\+Texto\+Busqueda\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_empleados_view_model_8cs_source_l00045}{45}} of file \doxymbox{\hyperlink{_empleados_view_model_8cs_source}{Empleados\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_empleados_view_model_a724b79fce2c54af71a8fbdebc512d0fb}\index{ClubPadel.ViewModel.EmpleadosViewModel@{ClubPadel.ViewModel.EmpleadosViewModel}!Usuario@{Usuario}}
+\index{Usuario@{Usuario}!ClubPadel.ViewModel.EmpleadosViewModel@{ClubPadel.ViewModel.EmpleadosViewModel}}
+\doxysubsubsection{\texorpdfstring{Usuario}{Usuario}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_empleados_view_model_a724b79fce2c54af71a8fbdebc512d0fb} 
+string Club\+Padel.\+View\+Model.\+Empleados\+View\+Model.\+Usuario\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_empleados_view_model_8cs_source_l00069}{69}} of file \doxymbox{\hyperlink{_empleados_view_model_8cs_source}{Empleados\+View\+Model.\+cs}}.
+
+
+
+The documentation for this class was generated from the following file:\+\begin{DoxyCompactItemize}
+\item 
+Club\+Padel.\+View\+Model/\+Empleados\+View\+Model.\+cs\end{DoxyCompactItemize}

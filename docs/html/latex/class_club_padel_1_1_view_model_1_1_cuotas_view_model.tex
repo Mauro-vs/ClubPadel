@@ -1,0 +1,283 @@
+\doxysection{Club\+Padel.\+View\+Model.\+Cuotas\+View\+Model Class Reference}
+\hypertarget{class_club_padel_1_1_view_model_1_1_cuotas_view_model}{}\label{class_club_padel_1_1_view_model_1_1_cuotas_view_model}\index{ClubPadel.ViewModel.CuotasViewModel@{ClubPadel.ViewModel.CuotasViewModel}}
+
+
+\doxylink{namespace_club_padel_1_1_view_model}{View\+Model} para la gestión de \doxylink{class_club_padel_1_1_model_1_1_cuotas}{Cuotas} mensuales. Permite ver, crear, marcar como pagadas y generar cuotas automáticamente basándose en las reservas realizadas y el precio/\+hora de cada instalación.  
+
+
+Inheritance diagram for Club\+Padel.\+View\+Model.\+Cuotas\+View\+Model:\+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=3.000000cm]{class_club_padel_1_1_view_model_1_1_cuotas_view_model}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Properties}
+\begin{DoxyCompactItemize}
+\item 
+Observable\+Collection$<$ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_cuotas}{Cuotas}} $>$ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_cuotas_view_model_ae79d5d78a890a6f4dffe004b4689fe3f}{Lista\+Cuotas}}\hspace{0.3cm}{\ttfamily  \+[get, set]\+}
+\item 
+Observable\+Collection$<$ \doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_socios}{Socios}} $>$ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_cuotas_view_model_a63dac93159ae4f7d80af7f7ac6f785d9}{Lista\+Socios}}\hspace{0.3cm}{\ttfamily  \+[get, set]\+}
+\item 
+Observable\+Collection$<$ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_mes_item}{Mes\+Item}} $>$ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_cuotas_view_model_a04b488c7aa1997548d057a65583ccbf4}{Lista\+Meses}}\hspace{0.3cm}{\ttfamily  \+[get]\+}
+\item 
+\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_cuotas}{Cuotas}} \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_cuotas_view_model_a9c0f8bfa5134680458e597503e73e874}{Cuota\+Seleccionada}}\hspace{0.3cm}{\ttfamily  \+[get, set]\+}
+\item 
+bool \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_cuotas_view_model_a7be3bf224af414c5d6663881c2ad955c}{Solo\+Mostrar\+Pendientes}}\hspace{0.3cm}{\ttfamily  \+[get, set]\+}
+\item 
+\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_socios}{Socios}} \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_cuotas_view_model_a6110cdb35ba552e0025eea9856a0e09f}{Socio\+Seleccionado}}\hspace{0.3cm}{\ttfamily  \+[get, set]\+}
+\item 
+int \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_cuotas_view_model_ac78f14b04a0d5ffc7b8b545849f5e894}{Mes}}\hspace{0.3cm}{\ttfamily  \+[get, set]\+}
+\item 
+int \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_cuotas_view_model_aad4f80eb85c8a3d4a96122ce32b3f72c}{Anyo}}\hspace{0.3cm}{\ttfamily  \+[get, set]\+}
+\item 
+decimal \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_cuotas_view_model_a7d7d2a2f69405a8c8a92c8036f3e5d3f}{Importe}}\hspace{0.3cm}{\ttfamily  \+[get, set]\+}
+\item 
+int \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_cuotas_view_model_a4e01090ecfd0b64b52887e117ecfc4c4}{Mes\+Generar}}\hspace{0.3cm}{\ttfamily  \+[get, set]\+}
+\item 
+int \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_cuotas_view_model_a90f4e09999c659512af09a60452c7044}{Anyo\+Generar}}\hspace{0.3cm}{\ttfamily  \+[get, set]\+}
+\item 
+\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{Relay\+Command}} \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_cuotas_view_model_a328d1df9d3a1809ca94d5bdeab0f545d}{Nuevo\+Command}}\hspace{0.3cm}{\ttfamily  \+[get]\+}
+\item 
+\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{Relay\+Command}} \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_cuotas_view_model_a62ed90f73e75b013234733512f2814eb}{Guardar\+Command}}\hspace{0.3cm}{\ttfamily  \+[get]\+}
+\item 
+\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{Relay\+Command}} \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_cuotas_view_model_a49f8894becb8e08340ca3006b1249fa9}{Cancelar\+Command}}\hspace{0.3cm}{\ttfamily  \+[get]\+}
+\item 
+\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{Relay\+Command}} \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_cuotas_view_model_a1cdf99e60488e96cce03238be92d2c06}{Marcar\+Pagada\+Command}}\hspace{0.3cm}{\ttfamily  \+[get]\+}
+\item 
+\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{Relay\+Command}} \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_cuotas_view_model_aec1bd4e3752076911ef1bed7fb0cad2c}{Eliminar\+Command}}\hspace{0.3cm}{\ttfamily  \+[get]\+}
+\item 
+\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{Relay\+Command}} \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_cuotas_view_model_af2e20320ef002de8b6103f49355d9c9c}{Generar\+Cuotas\+Command}}\hspace{0.3cm}{\ttfamily  \+[get]\+}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Additional Inherited Members}
+\doxysubsection*{Protected Member Functions inherited from \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_base_view_model}{Club\+Padel.\+View\+Model.\+Base\+View\+Model}}}
+\begin{DoxyCompactItemize}
+\item 
+void \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_base_view_model_a82b69c58c0c5105402c5ba984f763175}{On\+Property\+Changed}} (string property\+Name)
+\begin{DoxyCompactList}\small\item\em Notifica a la vista que una propiedad ha cambiado su valor. Se llama desde el setter de cada propiedad enlazada. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Events inherited from \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_base_view_model}{Club\+Padel.\+View\+Model.\+Base\+View\+Model}}}
+\begin{DoxyCompactItemize}
+\item 
+Property\+Changed\+Event\+Handler \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_base_view_model_ad195ee1a6332cac53d6fb9b0740e71c8}{Property\+Changed}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+\doxylink{namespace_club_padel_1_1_view_model}{View\+Model} para la gestión de \doxylink{class_club_padel_1_1_model_1_1_cuotas}{Cuotas} mensuales. Permite ver, crear, marcar como pagadas y generar cuotas automáticamente basándose en las reservas realizadas y el precio/\+hora de cada instalación. 
+
+Definition at line \doxymbox{\hyperlink{_cuotas_view_model_8cs_source_l00016}{16}} of file \doxymbox{\hyperlink{_cuotas_view_model_8cs_source}{Cuotas\+View\+Model.\+cs}}.
+
+
+
+\label{class_club_padel_1_1_view_model_1_1_cuotas_view_model_doc-constructors}
+\Hypertarget{class_club_padel_1_1_view_model_1_1_cuotas_view_model_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_club_padel_1_1_view_model_1_1_cuotas_view_model_aedd06e4a0b1daf8e7786fc0053c18554}\index{ClubPadel.ViewModel.CuotasViewModel@{ClubPadel.ViewModel.CuotasViewModel}!CuotasViewModel@{CuotasViewModel}}
+\index{CuotasViewModel@{CuotasViewModel}!ClubPadel.ViewModel.CuotasViewModel@{ClubPadel.ViewModel.CuotasViewModel}}
+\doxysubsubsection{\texorpdfstring{CuotasViewModel()}{CuotasViewModel()}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_cuotas_view_model_aedd06e4a0b1daf8e7786fc0053c18554} 
+Club\+Padel.\+View\+Model.\+Cuotas\+View\+Model.\+Cuotas\+View\+Model (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_cuotas_view_model_8cs_source_l00131}{131}} of file \doxymbox{\hyperlink{_cuotas_view_model_8cs_source}{Cuotas\+View\+Model.\+cs}}.
+
+
+
+\label{class_club_padel_1_1_view_model_1_1_cuotas_view_model_doc-property-members}
+\Hypertarget{class_club_padel_1_1_view_model_1_1_cuotas_view_model_doc-property-members}
+\doxysubsection{Property Documentation}
+\Hypertarget{class_club_padel_1_1_view_model_1_1_cuotas_view_model_aad4f80eb85c8a3d4a96122ce32b3f72c}\index{ClubPadel.ViewModel.CuotasViewModel@{ClubPadel.ViewModel.CuotasViewModel}!Anyo@{Anyo}}
+\index{Anyo@{Anyo}!ClubPadel.ViewModel.CuotasViewModel@{ClubPadel.ViewModel.CuotasViewModel}}
+\doxysubsubsection{\texorpdfstring{Anyo}{Anyo}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_cuotas_view_model_aad4f80eb85c8a3d4a96122ce32b3f72c} 
+int Club\+Padel.\+View\+Model.\+Cuotas\+View\+Model.\+Anyo\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_cuotas_view_model_8cs_source_l00092}{92}} of file \doxymbox{\hyperlink{_cuotas_view_model_8cs_source}{Cuotas\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_cuotas_view_model_a90f4e09999c659512af09a60452c7044}\index{ClubPadel.ViewModel.CuotasViewModel@{ClubPadel.ViewModel.CuotasViewModel}!AnyoGenerar@{AnyoGenerar}}
+\index{AnyoGenerar@{AnyoGenerar}!ClubPadel.ViewModel.CuotasViewModel@{ClubPadel.ViewModel.CuotasViewModel}}
+\doxysubsubsection{\texorpdfstring{AnyoGenerar}{AnyoGenerar}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_cuotas_view_model_a90f4e09999c659512af09a60452c7044} 
+int Club\+Padel.\+View\+Model.\+Cuotas\+View\+Model.\+Anyo\+Generar\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_cuotas_view_model_8cs_source_l00114}{114}} of file \doxymbox{\hyperlink{_cuotas_view_model_8cs_source}{Cuotas\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_cuotas_view_model_a49f8894becb8e08340ca3006b1249fa9}\index{ClubPadel.ViewModel.CuotasViewModel@{ClubPadel.ViewModel.CuotasViewModel}!CancelarCommand@{CancelarCommand}}
+\index{CancelarCommand@{CancelarCommand}!ClubPadel.ViewModel.CuotasViewModel@{ClubPadel.ViewModel.CuotasViewModel}}
+\doxysubsubsection{\texorpdfstring{CancelarCommand}{CancelarCommand}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_cuotas_view_model_a49f8894becb8e08340ca3006b1249fa9} 
+\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{Relay\+Command}} Club\+Padel.\+View\+Model.\+Cuotas\+View\+Model.\+Cancelar\+Command\hspace{0.3cm}{\ttfamily [get]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_cuotas_view_model_8cs_source_l00126}{126}} of file \doxymbox{\hyperlink{_cuotas_view_model_8cs_source}{Cuotas\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_cuotas_view_model_a9c0f8bfa5134680458e597503e73e874}\index{ClubPadel.ViewModel.CuotasViewModel@{ClubPadel.ViewModel.CuotasViewModel}!CuotaSeleccionada@{CuotaSeleccionada}}
+\index{CuotaSeleccionada@{CuotaSeleccionada}!ClubPadel.ViewModel.CuotasViewModel@{ClubPadel.ViewModel.CuotasViewModel}}
+\doxysubsubsection{\texorpdfstring{CuotaSeleccionada}{CuotaSeleccionada}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_cuotas_view_model_a9c0f8bfa5134680458e597503e73e874} 
+\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_cuotas}{Cuotas}} Club\+Padel.\+View\+Model.\+Cuotas\+View\+Model.\+Cuota\+Seleccionada\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_cuotas_view_model_8cs_source_l00052}{52}} of file \doxymbox{\hyperlink{_cuotas_view_model_8cs_source}{Cuotas\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_cuotas_view_model_aec1bd4e3752076911ef1bed7fb0cad2c}\index{ClubPadel.ViewModel.CuotasViewModel@{ClubPadel.ViewModel.CuotasViewModel}!EliminarCommand@{EliminarCommand}}
+\index{EliminarCommand@{EliminarCommand}!ClubPadel.ViewModel.CuotasViewModel@{ClubPadel.ViewModel.CuotasViewModel}}
+\doxysubsubsection{\texorpdfstring{EliminarCommand}{EliminarCommand}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_cuotas_view_model_aec1bd4e3752076911ef1bed7fb0cad2c} 
+\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{Relay\+Command}} Club\+Padel.\+View\+Model.\+Cuotas\+View\+Model.\+Eliminar\+Command\hspace{0.3cm}{\ttfamily [get]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_cuotas_view_model_8cs_source_l00128}{128}} of file \doxymbox{\hyperlink{_cuotas_view_model_8cs_source}{Cuotas\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_cuotas_view_model_af2e20320ef002de8b6103f49355d9c9c}\index{ClubPadel.ViewModel.CuotasViewModel@{ClubPadel.ViewModel.CuotasViewModel}!GenerarCuotasCommand@{GenerarCuotasCommand}}
+\index{GenerarCuotasCommand@{GenerarCuotasCommand}!ClubPadel.ViewModel.CuotasViewModel@{ClubPadel.ViewModel.CuotasViewModel}}
+\doxysubsubsection{\texorpdfstring{GenerarCuotasCommand}{GenerarCuotasCommand}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_cuotas_view_model_af2e20320ef002de8b6103f49355d9c9c} 
+\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{Relay\+Command}} Club\+Padel.\+View\+Model.\+Cuotas\+View\+Model.\+Generar\+Cuotas\+Command\hspace{0.3cm}{\ttfamily [get]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_cuotas_view_model_8cs_source_l00129}{129}} of file \doxymbox{\hyperlink{_cuotas_view_model_8cs_source}{Cuotas\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_cuotas_view_model_a62ed90f73e75b013234733512f2814eb}\index{ClubPadel.ViewModel.CuotasViewModel@{ClubPadel.ViewModel.CuotasViewModel}!GuardarCommand@{GuardarCommand}}
+\index{GuardarCommand@{GuardarCommand}!ClubPadel.ViewModel.CuotasViewModel@{ClubPadel.ViewModel.CuotasViewModel}}
+\doxysubsubsection{\texorpdfstring{GuardarCommand}{GuardarCommand}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_cuotas_view_model_a62ed90f73e75b013234733512f2814eb} 
+\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{Relay\+Command}} Club\+Padel.\+View\+Model.\+Cuotas\+View\+Model.\+Guardar\+Command\hspace{0.3cm}{\ttfamily [get]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_cuotas_view_model_8cs_source_l00125}{125}} of file \doxymbox{\hyperlink{_cuotas_view_model_8cs_source}{Cuotas\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_cuotas_view_model_a7d7d2a2f69405a8c8a92c8036f3e5d3f}\index{ClubPadel.ViewModel.CuotasViewModel@{ClubPadel.ViewModel.CuotasViewModel}!Importe@{Importe}}
+\index{Importe@{Importe}!ClubPadel.ViewModel.CuotasViewModel@{ClubPadel.ViewModel.CuotasViewModel}}
+\doxysubsubsection{\texorpdfstring{Importe}{Importe}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_cuotas_view_model_a7d7d2a2f69405a8c8a92c8036f3e5d3f} 
+decimal Club\+Padel.\+View\+Model.\+Cuotas\+View\+Model.\+Importe\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_cuotas_view_model_8cs_source_l00099}{99}} of file \doxymbox{\hyperlink{_cuotas_view_model_8cs_source}{Cuotas\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_cuotas_view_model_ae79d5d78a890a6f4dffe004b4689fe3f}\index{ClubPadel.ViewModel.CuotasViewModel@{ClubPadel.ViewModel.CuotasViewModel}!ListaCuotas@{ListaCuotas}}
+\index{ListaCuotas@{ListaCuotas}!ClubPadel.ViewModel.CuotasViewModel@{ClubPadel.ViewModel.CuotasViewModel}}
+\doxysubsubsection{\texorpdfstring{ListaCuotas}{ListaCuotas}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_cuotas_view_model_ae79d5d78a890a6f4dffe004b4689fe3f} 
+Observable\+Collection$<$\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_cuotas}{Cuotas}}$>$ Club\+Padel.\+View\+Model.\+Cuotas\+View\+Model.\+Lista\+Cuotas\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_cuotas_view_model_8cs_source_l00023}{23}} of file \doxymbox{\hyperlink{_cuotas_view_model_8cs_source}{Cuotas\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_cuotas_view_model_a04b488c7aa1997548d057a65583ccbf4}\index{ClubPadel.ViewModel.CuotasViewModel@{ClubPadel.ViewModel.CuotasViewModel}!ListaMeses@{ListaMeses}}
+\index{ListaMeses@{ListaMeses}!ClubPadel.ViewModel.CuotasViewModel@{ClubPadel.ViewModel.CuotasViewModel}}
+\doxysubsubsection{\texorpdfstring{ListaMeses}{ListaMeses}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_cuotas_view_model_a04b488c7aa1997548d057a65583ccbf4} 
+Observable\+Collection$<$\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_mes_item}{Mes\+Item}}$>$ Club\+Padel.\+View\+Model.\+Cuotas\+View\+Model.\+Lista\+Meses\hspace{0.3cm}{\ttfamily [get]}}
+
+{\bfseries Initial value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{=}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{new}\ ObservableCollection<MesItem>}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_mes_item}{MesItem}}\ \{\ Numero\ =\ 1,\ \ Nombre\ =\ \textcolor{stringliteral}{"{}Enero"{}}\ \},}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_mes_item}{MesItem}}\ \{\ Numero\ =\ 2,\ \ Nombre\ =\ \textcolor{stringliteral}{"{}Febrero"{}}\ \},}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_mes_item}{MesItem}}\ \{\ Numero\ =\ 3,\ \ Nombre\ =\ \textcolor{stringliteral}{"{}Marzo"{}}\ \},}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{new}\ MesItem\ \{\ Numero\ =\ 4,\ \ Nombre\ =\ \textcolor{stringliteral}{"{}Abril"{}}\ \},}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{new}\ MesItem\ \{\ Numero\ =\ 5,\ \ Nombre\ =\ \textcolor{stringliteral}{"{}Mayo"{}}\ \},}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{new}\ MesItem\ \{\ Numero\ =\ 6,\ \ Nombre\ =\ \textcolor{stringliteral}{"{}Junio"{}}\ \},}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{new}\ MesItem\ \{\ Numero\ =\ 7,\ \ Nombre\ =\ \textcolor{stringliteral}{"{}Julio"{}}\ \},}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{new}\ MesItem\ \{\ Numero\ =\ 8,\ \ Nombre\ =\ \textcolor{stringliteral}{"{}Agosto"{}}\ \},}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{new}\ MesItem\ \{\ Numero\ =\ 9,\ \ Nombre\ =\ \textcolor{stringliteral}{"{}Septiembre"{}}\ \},}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{new}\ MesItem\ \{\ Numero\ =\ 10,\ Nombre\ =\ \textcolor{stringliteral}{"{}Octubre"{}}\ \},}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{new}\ MesItem\ \{\ Numero\ =\ 11,\ Nombre\ =\ \textcolor{stringliteral}{"{}Noviembre"{}}\ \},}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{new}\ MesItem\ \{\ Numero\ =\ 12,\ Nombre\ =\ \textcolor{stringliteral}{"{}Diciembre"{}}\ \}}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+Definition at line \doxymbox{\hyperlink{_cuotas_view_model_8cs_source_l00033}{33}} of file \doxymbox{\hyperlink{_cuotas_view_model_8cs_source}{Cuotas\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_cuotas_view_model_a63dac93159ae4f7d80af7f7ac6f785d9}\index{ClubPadel.ViewModel.CuotasViewModel@{ClubPadel.ViewModel.CuotasViewModel}!ListaSocios@{ListaSocios}}
+\index{ListaSocios@{ListaSocios}!ClubPadel.ViewModel.CuotasViewModel@{ClubPadel.ViewModel.CuotasViewModel}}
+\doxysubsubsection{\texorpdfstring{ListaSocios}{ListaSocios}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_cuotas_view_model_a63dac93159ae4f7d80af7f7ac6f785d9} 
+Observable\+Collection$<$\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_socios}{Socios}}$>$ Club\+Padel.\+View\+Model.\+Cuotas\+View\+Model.\+Lista\+Socios\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_cuotas_view_model_8cs_source_l00030}{30}} of file \doxymbox{\hyperlink{_cuotas_view_model_8cs_source}{Cuotas\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_cuotas_view_model_a1cdf99e60488e96cce03238be92d2c06}\index{ClubPadel.ViewModel.CuotasViewModel@{ClubPadel.ViewModel.CuotasViewModel}!MarcarPagadaCommand@{MarcarPagadaCommand}}
+\index{MarcarPagadaCommand@{MarcarPagadaCommand}!ClubPadel.ViewModel.CuotasViewModel@{ClubPadel.ViewModel.CuotasViewModel}}
+\doxysubsubsection{\texorpdfstring{MarcarPagadaCommand}{MarcarPagadaCommand}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_cuotas_view_model_a1cdf99e60488e96cce03238be92d2c06} 
+\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{Relay\+Command}} Club\+Padel.\+View\+Model.\+Cuotas\+View\+Model.\+Marcar\+Pagada\+Command\hspace{0.3cm}{\ttfamily [get]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_cuotas_view_model_8cs_source_l00127}{127}} of file \doxymbox{\hyperlink{_cuotas_view_model_8cs_source}{Cuotas\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_cuotas_view_model_ac78f14b04a0d5ffc7b8b545849f5e894}\index{ClubPadel.ViewModel.CuotasViewModel@{ClubPadel.ViewModel.CuotasViewModel}!Mes@{Mes}}
+\index{Mes@{Mes}!ClubPadel.ViewModel.CuotasViewModel@{ClubPadel.ViewModel.CuotasViewModel}}
+\doxysubsubsection{\texorpdfstring{Mes}{Mes}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_cuotas_view_model_ac78f14b04a0d5ffc7b8b545849f5e894} 
+int Club\+Padel.\+View\+Model.\+Cuotas\+View\+Model.\+Mes\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_cuotas_view_model_8cs_source_l00085}{85}} of file \doxymbox{\hyperlink{_cuotas_view_model_8cs_source}{Cuotas\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_cuotas_view_model_a4e01090ecfd0b64b52887e117ecfc4c4}\index{ClubPadel.ViewModel.CuotasViewModel@{ClubPadel.ViewModel.CuotasViewModel}!MesGenerar@{MesGenerar}}
+\index{MesGenerar@{MesGenerar}!ClubPadel.ViewModel.CuotasViewModel@{ClubPadel.ViewModel.CuotasViewModel}}
+\doxysubsubsection{\texorpdfstring{MesGenerar}{MesGenerar}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_cuotas_view_model_a4e01090ecfd0b64b52887e117ecfc4c4} 
+int Club\+Padel.\+View\+Model.\+Cuotas\+View\+Model.\+Mes\+Generar\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_cuotas_view_model_8cs_source_l00107}{107}} of file \doxymbox{\hyperlink{_cuotas_view_model_8cs_source}{Cuotas\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_cuotas_view_model_a328d1df9d3a1809ca94d5bdeab0f545d}\index{ClubPadel.ViewModel.CuotasViewModel@{ClubPadel.ViewModel.CuotasViewModel}!NuevoCommand@{NuevoCommand}}
+\index{NuevoCommand@{NuevoCommand}!ClubPadel.ViewModel.CuotasViewModel@{ClubPadel.ViewModel.CuotasViewModel}}
+\doxysubsubsection{\texorpdfstring{NuevoCommand}{NuevoCommand}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_cuotas_view_model_a328d1df9d3a1809ca94d5bdeab0f545d} 
+\doxymbox{\hyperlink{class_club_padel_1_1_view_model_1_1_command_1_1_relay_command}{Relay\+Command}} Club\+Padel.\+View\+Model.\+Cuotas\+View\+Model.\+Nuevo\+Command\hspace{0.3cm}{\ttfamily [get]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_cuotas_view_model_8cs_source_l00124}{124}} of file \doxymbox{\hyperlink{_cuotas_view_model_8cs_source}{Cuotas\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_cuotas_view_model_a6110cdb35ba552e0025eea9856a0e09f}\index{ClubPadel.ViewModel.CuotasViewModel@{ClubPadel.ViewModel.CuotasViewModel}!SocioSeleccionado@{SocioSeleccionado}}
+\index{SocioSeleccionado@{SocioSeleccionado}!ClubPadel.ViewModel.CuotasViewModel@{ClubPadel.ViewModel.CuotasViewModel}}
+\doxysubsubsection{\texorpdfstring{SocioSeleccionado}{SocioSeleccionado}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_cuotas_view_model_a6110cdb35ba552e0025eea9856a0e09f} 
+\doxymbox{\hyperlink{class_club_padel_1_1_model_1_1_socios}{Socios}} Club\+Padel.\+View\+Model.\+Cuotas\+View\+Model.\+Socio\+Seleccionado\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_cuotas_view_model_8cs_source_l00078}{78}} of file \doxymbox{\hyperlink{_cuotas_view_model_8cs_source}{Cuotas\+View\+Model.\+cs}}.
+
+\Hypertarget{class_club_padel_1_1_view_model_1_1_cuotas_view_model_a7be3bf224af414c5d6663881c2ad955c}\index{ClubPadel.ViewModel.CuotasViewModel@{ClubPadel.ViewModel.CuotasViewModel}!SoloMostrarPendientes@{SoloMostrarPendientes}}
+\index{SoloMostrarPendientes@{SoloMostrarPendientes}!ClubPadel.ViewModel.CuotasViewModel@{ClubPadel.ViewModel.CuotasViewModel}}
+\doxysubsubsection{\texorpdfstring{SoloMostrarPendientes}{SoloMostrarPendientes}}
+{\footnotesize\ttfamily \label{class_club_padel_1_1_view_model_1_1_cuotas_view_model_a7be3bf224af414c5d6663881c2ad955c} 
+bool Club\+Padel.\+View\+Model.\+Cuotas\+View\+Model.\+Solo\+Mostrar\+Pendientes\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Definition at line \doxymbox{\hyperlink{_cuotas_view_model_8cs_source_l00065}{65}} of file \doxymbox{\hyperlink{_cuotas_view_model_8cs_source}{Cuotas\+View\+Model.\+cs}}.
+
+
+
+The documentation for this class was generated from the following file:\+\begin{DoxyCompactItemize}
+\item 
+Club\+Padel.\+View\+Model/\+Cuotas\+View\+Model.\+cs\end{DoxyCompactItemize}
